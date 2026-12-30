@@ -1115,7 +1115,7 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
       <p class="v33-bt">Aero 参数体系</p><p>EFO 成球、Search / Contact / Base、Scrub 与 BQM，12 组参数加 12.13 Advance Bonding Control。</p></div>
       <span class="v33-go">进入第 12 章 →</span></a>
     <a class="v33-bcard glass-card v33-reveal" href="#skparams"><div><div class="v33-kicker">新川 UTC-5000</div>
-      <p class="v33-bt">焊接参数全表（443 口径/实列 506 行）</p><p>程序、画面菜单、机械综合调整与定期保养，报警代码 189 条全集可查。</p></div>
+      <p class="v33-bt">焊接参数全表（443 行）</p><p>程序、画面菜单、机械综合调整与定期保养，报警代码 189 条全集可查。</p></div>
       <span class="v33-go">进入第 26 章 →</span></a>
     <div class="v33-bcard glass-card v33-orb-card v33-reveal"><canvas id="v33Orb" width="336" height="336" aria-label="ThinkingOrb 伪三维旋转球"></canvas>
       <p>原理、参数、判定、维修<br>四象限在同一颗球面上对齐</p></div>
@@ -1228,7 +1228,7 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
   <a href="#changeover"><i>23</i>新川：换品种、改机与换劈刀</a>
   <a href="#newprog"><i>24</i>新川：从零建立新程序</a>
   <a href="#progmanual"><i>25</i>新川：使用说明书·画面、菜单与工具全解</a>
-  <a href="#skparams"><i>26</i>新川焊接参数全表（443 口径 / 实列 506 行）</a>
+  <a href="#skparams"><i>26</i>新川焊接参数全表（443 行）</a>
   <a href="#mechadj"><i>27</i>新川：机械综合调整（14 项 / 23 节）</a>
   <a href="#maintenance"><i>28</i>新川：定期保养、润滑与备件</a>
   <a href="#alarms"><i>29</i>新川：报警代码全集（189 条）</a>
@@ -1253,7 +1253,7 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
       <div class="flow-row"><b>焊接全过程</b><span>05 第一点 → 06 ASM 线弧 → 07 新川 ICP 线弧 → 08 阿达 ALP 线弧 → 09 阿达焊接时序 → 10 第二点与断尾 → 11 摩擦</span></div>
       <div class="flow-row"><b>参数与对照</b><span>12 ASMPT 参数 → 13 新川参数 → 14 核心量对照 → 15 总库 → 16 命名对照 → 17 五维对比</span></div>
       <div class="flow-row"><b>质量与缺陷</b><span>18 判定与测试 → 19 缺陷图谱 → 20 可靠性</span></div>
-      <div class="flow-row"><b>机台操作</b><span>21 ASMPT 设备与校正 ｜ 22 日常作业 → 23 改机换刀 → 24 建立新程序 → 25 画面菜单 → 26 参数全表（443 口径/506 行）→ 27 机械调整 → 28 保养 → 29 报警全集</span></div>
+      <div class="flow-row"><b>机台操作</b><span>21 ASMPT 设备与校正 ｜ 22 日常作业 → 23 改机换刀 → 24 建立新程序 → 25 画面菜单 → 26 参数全表（443 行）→ 27 机械调整 → 28 保养 → 29 报警全集</span></div>
       <div class="flow-row"><b>附录</b><span>30 全书串联 → 31 资料逐份索引（每份资料 → 它落在哪些章节）</span></div>
           </div>
   </div>
@@ -1280,10 +1280,10 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
     <h3 id="h3-004" style="font-size:15px;margin-bottom:10px">阅读口径：三种信息强度，别混用</h3>
     <div class="grid3">
       <div>
-        <p style="font-size:13.2px"><span class="tag">原厂明文</span> 手册里写死的数值、步骤、判据。可直接照做，出事有依据（例：新川 Lead 焊接高度 900±50µm；ASMPT 球厚 BPP≥60µm 取线径 50%）。</p>
+        <p style="font-size:13.2px"><span class="tag">原厂明文</span> 手册里写死的数值、步骤、判据。可直接照做，出事有依据（例：新川 Lead 焊接高度 900±50µm；ASMPT 球厚 BPP≥60µm 取线径 50%、FAB 直径 = 线径 1.5～2.5 倍（Eagle60AP p97））。</p>
       </div>
       <div>
-        <p style="font-size:13.2px"><span class="tag">换算推演</span> 由公式或几何关系推出（例：Hole = 线径 +40%±10%、FAB = 线径 1.5～2.5 倍、Reverse Length =(CD+WD)/2−α）。用于选型与初值，需实测确认。</p>
+        <p style="font-size:13.2px"><span class="tag">换算推演</span> 由公式或几何关系推出（例：Hole = 线径 +40%±10%、Reverse Length =(CD+WD)/2−α）。用于选型与初值，需实测确认。</p>
       </div>
       <div>
         <p style="font-size:13.2px"><span class="tag">现场经验</span> 由「现象 → 调整方向」归纳（例：球颈部断裂优先降 RD 升 RH）。是排查顺序建议，不是规格书。</p>
@@ -1324,8 +1324,8 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
     <div class="panel pad">
       <h3 id="h3-006" style="font-size:15px;margin-bottom:8px">新川（Shinkawa）资料族（UTC-5000 / UTC-2000）</h3>
       <ul class="tight" style="font-size:13.2px;color:var(--ink2)">
-        <li><b>05/15 Program Manual（794 页 / 877 页 两册）</b> — 画面与菜单、坐标编辑、焊接参数、摩擦、3STEP、凸块、放电、不粘检测、各参数设定值总表（第 25、26 章主来源）</li>
-        <li><b>UTC-5000 操作说明书（CC15000-01 216 页 / NeoCu 版 CC15000-02 218 页，两版平行非分册）/ 総合調整マニュアル（308/319 页两说待回源）</b> — 界面操作与机械调整</li>
+        <li><b>05/15 Program Manual（794 页 / 877 页，两版完整说明书，-02 含 Cu/NEO-STEP 且节号顺延）</b> — 画面与菜单、坐标编辑、焊接参数、摩擦、3STEP、凸块、放电、不粘检测、各参数设定值总表（第 25、26 章主来源）</li>
+        <li><b>UTC-5000 操作说明书（CC15000-01 216 页 / NeoCu 版 CC15000-02 218 页，两版平行非分册）/ 総合調整マニュアル（308 页）</b> — 界面操作与机械调整</li>
         <li><b>定期作业说明书</b> — 16HR～14400HR 点检周期表与 17 个部位的保养方法</li>
         <li><b>ICP MAX 说明书</b> — ICP-Multi-Loop 高精度线弧模式</li>
         <li><b>现场教程</b> — 换劈刀、RPS、有程序改机、one block 不等距、Cutter 传感器、SMC 流量表、NSOP Recovery、偏心球对策、Bump 反向</li>
@@ -1527,7 +1527,7 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
           <tr><td class="nm">定节拍</td><td>EFO Spark Mode、Bond Sequence Control Mode</td><td>只影响节拍与气流稳定性，不影响球本身；铜线必须用 Copper 序列（先移位再打火）。</td></tr>
         </tbody>
       </table></div>
-      <p style="font-size:13.2px;color:var(--ink2);margin-top:8px"><b>调参顺序：</b>按线径定目标球径（1.2–1.5 × WD）→ 定尾长 → 调能量到目标球径 → 最后用保护气修表面。顺序反过来会陷入"球径和表面互相打架"。<br><b>失败模式：</b>球小＝尾短或能量低；球歪＝Gap 偏或打火时未稳定；鸡皮球＝气体不纯或 CuPd 熔点差（需双次打火）。</p>
+      <p style="font-size:13.2px;color:var(--ink2);margin-top:8px"><b>调参顺序：</b>按线径与间距定目标 FAB 直径（ASMPT 1.5–2.5×WD，细间距靠下限；Eagle60AP p97）→ 定尾长 → 调能量到目标球径 → 最后用保护气修表面。顺序反过来会陷入"球径和表面互相打架"。<br><b>失败模式：</b>球小＝尾短或能量低；球歪＝Gap 偏或打火时未稳定；鸡皮球＝气体不纯或 CuPd 熔点差（需双次打火）。</p>
     </div>
 
     <div class="tabpane" id="st-search">
@@ -1536,7 +1536,7 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
         <thead><tr><th style="width:78px">角色</th><th style="width:210px">参数</th><th>在这一段的用途</th></tr></thead>
         <tbody>
           <tr><td class="nm">定位置</td><td>Search Height</td><td>快速下降与慢速探测的分界。太低＝还没减速就撞上；太高＝慢速段过长，节拍损失且易受气流干扰。</td></tr>
-          <tr><td class="nm">定冲击</td><td>Search Speed</td><td>这一段唯一直接决定"撞多重"的参数。速度快 → 冲击大 → 球更扁更凹、弹坑风险上升；慢 → 球更平、更浅。（方向口径待回源核：5.4 作低速凹陷深、高速平凸浅，与此处方向相反，并列保留。）</td></tr>
+          <tr><td class="nm">定冲击</td><td>Search Speed</td><td>这一段唯一直接决定"撞多重"的参数。Search Speed 高 → 向下冲击力越大、球越扁（A p7），球底呈平/凸、凹陷浅；低 → 冲击小，但球底凹陷更深（C p11）。「扁」指球厚/铺展、「凹深」指球底轮廓，两者方向不要合并。</td></tr>
           <tr><td class="nm">定判定</td><td>Search Threshold Factor、RCD N1、Search Delay (LW)</td><td>三个参数共同构成接触判定的时间窗。约束：(Search Height ÷ Search Speed) &gt; LW + RCD N1。不满足时表现为"没碰到就停"或"撞了不停"。</td></tr>
           <tr><td class="nm">辅助</td><td>Standby Power、X Power Amplitude / Frequency</td><td>小功率提前清洁与预热焊盘，让接触瞬间的能量响应更一致；X Power 幅度硬上限 5µm，超了就是划伤焊盘。</td></tr>
         </tbody>
@@ -1689,16 +1689,16 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
         <tr><td>2</td><td>下降到第一点搜索高度</td><td>线夹打开，速度 = Search Speed</td><td>撞球、提前接触（Search 太快）</td></tr>
         <tr><td>3</td><td>接触高度与压焊开始</td><td>Contact 阶段，力开始上升，功率未加</td><td>球被压扁但未焊（Contact Force 过大）</td></tr>
         <tr><td>4</td><td>共晶金属形成</td><td>Base 阶段：功率与力同时施加，界面升温</td><td>推球低、IMC 不足（Base 功率/时间不足）</td></tr>
-        <tr><td>5</td><td>完成第一点后释放</td><td>Release：功率降为零，力缓降，避免拉伤</td><td>颈部裂纹、球被带起（Release 太快）</td></tr>
+        <tr><td>5</td><td>完成第一点后升至反向高度</td><td>焊头上升到反向高度，线夹打开（01a p7）</td><td>颈部裂纹、球被带起</td></tr>
         <tr><td>6</td><td>反向距离</td><td>XY 反向移动，为折线蓄料</td><td>颈部弯折、loop 塌（RD 过大/过小）</td></tr>
-        <tr><td>7</td><td>升至弧高</td><td>Z 上升到 Loop Height，线夹状态按参数</td><td>弧高不稳、颈部拉伸</td></tr>
-        <tr><td>8</td><td>线夹关闭</td><td>Clamp Close，锁定线长</td><td>尾丝长度漂移（夹不紧）</td></tr>
+        <tr><td>7</td><td>升至弧高</td><td>Z 上升到 Loop Height，线夹关上后做第一点不粘检测并计算线长（01a p9）</td><td>弧高不稳、颈部拉伸</td></tr>
+        <tr><td>8</td><td>弧高位置搜索延迟</td><td>XY 向第二点移动、焊头不动，线夹保持关闭（01a p10）</td><td>尾丝长度漂移（夹不紧）</td></tr>
         <tr><td>9</td><td>XYZ 移向第二点</td><td>按轨迹走线，落点前减速</td><td>扫线、碰线、落点偏</td></tr>
         <tr><td>10</td><td>第二点接触</td><td>2nd Search → Contact，力上升</td><td>撞伤引脚、压塌（搜索过快）</td></tr>
         <tr><td>11</td><td>第二点参数施加</td><td>2nd Base：功率 + 力 + 时间</td><td>虚焊、鱼尾过小</td></tr>
-        <tr><td>12</td><td>焊头在尾丝高度</td><td>升至 Tail Height，线夹打开</td><td>尾丝过长 / 过短</td></tr>
+        <tr><td>12</td><td>焊头在尾丝高度</td><td>升至 Tail Height 后线夹关上（01a p15）</td><td>尾丝过长 / 过短</td></tr>
         <tr><td>13</td><td>拉断尾丝</td><td>线夹闭合 + 上升，鱼尾形成</td><td>尾丝残留、拉丝、第二点被拉脱</td></tr>
-        <tr><td>14</td><td>金球形成</td><td>回到打火高度放电</td><td>球径异常、高尔夫球</td></tr>
+        <tr><td>14</td><td>金球形成</td><td>EFO Delay 后回到打火高度放电（01a p17）</td><td>球径异常、高尔夫球</td></tr>
       </tbody>
     </table>
   </div>
@@ -1744,33 +1744,32 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
       <thead><tr><th style="width:12%">项目</th><th>Thermosonic 热超声（主流）</th><th>Ultrasonic 超声</th><th>Thermocompression 热压</th></tr></thead>
       <tbody>
         <tr><td><b>能量来源</b></td><td>温度 + 超声 + 低冲击力</td><td>仅超声 + 低压力</td><td>高温 + 高压，无超声</td></tr>
-        <tr><td><b>界面温度</b></td><td>约 100–150℃（金线配 Al/Au 焊盘典型 100–240℃）</td><td>约 25℃（室温）</td><td>300–500℃</td></tr>
+        <tr><td><b>界面温度</b></td><td>约 100–150℃（Eagle60AP p109）／150–240℃（B p7），两说并列</td><td>约 25℃（室温）</td><td>300–500℃（Eagle60AP p12）／200–280℃（B p7），两说并列</td></tr>
         <tr><td><b>典型用途</b></td><td>金线 / 铜线球焊与楔焊，IC 与 LED 主流</td><td>铝线楔焊、功率器件、对温度敏感器件</td><td>金球凸块、Flip Chip、特殊高可靠器件</td></tr>
         <tr><td><b>优点</b></td><td>温度低、速度快、对焊盘损伤小、可细间距</td><td>无需加热、无热应力、成本低</td><td>无超声损伤、连接强度高</td></tr>
         <tr><td><b>代价</b></td><td>需控温与超声匹配，参数窗口较窄</td><td>只能楔焊、方向性强、速度慢</td><td>高温氧化、产能低、对材料耐温要求高</td></tr>
       </tbody>
     </table>
   </div>
-  <p style="margin-top:10px">热超声之所以成为 90% 以上球焊机的选择，原厂给的三个理由是：<b>①</b> 界面温度只需 100–150℃，远低于热压的 300–500℃，芯片与塑封料不受热损伤；<b>②</b> 超声使界面微区产生摩擦与塑性流动，能在较低压力下破除 Al₂O₃ 氧化膜；<b>③</b> 温度、压力、时间、功率四量可独立设定，工艺窗口宽、可移植性强。</p>
+  <p style="margin-top:10px">热超声之所以成为 90% 以上球焊机的选择，原厂给的三个理由是：<b>①</b> 界面温度只需 100–150℃（Eagle60AP 口径；B 作 150–240℃），远低于热压，芯片与塑封料不受热损伤；<b>②</b> 超声使界面微区产生摩擦与塑性流动，能在较低压力下破除 Al₂O₃ 氧化膜；<b>③</b> 温度、压力、时间、功率四量可独立设定，工艺窗口宽、可移植性强。</p>
 
   <h3 id="h3-016">4. 机型分类与产品路线</h3>
   <p>按焊点形态分<b>球焊（Ball Bonding）</b>与<b>楔焊（Wedge Bonding）</b>：球焊靠 EFO 放电成球，第一点任意方向、第二点沿线的走向；楔焊没有球，两个焊点都是压扁的楔形，线只能沿劈刀开口方向，适合铝线粗线、功率器件。按自动化程度分手动 / 半自动 / 全自动；按能量方式分超声型与热超声型。</p>
   <div class="tw">
-    <div class="tl-item"><div class="tl-n">1</div><div class="tl-b"><b>AB308 → AB309</b><span>早期金线球焊平台，机械式 Z 与模拟功率控制</span></div></div>
-    <div class="tl-item"><div class="tl-n">2</div><div class="tl-b"><b>AB309A → AB339</b><span>引入线性马达 XY 与数字换能器控制，精度进入 ±5µm 级</span></div></div>
+    <div class="tl-item"><div class="tl-n">1</div><div class="tl-b"><b>AB308 → AB309</b><span>早期金线球焊平台（技术描述为编者推演，Eagle60AP p18 仅型号序列）</span></div></div>
+    <div class="tl-item"><div class="tl-n">2</div><div class="tl-b"><b>AB309A → AB339</b><span>型号序列演进（技术描述为编者推演，Eagle60AP p18 仅型号序列）</span></div></div>
     <div class="tl-item"><div class="tl-n">3</div><div class="tl-b"><b>Eagle60</b><span>细间距平台：低弧 &lt;50µm、细间距 35µm、速度 60ms+</span></div></div>
     <div class="tl-item"><div class="tl-n">4</div><div class="tl-b"><b>Eagle60AP</b><span>本资料的旗舰：低弧 &lt;40µm、细间距 30µm、速度 &lt;60ms、精度 ±2.5µm@3σ</span></div></div>
   </div>
 
   <div class="panel pad" style="margin-top:10px;overflow-x:auto">
-    <h3 id="h3-017" style="font-size:14.5px;margin-bottom:8px">Eagle60 与 Eagle60AP 的差异（选型就看这 8 行）</h3>
+    <h3 id="h3-017" style="font-size:14.5px;margin-bottom:8px">Eagle60 与 Eagle60AP 的差异（选型就看这 7 行）</h3>
     <table class="tb">
       <thead><tr><th>项目</th><th>Eagle60</th><th>Eagle60AP</th><th>对工艺的意义</th></tr></thead>
       <tbody>
-        <tr><td>UPH</td><td>基准</td><td>约 10 倍</td><td>同产能下机台数减少，换线频次下降</td></tr>
-        <tr><td>不粘检测</td><td>常规</td><td>电容式，灵敏度约 8 倍</td><td>虚焊（NSOL 假阴性）大幅减少</td></tr>
-        <tr><td>成球监控</td><td>无</td><td>球形成监控</td><td>球径异常当场拦截，不流到下一站</td></tr>
-        <tr><td>光学系统</td><td>固定</td><td>可编程光学</td><td>不同产品免换镜头，PR 更稳</td></tr>
+        <tr><td>成球监控</td><td>Standard</td><td>8x faster</td><td>球径异常拦截更快（Eagle60AP p22）</td></tr>
+        <tr><td>电容不粘检测</td><td>Standard</td><td>10x faster</td><td>NSOP/NSOL 判定速度（p22，非 UPH、非灵敏度）</td></tr>
+        <tr><td>光学系统</td><td>—（原文未列）</td><td>Programmable</td><td>不同产品免换镜头（p22）</td></tr>
         <tr><td>线弧模式</td><td>常规</td><td>新增 Escargot / Flex / Bell</td><td>超低弧与抗模流能力更强</td></tr>
         <tr><td>贴装精度</td><td>±3µm@3σ</td><td>±2.5µm@3σ</td><td>焊盘 &lt;50µm 的细间距才做得住</td></tr>
         <tr><td>最低弧高</td><td>&lt;50µm</td><td>&lt;40µm</td><td>薄型封装、叠 die 的关键</td></tr>
@@ -1783,7 +1782,7 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
   <div class="panel pad" style="overflow-x:auto">
     <table class="tb">
       <tbody>
-        <tr><td style="width:24%"><b>适用线径</b></td><td>14.2 – 76.2µm（0.6 – 3.0 mil）</td><td style="width:24%"><b>线长范围</b></td><td>0.6 – 8mm</td></tr>
+        <tr><td style="width:24%"><b>适用线径</b></td><td>15.2 – 76.2µm（Au, Cu；Eagle60AP p26）</td><td style="width:24%"><b>线长范围</b></td><td>0.6 – 8mm</td></tr>
         <tr><td><b>贴装精度</b></td><td>±2.5µm @3σ</td><td><b>打线区域</b></td><td>54 × 65mm</td></tr>
         <tr><td><b>焊接速度</b></td><td>60ms / 2mm Q loop（AP 级 &lt;60ms）</td><td><b>焊接压力</b></td><td>1 – 400g</td></tr>
         <tr><td><b>线弧模式</b></td><td>Q-Auto / Square / Penta（AP 增 Escargot / Flex / Bell）</td><td><b>弧高范围</b></td><td>3 – 16mil（约 76 – 406µm）</td></tr>
@@ -1802,15 +1801,15 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
   <h3 id="h3-019">6. 温度基准：线材 × 框架组合</h3>
   <div class="panel pad" style="overflow-x:auto">
     <table class="tb">
-      <thead><tr><th>线材 / 框架</th><th>预热温度</th><th>键合温度</th><th>说明</th></tr></thead>
+      <thead><tr><th>材料 / 框架（Eagle60AP p30）</th><th>预热温度</th><th>键合温度</th><th>说明</th></tr></thead>
       <tbody>
-        <tr><td>Cu 线 / Cu 引线框</td><td>200℃</td><td>200 ± 10℃</td><td>铜易氧化，需保护气（N₂/H₂ 混合）与更高压力</td></tr>
-        <tr><td>Al 线 / Al 引线框</td><td>210℃</td><td>230 ± 10℃</td><td>铝线楔焊为主，温度换塑性</td></tr>
-        <tr><td>Au 线 / BGA、TFBGA、LBGA 基板</td><td>150℃</td><td>160 ± 10℃</td><td>树脂基板耐温有限，靠超声补</td></tr>
+        <tr><td>CU L/F</td><td>200℃</td><td>200 ± 10℃</td><td>铜易氧化，需保护气（N₂/H₂ 混合）与更高压力</td></tr>
+        <tr><td>AL L/F</td><td>210℃</td><td>230 ± 10℃</td><td>铝线楔焊为主，温度换塑性</td></tr>
+        <tr><td>BGA / TFBGA / LBGA</td><td>150℃</td><td>160 ± 10℃</td><td>树脂基板耐温有限，靠超声补</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="note tip" style="margin-top:10px">口径区分：上表为加热块/预热设定温度，界面温度（约 100–150℃）是焊点界面实际温度，两者不可直接对照。现场判断：温度是否够，不看设定值看<b>实际焊盘温度</b>。加热块热电偶与焊盘之间有框架热阻，长框架两端常差 10–20℃；这也是为什么同一程序在料条头尾推拉力会不同——先怀疑温度均匀性，再怀疑参数。</div>
+  <div class="note tip" style="margin-top:10px">口径区分：上表为加热块/预热设定温度（原文注：#Not Include Dedicate Line，不含专用线），界面温度（约 100–150℃）是焊点界面实际温度，两者不可直接对照。现场判断：温度是否够，不看设定值看<b>实际焊盘温度</b>。加热块热电偶与焊盘之间有框架热阻，长框架两端常差 10–20℃；这也是为什么同一程序在料条头尾推拉力会不同——先怀疑温度均匀性，再怀疑参数。</div>
 
   <h3 id="h3-020">7. 新川 UTC-5000 平台：它的能力清单</h3>
   <p>新川的资料是「操作 + 定期作业 + 综合调整」三件套，机型能力散落在各手册里，这里按工艺能力归拢，方便与 ASMPT 对照：</p>
@@ -1862,12 +1861,13 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
     </table>
   </div>
 
-  <h3 id="h3-023">2. 线径、球径、球厚：三个几何锚点</h3>
+  <div class="note">线径范围（B p10）：Au 0.5–3、Cu 0.6–6、Ag 合金 0.6–2.0、Al 合金 0.8–12 mil。劈刀材质 ceramic/ruby/tungsten、多为高密度细晶氧化铝陶瓷，polish 配 Au、matte 配 Cu/Ag（B p11）。热压适用超声谐波干扰区、颈/根部应力放大失效（B p6）。</div>
+<h3 id="h3-023">2. 线径、球径、球厚：三个几何锚点</h3>
   <p>线径是所有尺寸的起点。原厂给出的三条硬关系，选型时先用它们把尺寸算出来，再谈参数：</p>
   <div class="grid3">
     <div class="panel pad">
       <h3 id="h3-024" style="font-size:14px">FAB（成球）尺寸</h3>
-      <p style="font-size:13.2px"><b>FAB 直径 = 线径 × 1.5 ～ 2.5</b>。低于 1.5 倍球太小、球厚不足，推球易脱；高于 2.5 倍球过大，会压到焊盘边缘或相邻焊盘。（与目标球径 1.2–1.5 倍、≈2 倍两说口径不同、待核，并列保留。）</p>
+      <p style="font-size:13.2px"><b>FAB 直径 = 线径 × 1.5 ～ 2.5</b>：小球/超细间距取 1.5×，大球/非细间距取 2.5×（Eagle60AP Introduction p97）。低于此范围球太小、球厚不足；高于此范围球过大，会压到焊盘边缘或相邻焊盘。注意 1.2–1.5× 是劈刀孔径 H 的倍率（02 劈刀 p6），不是 FAB；新川目标 FAB 直径推荐 1.2–1.5×线径是新川口径（CC15003-01 印刷页 3-2-184），勿与 ASMPT FAB 混排。</p>
       <p style="font-size:13px;color:var(--ink2)">决定因素：EFO 电流、EFO 时间、打火间隙、保护气流量。</p>
     </div>
     <div class="panel pad">
@@ -1895,8 +1895,8 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
         <tr><td><b>CA 倒角角</b></td><td>典型 90°</td><td>FAB 定心 + 超声传递效率 + 尾丝强度</td><td>CA 小：定心好、球径小（利于细间距）但超声效率低、尾丝弱、易弹坑；CA 大：效率高、尾丝强但球易偏</td></tr>
         <tr><td><b>IC 内倒角</b></td><td>IC = (CD − H) / 2，分单段 / 双段 / 圆弧</td><td>与 CD、CA 组合决定球形与尾丝根部</td><td>双段 / 圆弧 IC 更适合高速与高可靠 loop、IMC 形成与尾丝强度更好</td></tr>
         <tr><td><b>T 尖端直径</b></td><td>非细间距尽量大；UF 受 BPP 与相邻球径限制</td><td>Stitch（第二点）长度与强度</td><td>T 太小：第二点短、拉力低；T 太大：撞相邻球、压到前一根线</td></tr>
-        <tr><td><b>OR 外圆角</b></td><td>与 FA 配合，形成焊点尾部（heel）曲率</td><td>第二点尾部的过渡与抗裂</td><td>OR 不当：heel crack（根部裂纹），拉力断点在 heel</td></tr>
-        <tr><td><b>FA 端面角</b></td><td>细间距 11°；常规 4～8°</td><td>压力分布：硬/难焊基板用小 FA（应力集中高且均匀）；软/浮动基板用大 FA</td><td>FA 错：硬基板压不实、软基板切伤线（cut stitch）</td></tr>
+        <tr><td><b>OR 外圆角</b></td><td>与 FA 配合，形成焊点尾部（heel）曲率</td><td>第二点尾部的过渡与抗裂</td><td>OR 不当：heel crack（根部裂纹），拉力断点在 heel；大 OR 配小 FA 防 neck crack、小 OR 配大 FA 拉长 stitch（02 p14）</td></tr>
+        <tr><td><b>FA 端面角</b></td><td>细间距 11°；常规 4～8°（02 p13）</td><td>压力分布：硬/难焊基板用小 FA（应力集中高且均匀）；软/浮动基板用大 FA</td><td>FA 错：硬基板压不实、软基板切伤线（cut stitch）</td></tr>
         <tr><td><b>BNA 瓶颈角</b></td><td>2·arctan[(BPP − T/2 − WD/2) / (CLH − MBH)]</td><td>细间距时避免碰到相邻 loop</td><td>BNA 大：邻线干涉、扫线（wire sway）</td></tr>
         <tr><td><b>CLH / MBH</b></td><td>临界环高 / 压扁球高；要求 BNH &gt; CLH</td><td>瓶颈高度必须高于邻线最高点</td><td>BNH ≤ CLH：劈刀本体压到旁边已打好的线</td></tr>
         <tr><td><b>MTA 主锥角</b></td><td>锥体角度</td><td>刚性 vs 振幅：MTA 小→尖端振幅大</td><td>MTA 大：能量传不到位；MTA 小：劈刀刚性不足、易振颤</td></tr>
@@ -1904,19 +1904,21 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
     </table>
   </div>
 
-  <div class="grid2" style="margin-top:12px">
+  <div class="note">FA 按 pad pitch 分档（Eagle60AP p88）：pitch &gt;100µm → FA 0/4°；~90–100µm → 4/8/11°；&lt;90µm → 11/15°。与 02 p13「细间距 11°、常规 4–8°」方向一致：间距越小 FA 越大。</div>
+<div class="note">选刀例（02 p22–p23）：①超细间距 BGA、0.8mil Au、BPP/BPO 50/43µm、球 39±2µm → T=(50−39/2)×2=61µm、H=1.2WD=24.5µm、CD=H+6=30.5µm、CA=90°、软基板 FA=11°、BNA≤10°、polish+氧化锆，选 SBN-25063-305F-ZP38T。②QFN、1.2mil Cu、球 65±3µm、无 BPP 限制 → H=1.3WD=39.8µm、CD≥1.2H=51.4 且 ≤MBD/1.1=59µm、T≥120µm、难焊 FA=4–8°、matte+氧化锆，选 SQ-41140-555E-ZU39TS（FA=8°）。</div>
+<div class="grid2" style="margin-top:12px">
     <div class="panel pad">
       <h3 id="h3-028" style="font-size:14px;margin-bottom:6px">表面处理：Matte 与 Polish</h3>
       <ul class="tight" style="font-size:13.2px">
-        <li><b>Matte（粗面）</b>：增大有效接触面积，提高摩擦与抓线能力，第一点与尾丝更稳；缺点是易沾污、清洁频次高。</li>
-        <li><b>Polish（镜面）</b>：利于第二点滑移成形、减少粘料，寿命更长；缺点是抓线能力弱，尾丝偏短。</li>
+        <li><b>Matte（粗面）</b>：外尖 matte 提高超声传递/抓线（scrub、Cu）（02 p15）；增大有效接触面积，第一点与尾丝更稳；缺点是易沾污、清洁频次高。</li>
+        <li><b>Polish（镜面）</b>：孔/倒角 polish 减少沾污/滑移/积瘤、寿命长、细间距（02 p15）；利于第二点滑移成形为 Eagle p90 口径，两说并列；缺点是抓线能力弱，尾丝偏短。</li>
       </ul>
       <p style="font-size:13px;color:var(--ink2);margin-top:6px">判断方法：连续出现「尾丝短 + 第二点不粘」偏向 polish 面太滑；「第二点带线、尾丝拉长」偏向 matte 面磨损。</p>
     </div>
     <div class="panel pad">
       <h3 id="h3-029" style="font-size:14px;margin-bottom:6px">材料与供应商</h3>
-      <p style="font-size:13.2px">主流为<b>高密度陶瓷</b>与<b>氧化锆复合（Zirconia composite）</b>：前者刚性好、能量传递直接，适合细间距与铜线；后者韧性好、抗崩口，适合粗线与高压力场合。</p>
-      <p style="font-size:13px;color:var(--ink2)">资料给出五家可订货供应商与各自编码规则：<b>SPT / Gaiser / PECO / DOU YEE / K&amp;S</b>。订货时要报：线径、H、CD、CA、T、FA、OR、尖端长度、总长（常见 1/16″ = 1.587mm 外径、0.437″ = 11.10mm 长）。</p>
+      <p style="font-size:13.2px">主流为<b>高密度陶瓷</b>与<b>氧化锆复合（Zirconia composite）</b>：高密度陶瓷：标准非细间距；氧化锆复合：超细间距（UF）（02 p16）。</p>
+      <p style="font-size:13px;color:var(--ink2)">资料给出五家可订货供应商与各自编码规则（02 p17–p21）：<b>SPT（SI/PI/DFX/SBN/UT/CSA/SU/SQ/DOP）/ Gaiser（1513/1570/1574 等 FA/CA 配置）/ PECO / DOU YEE / K&amp;S</b>。订货时要报：线径、H、CD、CA、T、FA、OR、尖端长度、总长（常见 1/16″ = 1.587mm 外径、0.437″ = 11.10mm 长）。</p>
     </div>
   </div>
 
@@ -1947,7 +1949,7 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
     </table>
   </div>
   <div class="note warn" style="margin-top:10px">耗材是"整批一致性"的最大变量：同一批产品上午 Cpk 1.8、下午掉到 1.1，先查劈刀打线次数与打火杆积瘤，再怀疑参数。换劈刀后不重做视觉/RPS 校正，等于用旧坐标打新刀，偏移会全部转成"焊偏"。</div>
-<h3 id="s4-wirebond" style="font-size:15.5px;margin:24px 0 8px">劈刀设计规则、HAZ 与金线储存（wirebond p44–p50）</h3><div class="tw" style="max-height:none"><table><thead><tr><th>项目</th><th>数值 / 规则</th><th>出处</th></tr></thead><tbody><tr><td class="nm">劈刀 TIP</td><td>TIP ≈ Pad Pitch × 1.3</td><td>wirebond p44</td></tr><tr><td class="nm">孔径 H</td><td>H = WD + 8µm（推荐）/ +5µm（最小）</td><td>p44</td></tr><tr><td class="nm">倒角径 CD</td><td>CD = H + 10µm（推荐）/ +5µm（最小）</td><td>p44</td></tr><tr><td class="nm">劈刀寿命</td><td>分档更换；BGA 档原文作 600K+50K≠750K，算术不一致、按原文标注待核</td><td>p45</td></tr><tr><td class="nm">金线储存</td><td>20–26℃ / RH 32–60% / 6 个月</td><td>p46–50</td></tr><tr><td class="nm">HAZ 按线型</td><td>Y 350–400µm … GL-2 130–150µm（测试条件 φ25µm×2.5，非 FAB 倍率）</td><td>p48</td></tr><tr><td class="nm">权衡矩阵</td><td>断裂载荷 / HAZ / 颈强 / FAB 软硬四者互斥，按低弧或强度优先取舍</td><td>p46–50</td></tr></tbody></table></div><div class="note ">wirebond 为 INTEX 内训+K&amp;S 汇编，上述为厂内经验值，与第 4 章原厂十尺寸并列时注意来源。</div>
+<h3 id="s4-wirebond" style="font-size:15.5px;margin:24px 0 8px">劈刀设计规则、HAZ 与金线储存（wirebond p44–p50）</h3><div class="tw" style="max-height:none"><table><thead><tr><th>项目</th><th>数值 / 规则</th><th>出处</th></tr></thead><tbody><tr><td class="nm">劈刀 TIP</td><td>TIP ≈ Pad Pitch × 1.3</td><td>wirebond p44</td></tr><tr><td class="nm">孔径 H</td><td>H = WD + 8µm（推荐）/ +5µm（最小）</td><td>p44</td></tr><tr><td class="nm">倒角径 CD</td><td>CD = H + 10µm（推荐）/ +5µm（最小）</td><td>p44</td></tr><tr><td class="nm">劈刀寿命</td><td>分档更换；BGA 档原文作 600K+50K≠750K，算术不一致、按原文照录（原文内部不一致，保留标注）</td><td>p45</td></tr><tr><td class="nm">金线储存</td><td>20–26℃ / RH 32–60% / 6 个月</td><td>p46–50</td></tr><tr><td class="nm">HAZ 按线型</td><td>Y 350–400µm … GL-2 130–150µm（测试条件 φ25µm×2.5，非 FAB 倍率）</td><td>p48</td></tr><tr><td class="nm">权衡矩阵</td><td>断裂载荷 / HAZ / 颈强 / FAB 软硬四者互斥，按低弧或强度优先取舍</td><td>p46–50</td></tr></tbody></table></div><div class="note ">wirebond 为 INTEX 内训+K&amp;S 汇编，上述为厂内经验值，与第 4 章原厂十尺寸并列时注意来源。</div>
 </section>
 <div class="part-banner" style="margin:34px 0 6px;padding:14px 18px;border:1px solid var(--line,#ddd);border-radius:14px;background:var(--panel,#fff)"><div style="font-size:12px;letter-spacing:.12em;color:var(--ink3,#888)">第二篇 · 焊接全过程</div><div style="font-size:15px;font-weight:650;margin-top:2px">再调：成球 → 线弧 → 第二点 → 摩擦，三家同阶段相邻</div></div>
 <!-- ============ 05 firstbond ============ -->
@@ -2057,6 +2059,7 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
 
 
   <h3 id="s5-1" style="font-size:15.5px;margin:20px 0 8px">5.1 焊球质量的量化规格（与第 18 章互补）</h3>
+  <p style="font-size:12.8px;color:var(--ink3)">出处：C Advanced process adjust guideline-1st bond p3（2018，铜线）；车规列为更严 Cpk。C p18 的 IMC 推荐值 &gt;80%/&gt;75% 与 p3 车规列相同，引用时注明是哪一列。</p>
   <div class="tw" style="max-height:none">
     <table>
       <thead><tr><th style="width:150px">项目</th><th style="width:300px">标准应用</th><th>车规（更严）</th></tr></thead>
@@ -2075,7 +2078,7 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
   </div>
   <div class="note tip"><b>两个"看起来矛盾"的规格连着读：</b>Ball Size = 3–5 倍球厚，而球厚 = 线径 40–80%。所以 1mil 线（25µm）的球厚应在 10–20µm，球径应在 30–100µm——这就是为什么球偏大往往同时伴随球太扁。</div>
 
-  <div class="note warn"><b>待核（出处待回源）：</b>FAB 倍率三口径（1.2–1.5×WD / 1.5–2.5× / ≈2×）本地 6 份 ASMPT 原件均无出处，疑出缺失原件 C/02；wirebond p48 的 ×2.5 是 HAZ 测试条件、p79 的 80µm 是压扁后球径，勿引作 FAB 倍率依据。新川侧 1.2–1.5× 为新川口径，勿与 ASMPT FAB 混排。Stitch 残留 &gt;30%（疑 C 规格表）与 10.1 的 &gt;40% 残金（疑 D）分母与测试方法未回源、勿混用；wirebond p80 只有 D/E 定性判定。规格表 &gt;8 g/mil²、Cpk&gt;1.67/2.0 同疑出 C，待回源。</div>
+  <div class="note"><b>出处定版：</b>FAB 直径 1.5–2.5×WD 出 Eagle60AP p97（小球/超细间距 1.5×、大球/非细间距 2.5×）；1.2–1.5× 是劈刀孔径 H 倍率（02 p6）与新川目标 FAB 口径（CC15003-01 印刷页 3-2-184），≈2× 原件无明文、仅为中点推演，勿引作原厂值。wirebond p48 的 ×2.5 是 HAZ 测试条件、p79 的 80µm 是压扁后球径，勿引作 FAB 倍率依据。Stitch 残留两口径并列：C 规格表 stitch remain &gt;30%（C p3）；D 拉断后 &gt;40% 残金（D p3）；两原件均未定义分母与量测方法，残留要求属客户规格项（D p15）。规格表 &gt;8 g/mil²、Cpk&gt;1.67/2.0 出 C p3。</div>
 <h3 id="s5-2" style="font-size:15.5px;margin:24px 0 8px">5.2 FAB 球形状：4 种合格、4 种不合格</h3>
   <div class="grid2">
     <div class="panel pad" style="border-left:3px solid #30a14e">
@@ -2148,10 +2151,10 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
     <table>
       <thead><tr><th style="width:190px">影响因子</th><th>方向性结论</th></tr></thead>
       <tbody>
-        <tr><td class="nm">Search Speed</td><td><b>高</b> → 向下冲击力越大、球越扁更凹（弹坑风险升）；<b>低</b> → 冲击小、球更平更浅（A Aero Bond Parameter p7 明文，与原理章一致）。注：降低 Search Speed 延长 Standby 清洁作用时间是另一机制（ASM 详解 p12），不改变冲击方向</td></tr>
+        <tr><td class="nm">Search Speed</td><td><b>高</b> → 向下冲击力越大、球越扁（A p7），球底呈平/凸、凹陷浅；<b>低</b> → 冲击小，但球底凹陷更深（C p11）。「扁」指球厚/铺展、「凹深」指球底轮廓，两者方向不要合并。薄 Al 靠高速+高 Initial Force 在 Stage 1 完成变形（01b p5–p6），代价是 peeling/ball lift 风险。注：降低 Search Speed 延长 Standby 清洁作用时间是另一机制（ASM 详解 p12），不改变冲击方向</td></tr>
         <tr><td class="nm">Initial Force / Contact Force</td><td>决定球在哪个阶段被压开，是"变形阶段"的主控</td></tr>
-        <tr><td class="nm">Standby Power</td><td>待机能量，影响接触瞬间的软化程度</td></tr>
-        <tr><td class="nm">Base Power</td><td>主焊接能量，直接影响 IMC 与 Al 残留</td></tr>
+        <tr><td class="nm">Standby Power</td><td>待机能量，影响接触瞬间的软化程度；增大 → 球 less concave 且 deeper（C p12）</td></tr>
+        <tr><td class="nm">Base Power</td><td>主焊接能量，直接影响 IMC 与 Al 残留；增大 → 球边缘更深，减小 → 更浅、less concave（C p13）</td></tr>
         <tr><td class="nm">FAB 条件</td><td>球本身硬度（氧化、晶粒）决定"抗压能力"</td></tr>
       </tbody>
     </table>
@@ -2183,18 +2186,31 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
     <div class="panel pad"><h4 style="font-size:13.4px">③ Stage 4 给功率延迟</h4><p style="font-size:12.7px;color:var(--ink2);margin:4px 0">让功率输出稳定下来，避免末段能量突增。</p></div>
   </div>
 
-  <h3 id="s5-8" style="font-size:15.5px;margin:24px 0 8px">5.8 三个真实案例的结论</h3>
+  <div class="tw"><table><thead><tr><th>叠层</th><th>最佳</th><th>可用</th><th>棘手</th></tr></thead><tbody>
+<tr><td class="nm">Al 层</td><td>1.2–1.0µm</td><td>0.8µm</td><td>&lt;0.8µm（TiN/Ta）</td></tr>
+<tr><td class="nm">SiO2</td><td>2.0µm</td><td>1.5–2.0µm</td><td>&lt;1.5µm 带 via、Si 在焊盘下</td></tr>
+<tr><td class="nm">TiN/Ta</td><td>0.45–0.70µm</td><td>0.35–0.45µm</td><td>无</td></tr>
+<tr><td class="nm">NiPd</td><td colspan="3">Pd 0.3µm / Ni 1–2µm（原文并列）；Al 成分 Al+1%Si+0.5%Cu 最佳（01b p3）</td></tr>
+</tbody></table></div>
+<div class="note">阶段汇总（01b p5–p6）：变形在 Stage 1 完成、其后 Force 始终低、Stage 4 高功率+scrub 粘球、多数案例用功率延迟；0.6µm Al 案例去掉 scrub 防裂；多数案例用高 Search Speed 变形，失效为 peeling/ball lift。五案例参数简表（01b p7–p37）：Case1 MLPQ 0.6µm AlCu Initial 55g/Search 18mm/s/Contact Force 6g/Bond Force 8g/Bond Power 60DAC（p9）；Case4 Initial 110g/Contact Force 80g/Power Delay 8ms（p24）；其余 0.6/0.7/0.8/0.8µm 案例 Stage 参数见原件 p7–p37。</div>
+<h3 id="s5-8" style="font-size:15.5px;margin:24px 0 8px">5.8 三个真实案例的结论</h3>
   <div class="tw" style="max-height:none">
     <table>
       <thead><tr><th style="width:180px">现象</th><th style="width:260px">根本原因</th><th>解法</th></tr></thead>
       <tbody>
-        <tr><td class="nm">Pad crack / NSOP（QSOP24B，0.8mil Cu，60×60µm pad）</td><td>参数与夹具组合不合适，窗口夹 8 排×2 列</td><td>Mode B + Mode A 组合（打火与焊接模式切换），重新给 BL/EL</td></tr>
+        <tr><td class="nm">Pad crack / NSOP（QSOP24B，0.8mil Cu，60×60µm pad）</td><td>参数与夹具组合不合适，窗口夹 8 排×2 列</td><td>Pre-Base Mode B + Base Mode A（C p22–p23）；窗口夹 8×2、0.8mil Cu Heraeus BL 6–16.6gf/EL 6–20% 为线材规格</td></tr>
         <tr><td class="nm">Smash ball / Golf ball（材料导致）</td><td>线材本身或 FAB 条件异常，不是参数</td><td>换线材/查存储，配多段打火</td></tr>
         <tr><td class="nm">Al squeeze out（pad 2.8µm，Y 向挤铝偏大）</td><td>球在 Y 向压出过多，冲破铝墙</td><td>优化后挤铝更均匀、无冲破铝墙，截面改善</td></tr>
+        <tr><td class="nm">球扁平（SSOT23）</td><td>截面底部不平</td><td>Initial 170→120g、Contact Force 60→120g、Contact Power 200–220mW Mode B、Base 250–280mW Mode A、D-Ellipse perpen scrub 幅度 5µm/2 cycle（C p14–p17）</td></tr>
+        <tr><td class="nm">Smash ball（SOP16）</td><td>变形比不当</td><td>Deformation ratio=0.7 最佳（C p29–p33）</td></tr>
+        <tr><td class="nm">Smash ball（SOT23-6L）</td><td>球压扁异常</td><td>D-Ellipse Shape8 scrub（C p42–p49，含 buyoff 数据）</td></tr>
+        <tr><td class="nm">Ball lift/peeling（BQ24728，0.5µm Al）</td><td>薄 Al 粘不住</td><td>Enhancer，IMC &gt;75%/规格 &gt;60%（C p50–p54）</td></tr>
+        <tr><td class="nm">Al squeeze out（QFN/GEMPAK）</td><td>挤铝</td><td>优化后挤出 28→13µm、残留 0.2→2µm（C p55–p65）</td></tr>
+        <tr><td class="nm">Ag 双次打火（SOT23）</td><td>Ag 成球</td><td>36mA/0.33ms+Tail 18mA/0.33ms（C p69）；Missing/Golf 成因：standby 过高、fire angle 太小、线路径未清、2nd 参数未优化、线污染（C p71–p72）</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="note" style="margin-top:10px">线材存储与保质期是这份资料里少数"非参数"的质量项：<b>线轴超期、受潮、氧化都会直接表现为球形状异常</b>。遇到"同一套参数昨天好今天坏"，先查线材批次与开封时间。</div>
+  <div class="note" style="margin-top:10px">线材存储与保质期是这份资料里少数"非参数"的质量项：<b>线轴超期、受潮、氧化都会直接表现为球形状异常</b>。遇到"同一套参数昨天好今天坏"，先查线材批次与开封时间。C p7 Wire Shelf Life 原文未给数值。</div>
 <h3 id="supp-69">5.9 EFO / Search / Contact / Base 参数（《ASM_引线键合工艺参数详解》）</h3><p>《ASM_引线键合工艺参数详解》第4–21页，与第2、12章对照。未给量程者不标注量程，冲突数值并列。</p><div class="tw" style="max-height:none"><table><thead><tr><th>参数</th><th>要点（建议值/判据）</th><th>出处</th></tr></thead><tbody><tr><td class="nm">Tail Length 尾线长度</td><td>烧球后尾线与劈刀 Tip 建议 2~3 倍线径；过长易弯曲，过短烧球所需线长不足、易烧成小球</td><td>第4页</td></tr><tr><td class="nm">EFO Current 烧球电流</td><td>电流大：可塑型范围大、敏感材料调整范围佳，但过大有 HAZ、颈部脆化；电流小：镀钯铜线钯分布佳、HAST 抗拒力佳，但作业范围小</td><td>第5页</td></tr><tr><td class="nm">Fire Level / Spark Angle</td><td>劈刀与 E-torch 间隙 &lt;3 mil（C5+ 的 Nozzle 无摩擦劈刀即可）；Spark Angle 放电角度建议 35~40°</td><td>第6页</td></tr><tr><td class="nm">EFO Delay 烧球延迟</td><td>金线：二焊点作业完毕、拉完尾线后焊臂上升至 Fire level 后延迟烧球；铜线：由一焊点上方下降至 Fire level 后烧球。目的减少 Z 轴移动至 Fire level 时震动、稳定烧球品质。与总库「0.1–0.5 ms」口径不同（本条为时点定义），并列保留</td><td>第7页</td></tr><tr><td class="nm">FAB Settle Time</td><td>铜线烧球后延迟时间，让气体包覆 Nozzle 后稳定作业</td><td>第7页</td></tr><tr><td class="nm">Tail Current</td><td>烧球后再做第二次烧球，使钯能均匀分布于球表面；但第二次烧球易造成偏心球，不建议使用</td><td>第7页</td></tr><tr><td class="nm">FAB Block Number</td><td>最多 10 组不同的烧球参数群组</td><td>第7页</td></tr><tr><td class="nm">Gap Wide Warning Volt</td><td>利用侦测放电电压做 Gap 侦测，一般设定 3500~4500 V；设定值超过 4800 V 此功能为关闭。I=V/R 定电流下阻抗变大代表所需电压须加大，输出电压超过设定值即警告；放电回路阻抗过大需检查放电棒间隙、放电是否异常、表面污损。与总库例「C5S 约 6000 V」并列，机型不同勿直接搬</td><td>第8页</td></tr><tr><td class="nm">FAB Size</td><td>直接设定 FAB Size 作为烧球大小，机台依线径、电流大小、FAB Size 自动计算 EFO Time；理论上改变电流不改变球型大小，但可能存在计算误差</td><td>第8页</td></tr><tr><td class="nm">Reference Search Height / Search Speed (SS)</td><td>Search Height 定义焊针下降由 Profile Speed 转换至 Search Speed 的位置，须考虑 FAB Size、热板、材料高低误差范围、Search Delay、Search Time；到达 Search Level 时转换 Search Speed 等速度下降</td><td>第9页</td></tr><tr><td class="nm">Search Delay (LW)</td><td>Z 轴下降至 Search Height 以 Profile Speed 下降（Z 马达设定加速度），再以 Search Speed 等速下降，减速会有很大振动回馈于 Force Sensor，须以 Search Delay 滤除杂讯，建议 4~6 ms</td><td>第10页</td></tr><tr><td class="nm">Search Time (HW) / Search Threshold</td><td>Search Delay 后需 Search Time 给 Force Sensor 取样，1 ms 可取样 1000 次作平均、作 Force Sensor 归零调整，须保证 LW+HW 时间内劈刀不可接触作业材料或摩擦 Nozzle，否则 Force 输出皆失真；缩短 LW/HW 不会增加 UPH，应降低 Search Height 与加快 Search Speed。最低限制：[(Search Height+FAB size)/Search Speed] &gt; (LW+HW)+1。Search Threshold 与 Search Speed 定义 Impact Force 给初步球型，Force Sensor 侦测到 Impact Force 后转至 Contact 阶段</td><td>第11页</td></tr><tr><td class="nm">Standby Power 待机功率</td><td>于 Search Height 高度后输出 USG Power，直到转换 Contact 阶段时停止；球接触一焊点表面有清洁作用（降低 Search Speed 对清洁有较佳效果）。敏感材料不建议使用，会加重铝挤出、残铝变薄、Pad Peeling；二焊点不建议开启，会导致线弧震动、线弧不稳</td><td>第12页</td></tr><tr><td class="nm">Enhancer Mode（两段式 Search）</td><td>以两阶段 Search 取代一般 Search 模式，可改善一焊点球变形、球脱、Peeling。Mode setting 依球径大小预设参数（下表），此页面参数不可修改；User mode 可自行设定。Enhancer Control Mode：Normal 为 Enhancer F2 单位 g 使用 Force 侦测；Advance 为 Enhancer F2 单位 um 使用 Z 轴位置侦测。档位 A &lt;35、B 35–45、C 45–55、D 55–65、E 65–75、F &gt;75（Recommended Bonded Ball Size µm）</td><td>第13页</td></tr><tr><td class="nm">Enhancer 动作原理与设定关系</td><td>由 Search Height 以 Enhancer_S1 等速下降并输出 Standby Power；接触 Pad 表面后侦测到 Enhancer_F1 转至第二阶段；第二阶段以 Enhancer_S2 速度下降、输出 Enhancer standby power，时间为 Enhancer Delay，之后转换为 Enhancer power 至侦测达 Enhancer_F2 后转为 Contact 阶段；若 Enhancer Delay 内已达 F2 则不输出 Enhancer Power。建议：Enhancer_S1 &gt; Enhancer_S2、Enhancer_F1 &lt; Enhancer_F2、Standby Power ≤ Enhancer Standby power ≤ Enhancer Power</td><td>第14–17页</td></tr><tr><td class="nm">Initial Force 初始力</td><td>缓和 Impact Force 与 Contact Force 之间的 Force 输出，建议为 Contact Force 的 70%；作用时间很短 &lt;1 ms，不建议直接压出球型、较不稳定。二焊点则建议 Initial Force &gt; Contact Force，增加二焊点焊接时冲击力量、帮助接合</td><td>第18页</td></tr><tr><td class="nm">Contact Force / Ramp / Time / Power / Power Delay</td><td>Contact Force 定义主要球径大小：球径较大与铝电极接触面积大、需增加 Base Power 输出推力增加；反之球径小接触面积小、Base Power 能量集中，易 Peeling 及 Crack。Ramp Time 可设定爬升时间，0 ms 以最快速度达到、包含于 Contact Time 内。Contact Time 为整个 Contact Stage 作用时间。Contact Power 一般用于金线、可增加 IMC，铜线 Contact Force 较重、铝层较薄不建议使用。Contact Power Delay 确保 Contact Force 稳定时才输出 USG</td><td>第18–19页</td></tr><tr><td class="nm">Base Force / Power / Time / Power Delay</td><td>Base Force 压住球并作 USG 输出，过大抑制 USG 输出、过小劈刀与球接触点可能滑离、球与铝电极接触下压力量不足有球脱风险。Base Power 输出 USG，主要影响 IMC、Ball shear、铝挤、Pad crack。Base Time 为整个 Base Stage 作用时间。Base Power Delay 延迟输出 USG，确保劈刀在稳定 Force 输出 Power</td><td>第20页</td></tr><tr><td class="nm">Power Factor / Force Factor (DAC/g)</td><td>不同方向作 Power 与 Force 补偿，不建议使用在一焊点。Base Power Output = Base Power + |Power Factor × cosθ|；Base Force Output = Base Force + |Force Factor × cosθ|；θ 为一焊点与二焊点连线角度</td><td>第21页</td></tr></tbody></table></div></section>
 <!-- ============ 06 looplibrary ============ -->
 <section id="looplibrary">
@@ -2980,7 +2996,7 @@ const ADA_PARAMS=[
 {g:"弧节参数（跨度弧节）",id:"adaSharpHeightCoef",zh:"弧节锐度高度系数",en:"弧节锐度高度系数",min:-50,max:100,step:1,def:0,unit:"%",modes:ADA_SPAN,page:"PDF 14 截图",note:"截图示例0%，原文未讲解",desc:"截图中的锐度高度系数，未单列。模拟映射：缩放折点凸起高度（趋势假设）。"},
 {g:"弧节参数（跨度弧节）",id:"adaHorizStretch",zh:"弧节水平伸展",en:"弧节水平伸展",min:-300,max:300,step:10,def:0,unit:"um",modes:ADA_SPAN,page:"PDF 14 截图",note:"截图示例0um，原文未讲解",desc:"截图中的弧节水平伸展，未单列。模拟映射：跨度节点水平平移（趋势假设）。"},
 {g:"弧节参数（跨度弧节）",id:"adaSpanPower",zh:"弧节功率",en:"弧节功率",min:0,max:200,step:5,def:0,unit:"DAC",modes:ADA_SPAN,page:"PDF 14 截图",note:"截图示例0 DAC，原文未讲解",desc:"截图中的弧节功率，未单列。非几何参数，模拟以折角半径微变示意（趋势假设）。"},
-{g:"弧节参数（尾弧节）",id:"adaTailLen",zh:"尾弧节长度",en:"尾弧节长度(%二焊)",min:5,max:60,step:1,def:20,unit:"%",modes:ADA_TAIL,page:"PDF 12/13",note:"通常尾弧节用「%二焊」；图示尾弧节20%",desc:"尾弧节节点位置，通常用 %二焊 定义（从二焊开始计算，加上自动计算部分）。数值越大尾弧节离二焊越远。"},
+{g:"弧节参数（尾弧节）",id:"adaTailLen",zh:"尾弧节长度",en:"尾弧节长度(%二焊)",min:5,max:60,step:1,def:20,unit:"%",modes:ADA_TAIL,page:"PDF 12/13",note:"通常尾弧节用「%二焊」；p13「%（二焊）」图示尾弧结 20%（「%（一焊）」图示为 80%）",desc:"尾弧节节点位置，通常用 %二焊 定义（从二焊开始计算，加上自动计算部分）。数值越大尾弧节离二焊越远。"},
 {g:"弧节参数（尾弧节）",id:"adaTailAngle",zh:"尾弧节角度",en:"尾弧节角度",min:-85,max:85,step:1,def:20,unit:"°",modes:ADA_TAIL,page:"PDF 14（类推）",note:"未单列尾弧节角度值，按弧节角度±85°类推，标注推定",desc:"尾弧节折点角度（推定，只讲跨度弧节角度：0无折点、越大折点越高）。"},
 {g:"弧节参数（尾弧节）",id:"adaTailSharp",zh:"尾弧节锐度系数",en:"尾弧节锐度系数",min:-50,max:100,step:1,def:0,unit:"%",modes:ADA_TAIL,page:"PDF 19 截图",note:"高级参数截图示例0%，原文未讲解",desc:"高级参数页的尾弧节锐度系数，未单列。模拟映射：尾折角圆角半径（趋势假设）。"},
 {g:"拉弧参数",id:"adaTopSpeed",zh:"弧顶速度系数",en:"弧顶速度系数",min:5,max:100,step:1,def:40,unit:"%",modes:ADA_ALL,page:"PDF 16",note:"范围5%~100%暂时建议40%",desc:"移动至弧顶动作的速度，数值越大速度越快（阶段控制-弧顶高）。速度类以相对动作时间指标体现。"},
@@ -3828,7 +3844,7 @@ adaSharpLenCoef:{q:"未单列：截图弧节锐度长度系数0%。",fig:"模拟
 adaSharpHeightCoef:{q:"未单列：截图弧节锐度高度系数0%。",fig:"模拟映射为折点凸起高度（趋势假设）。",def:"截图示例0%。",src:"《ALP线弧常用功能介绍》PDF 第14页截图"},
 adaHorizStretch:{q:"未单列：截图弧节水平伸展0um。",fig:"模拟映射为跨度节点水平平移（趋势假设）。",def:"截图示例0um。",src:"《ALP线弧常用功能介绍》PDF 第14页截图"},
 adaSpanPower:{q:"未单列：截图弧节功率0 DAC。",fig:"非几何参数，模拟以折角半径微变示意。",def:"截图示例0 DAC。",src:"《ALP线弧常用功能介绍》PDF 第14页截图"},
-adaTailLen:{q:"通常为：跨度弧节1~7 用“%一焊”，尾弧节用“%二焊”；%（二焊）：从二焊开始计算这个节点的位置（加上自动计算部分）",fig:"PENTA实拍标注跨度弧节1与尾弧节1；定义单位图示尾弧节80%（%一焊）/20%（%二焊）。",def:"图示尾弧节20%（%二焊）。",src:"《ALP线弧常用功能介绍》PDF 第12/13页"},
+adaTailLen:{q:"通常为：跨度弧节1~7 用“%一焊”，尾弧节用“%二焊”；%（二焊）：从二焊开始计算这个节点的位置（加上自动计算部分）",fig:"PENTA实拍标注跨度弧节1与尾弧节1；定义单位图示尾弧节80%（%一焊）/20%（%二焊）。",def:"p13「%（二焊）」图示尾弧结 20%（「%（一焊）」图示为 80%）（%二焊）。",src:"《ALP线弧常用功能介绍》PDF 第12/13页"},
 adaTailAngle:{q:"未单列尾弧节角度；跨度弧节角度规则为0无折点、越大折点越高、范围±85°。",fig:"模拟按弧节角度规则类推，标注推定。",def:"推定默认20°。",src:"《ALP线弧常用功能介绍》PDF 第14页（类推）"},
 adaTailSharp:{q:"未单列：高级参数截图尾弧节锐度系数0%。",fig:"模拟映射为尾折角圆角半径（趋势假设）。",def:"截图示例0%。",src:"《ALP线弧常用功能介绍》PDF 第19页截图"},
 adaTopSpeed:{q:"弧顶速度系数：移动至弧顶动作的速度，数值越大速度越快，范围5%~100%暂时建议40%",fig:"阶段控制-弧顶高：定义弧顶到一焊上方的动作；弧顶高一致性补偿暂时固定关闭。",def:"暂时建议40%。",src:"《ALP线弧常用功能介绍》PDF 第16页"},
@@ -4064,7 +4080,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
       <thead><tr><th style="width:150px">参数</th><th style="width:170px">范围</th><th style="width:90px">默认</th><th>说明与坑</th></tr></thead>
       <tbody>
         <tr><td class="nm">Neck type</td><td>Standard / Ultralow</td><td>Standard</td><td>选不同，下面显示的参数也不同</td></tr>
-        <tr><td class="nm">Neck height（Std）</td><td>~1000µm</td><td class="en">30.0µm</td><td>在球与弧顶之间加的那个"辅助 kink"高度，提高 neck 稳定性；<b>超过 100µm 且 reverse 角 55° 会加大 neck damage 风险</b>；高于 loop height 时会被自动改成与 loop height 相同</td></tr>
+        <tr><td class="nm">Neck height（Std）</td><td>30～1000µm（CC15003-01 设定/说明，标准 30µm）</td><td class="en">30.0µm</td><td>在球与弧顶之间加的那个"辅助 kink"高度，提高 neck 稳定性；<b>neck height ≤100µm 且 neck reverse angle ≥55° 时颈部损伤风险升高</b>（ICP MAX 印刷页 8）；loop height ≤100µm 且 reverse angle 55° 亦风险升高（印刷页 9）；高于 loop height 时会被自动改成与 loop height 相同</td></tr>
         <tr><td class="nm">Neck angle（Std）</td><td>−60~60°</td><td class="en">0.0°</td><td>形成 kink 所需的反向角；设 0 时 neck height 变灰不可设；用此功能 UPH 会下降</td></tr>
         <tr><td class="nm">Loop height</td><td>50~1000µm</td><td class="en">150.0µm</td><td>"线弧支起部分"的高度，即 Z 轴要上升的量</td></tr>
         <tr><td class="nm">Reverse angle</td><td>−80~80°</td><td class="en">45.0°</td><td>为形成支起部分，Z 在 XY 方向需移动的距离；<b>45° 时实际弧高≈设定值</b>；设 0 则 loop height 变灰；<b>0° 时弧高落在 60–75µm</b>，这种情形改用 Low2-Loop；<b>负值 → 45–50µm 超低弧</b></td></tr>
@@ -4125,12 +4141,12 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
     </table>
   </div>
 
-  <div class="note warn"><b>跨章冲突待回源（ICP MAX 原件不在本地）：</b>Reverse US 默认 7.5 作 50、26.5 反向超音波标准作 0；Span length 比例默认 7.4 作 30%、26.5 上边1长度比例标准作 25%；Loop height 范围 7.2 作 50~1000µm、26.5 线环高度 50~2000µm、ICP 族 20~1000µm。三处并列保留，勿任选一值作标准，待 ICP MAX 原件裁决。</div>
+  <div class="note"><b>ICP 口径定版：</b>Reverse US 标准值两说：ICP-Multi Max 模式（ICP MAX MJ5000W216-01 p.21）与 CC15003-01 说明文（§3-2-3-9）作 50；CC15003-01 标准 ICP-MULTI 设定值表（§3-2-3-13）作 0。按机台实际模式取用，勿跨模式照抄。Span length 30～7000µm 或 1～99%、标准 600µm/30%（ICP MAX 印刷页 17；CC15003-01 说明文与设定表同），25% 属另一线环家族、非冲突。ICP-MULTI 线环高度范围两说：Max 模式与说明文作 50～1000µm，标准设定值表作 20～1000µm，标准值同为 150µm；其他线环家族的 50～2000µm 与此无关。Reverse counter：Max/说明文 0～15 标准 1，设定表 1～15 标准 1。Wire feed length：Max/说明文 −1000～2000µm 标准 0，设定表 −1000～1000µm。X/Y offset：Max 与设定表 −500～500µm，说明文 X/Y 倾作 −50～50（疑不同项或旧版残留）。</div>
 <h3 id="s7-6" style="font-size:15.5px;margin:24px 0 8px">7.6 从 Standard 迁到 Max：六步</h3>
   <div class="tl">
     <div class="tl-item"><div class="tl-n">1</div><div class="tl-b"><h4>Loop ctrl 改 Max</h4><p>先把模式切过去，其余按下面五步照做。</p></div></div>
     <div class="tl-item"><div class="tl-n">2</div><div class="tl-b"><h4>三个值不动</h4><p><b>Loop height、Span length、Reverse angle</b> 沿用原参数，不需要改。</p></div></div>
-    <div class="tl-item"><div class="tl-n">3</div><div class="tl-b"><h4>Neck type = Standard 时</h4><p>Smoothness 参考原来的 <b>Reverse motion</b> 值：Arc→0%、Slop→0%（Linear）、Curve→60–80%。若是 BGA-xxx-Loop 系列，按 Neck form 换算：Norm→50%、Sp1→0%。</p></div></div>
+    <div class="tl-item"><div class="tl-n">3</div><div class="tl-b"><h4>Neck type = Standard 时</h4><p>Smoothness 参考原来的 <b>Reverse motion</b> 值：Arc→0%、Slop→0%、Linear→50%、Curve→60～80%（ICP MAX 印刷页 10）。若是 BGA-xxx-Loop 系列，按 Neck form 换算：Norm→50%、Sp1→0%。</p></div></div>
     <div class="tl-item"><div class="tl-n">4</div><div class="tl-b"><h4>Neck type = Ultralow 时</h4><p>Neck reverse 参数不用改。</p></div></div>
     <div class="tl-item"><div class="tl-n">5</div><div class="tl-b"><h4>Loop top 复位</h4><p>点 Loop top 标签的 <b>Reset</b>，初始化 wire feed length、Arc End Pos Adjust 等。</p></div></div>
     <div class="tl-item"><div class="tl-n">6</div><div class="tl-b"><h4>速度给满再微调</h4><p>Reverse speed 与 Loop speed 先设 <b>100%</b>，之后按实际形状微调。Max 模式下同一参数在不同 group 间弧高差异小，<b>建议适当合并 group 数量</b>。</p></div></div>
@@ -4144,20 +4160,20 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 <h3 id="s8-1">8.1 使用前确认</h3>
 <p>ALP 目的：软件根据不同高度差、线长、线弧模型自动加载默认参数，用户仅调试几个关键参数即可达到较为理想的弧形；目前建议针对 UPH 要求相对宽松、线弧要求高的产品或个别线号分组使用（提速相关功能优化中）（第4页）。软件版本需升级至 V79-26-09-05 及以上，配置文件 ALPEnable=TRUE（后续会优化到菜单）（第5页）。首次由 26-09-05 以前版本升级需安装 IPP：复制软件包 IPP 文件夹到桌面，打开 SETUP 安装、等待约 1 分钟，安装完成软件自动关闭窗口（第6页）。切换方法：先对程序中不同高度差的线号分组（如一焊晶圆1→二焊支架、一焊晶圆2→二焊支架），选择 ALP-LOOP、加载数据库选择是，再根据跨度弧节数量需求选择线弧模型 QA（1 个弧节）/ SQ（2 个弧节）/ PENTA（3 个弧节）（第8页）。<b>线弧调试完成后不要切换线弧模型，否则默认参数会覆盖当前参数</b>（第19页）。</p>
 <h3 id="s8-2">8.2 三模型与弧节构成</h3>
-<p>基础参数调整「基础弧节/弧节一」；弧节参数定义基础弧节到二焊之间的跨度弧节；拉弧参数定义弧顶到二焊动作；高级参数为线弧补偿等特殊功能（第9、10、14、18页）。QA 无跨度弧节，SQ 为基础+跨度弧节1，PENTA 为基础+跨度弧节1+尾弧节；跨度弧节可启用 1~7（第12页）。</p>
+<p>基础参数调整「基础弧节/弧节一」；弧节参数定义基础弧节到二焊之间的跨度弧节；拉弧参数定义弧顶到二焊动作；高级参数为线弧补偿等特殊功能（第10、12–14、16–17、19页）。QA 无跨度弧节，SQ 为基础+跨度弧节1，PENTA 为基础+跨度弧节1+尾弧节；跨度弧节可启用 1~7（第12页）。</p>
 <h3 id="s8-3">8.3 基础参数</h3>
 <div class="tw" style="max-height:none"><table><thead><tr><th>参数</th><th>要点</th><th>出处</th></tr></thead><tbody><tr><td class="nm">弧节高度（基础弧节/弧节一）</td><td>调整基础弧节高度，数值越大线弧越高；截图 150 µm（图示 120/170/220），未给量程</td><td>第10页</td></tr><tr><td class="nm">弧节角度（基础）</td><td>调整弧节一反向角度，范围 5~85°、通常 20~55°（截图 30°）；影响线弧直立段垂直度，角度越大越前倾、越小越后仰</td><td>第10页</td></tr><tr><td class="nm">弧节放线速度 / 弧节折弯速度</td><td>范围 5%~100%，暂时建议放线 40%、折弯 10%</td><td>第10页</td></tr><tr><td class="nm">基础组截图参数（仅截图值）</td><td>放线补偿 −10 µm、弧节折弯形状 iArc（截图值；固定指令原文只针对跨度第二页 p14）、下压参数 XY/Z 0%、平滑系数 0%、J 线角度 0°、线弧弧节高度系数 0%、线弧高度模式自动</td><td>第10页截图</td></tr></tbody></table></div>
 <h3 id="s8-4">8.4 弧节参数</h3>
 <div class="tw" style="max-height:none"><table><thead><tr><th>参数</th><th>要点</th><th>出处</th></tr></thead><tbody><tr><td class="nm">跨度弧节构成</td><td>QA 无跨度弧节；SQ 跨度弧节1；PENTA 跨度弧节1+尾弧节。跨度弧节右侧圆圈点亮为已启用、列表显示 ON；调整时注意切换到对应跨度弧节。跨度弧节可启用至 1~7，只讲启用与定义单位、未逐节参数化</td><td>第12页</td></tr><tr><td class="nm">弧节长度定义单位（四选一）</td><td>%（一焊）从一焊按比例计算节点位置；µm（一焊）从一焊按数值计算；%（二焊）/µm（二焊）从二焊计算（加上自动计算部分）。通常跨度弧节1~7 用「%一焊」、尾弧节用「%二焊」</td><td>第13页</td></tr><tr><td class="nm">弧节长度（跨度）</td><td>调整跨度弧节跨度距离（按产品需要，如将跨度弧节放在晶圆边缘位置）；截图 40%（%一焊）</td><td>第14页</td></tr><tr><td class="nm">弧节角度（跨度）</td><td>结合弧节长度控制节点高度；角度 0 为无折点，越大折点越高，范围 ±85°、通常 ±60°（截图 20°）。尾弧节角度未单列，按弧节角度类推（推定）</td><td>第14页</td></tr><tr><td class="nm">跨度组暂时固定值</td><td>放线速度建议 40%、折弯速度 10%、锐度速度 10%（范围均 5%~100%）；第二页弧节折弯形状固定用 iArc；其他参数使用默认值</td><td>第14页</td></tr><tr><td class="nm">弧节组截图参数</td><td>弧节平滑 0%、锐度角度 0°、锐度长度/高度系数 0%、水平伸展 0 µm、弧节功率 0 DAC、J 线角度 0°、弧节高度系数 0 µm、锐度形状 Arc、水平拉伸速度 10</td><td>第12–14页截图</td></tr></tbody></table></div>
 <h3 id="s8-5">8.5 拉弧参数</h3>
 <div class="tw" style="max-height:none"><table><thead><tr><th>参数</th><th>要点</th><th>出处</th></tr></thead><tbody><tr><td class="nm">阶段控制-弧顶高（子菜单）</td><td>定义弧顶到一焊上方的动作设置，与拉弧为相互独立的子菜单。弧顶高一致性补偿暂时固定关闭；弧顶速度系数建议 40%、一焊上方速度系数建议 10%（范围 5%~100%）；其他参数使用默认值</td><td>第16页</td></tr><tr><td class="nm">阶段控制-拉弧（子菜单）</td><td>定义一焊上方到二焊动作。拉弧一致性补偿暂时固定关闭；拉弧速度系数建议 10%（范围 5%~100%）；其他参数使用默认值</td><td>第17页</td></tr><tr><td class="nm">拉弧组截图参数</td><td>运动形状控制圆弧1/iArc、运动形状系数 100/−100%、预弧节控制关闭（贴地/下压）、预弧节运动形状线性、着陆弧节高度 100 µm/偏移 −100 µm、弧节下压高度 −20 µm/偏移 0 µm、Z 速度系数 100%、Z/X/Y FFC 0</td><td>第16–17页截图</td></tr></tbody></table></div>
-<div class="note "><b>8.5 截图清单分属：</b>弧顶高子菜单（p16：一致性补偿关、弧顶 40%、一焊上方 10%）与拉弧子菜单（p17：一致性补偿关、拉弧 10%）为两个独立子菜单；圆弧1/iArc、100/−100%、贴地/下压、着陆 100/−100µm、弧节下压 −20/0µm、Z 速度 100% 等截图值须按 p16/p17 分属，勿混配。</div>
+<div class="note"><b>8.5 截图清单分属：</b>p16 弧顶高子菜单：运动形状控制圆弧1、运动形状系数 100%、预弧节控制关闭（贴地）、着陆弧节高度 100µm/偏移 −100µm；p17 拉弧子菜单：运动形状控制 iArc、运动形状系数 −100%、预弧节控制关闭（下压）、弧节下压高度 −20µm/偏移 0µm、Z 速度系数 100%；预弧节运动形状线性、Z/X/Y FFC 0 两页相同。</div>
 <h3 id="s8-6">8.6 高级参数与固定项</h3>
 <div class="tw" style="max-height:none"><table><thead><tr><th>参数</th><th>要点</th><th>出处</th></tr></thead><tbody><tr><td class="nm">线弧 Y 补偿</td><td>高级参数为线弧补偿等特殊功能；线弧 Y 自动补偿暂时固定关闭，其他参数使用默认值</td><td>第19页</td></tr><tr><td class="nm">高级组截图参数</td><td>放线逻辑 4、智能加速关闭、尾弧节锐度系数 0%、线弧线夹关、拉弧一致性系数 50%、线角度四周补偿关、弧顶高度（按放线长度）OFF、着陆弧节控制 OFF、放线补偿偏移量 0/最短 0/平均 0/最长 0 µm、放线补偿系数 100%、放线功率 0 DAC、着陆运动中搜索 OFF</td><td>第19页截图</td></tr><tr><td class="nm">固定项清单</td><td>折弯形状 iArc 固定；跨度速度类暂时固定（40/10/10%）；弧顶高/拉弧一致性补偿暂时固定关闭；线弧 Y 自动补偿暂时固定关闭</td><td>第14、16、17、19页（p15 为分隔页，拉弧一致性在 p17）</td></tr></tbody></table></div>
 <h3 id="s8-7">8.7 与 ASM / 新川定义差异对照</h3>
 <div class="tw" style="max-height:none"><table><thead><tr><th>项目</th><th>阿达 ALP</th><th>ASM</th><th>新川 UTC-5000</th></tr></thead><tbody><tr><td class="nm">基础弧形调法</td><td>弧节高度 + 弧节角度（5~85°，越大越前倾）</td><td>RH/RD/RDA，RD 须 &lt; RH、建议 RD=RH×80%（详解第45–47页）</td><td>Reverse angle 标准 45°（超低弧负值）</td></tr><tr><td class="nm">平台/跨度定义</td><td>弧节长度四定义单位：%一焊/µm一焊/%二焊/µm二焊</td><td>Span Length 线长百分比（建议 ≤75%）或 Fixed Length µm</td><td>Span 为距 PAD 比例/长度（Percentage/Length from PAD）</td></tr><tr><td class="nm">模型命名</td><td>QA（1 弧节）/ SQ（基础+跨度1）/ PENTA（基础+跨度1+尾弧节）</td><td>Q/Square/Penta/M 子模式群 + EasiCu 1/2/3kink</td><td>ICP-Multi / 经典 STDa、SQRa、Ma、LOW2 等</td></tr><tr><td class="nm">默认参数来源</td><td>软件按高度差、线长、线弧模型自动加载默认参数，用户只调几个关键参数</td><td>预设子模式参数 + Auto/DBS 由 Loop Height 推 RH/RD/RDA</td><td>模式标准值表 + 程序设定</td></tr><tr><td class="nm">勿套用提醒</td><td>无 RH/RD 80% 规则、无 Reverse angle 45° 标准；调试后勿切换模型（默认覆盖）</td><td>RD≥RH 颈部损伤风险；Span &gt;75% 不建议</td><td>Reverse angle=0 弧高变灰等机台行为不可搬</td></tr></tbody></table></div>
 <div class="note">边界：跨度弧节 2~7 只讲启用与定义单位；尾弧节角度按弧节角度类推（推定）；截图参数只列截图值。</div>
-<h3 id="s8-8" style="font-size:15.5px;margin:24px 0 8px">8.8 ALP 开关/选择类项与模拟器量程边界</h3><div class="tw" style="max-height:none"><table><thead><tr><th>组</th><th>开关/选择类项（截图值）</th><th>出处</th></tr></thead><tbody><tr><td class="nm">基础</td><td>折弯形状 iArc、线弧高度模式自动、线弧调整模式标准线弧</td><td>ALP p10</td></tr><tr><td class="nm">跨度</td><td>第二页锐度形状 Arc、水平拉伸速度 10、弧节水平拉伸线夹控制、J 线角度/弧节高度系数 0µm</td><td>p14</td></tr><tr><td class="nm">拉弧</td><td>运动形状控制（弧顶圆弧1/拉弧 iArc）、运动形状系数 100/−100%、预弧节控制/形状、Z/X/Y FFC 0、一致性补偿关</td><td>p16–17</td></tr><tr><td class="nm">高级</td><td>放线逻辑 4、智能加速关、线弧线夹关、线角度四周补偿关、弧顶高度（按放线）OFF、着陆控制 OFF、放线补偿最短/平均/最长 0µm、放线功率 0 DAC、着陆搜索 OFF</td><td>p18–19</td></tr><tr><td class="nm">表头行</td><td>线号 2、跨度 3000.0µm、参考焊点晶元1-支架、组号、焊线配置 OFF</td><td>截图</td></tr></tbody></table></div><div class="note "><b>模拟器边界：</b>6.7 阿达 36 控件中截图-only 控件量程（如弧节高度 50–400µm、放线补偿 −100~100µm 及平滑/锐度/系数/着陆类 min/max）为模拟推定、原文未给，面板已注趋势假设者按推定读；开关类项未做控件，以上表为准。研磨终止偏移原文亦作「研磨动作之前」疑应为之后（阿达培训 p12），待核。</div>
+<h3 id="s8-8" style="font-size:15.5px;margin:24px 0 8px">8.8 ALP 开关/选择类项与模拟器量程边界</h3><div class="tw" style="max-height:none"><table><thead><tr><th>组</th><th>开关/选择类项（截图值）</th><th>出处</th></tr></thead><tbody><tr><td class="nm">基础</td><td>折弯形状 iArc、线弧高度模式自动、线弧调整模式标准线弧</td><td>ALP p10</td></tr><tr><td class="nm">跨度</td><td>第二页锐度形状 Arc、水平拉伸速度 10、弧节水平拉伸线夹控制、J 线角度/弧节高度系数 0µm</td><td>p14</td></tr><tr><td class="nm">拉弧</td><td>运动形状控制（弧顶圆弧1/拉弧 iArc）、运动形状系数 100/−100%、预弧节控制/形状、Z/X/Y FFC 0、一致性补偿关</td><td>p16–17</td></tr><tr><td class="nm">高级</td><td>放线逻辑 4、智能加速关、线弧线夹关、线角度四周补偿关、弧顶高度（按放线）OFF、着陆控制 OFF、放线补偿最短/平均/最长 0µm、放线功率 0 DAC、着陆搜索 OFF</td><td>p19</td></tr><tr><td class="nm">表头行</td><td>线号 2、跨度 3000.0µm、参考焊点晶元1-支架、组号 2、焊线配置 OFF</td><td>截图</td></tr></tbody></table></div><div class="note "><b>模拟器边界：</b>6.7 阿达 36 控件中截图-only 控件量程（如弧节高度 50–400µm、放线补偿 −100~100µm 及平滑/锐度/系数/着陆类 min/max）为模拟推定、原文未给，面板已注趋势假设者按推定读；开关类项未做控件，以上表为准。研磨终止偏移原文亦作「研磨动作之前」疑应为之后（阿达培训 p12），按原文照录。</div>
 </section>
 <!-- ============ 09 ada-seq ============ -->
 <section id="ada-seq">
@@ -4251,7 +4267,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
     <div class="panel pad"><h4 style="font-size:13.4px">② 瓷嘴印良好</h4><p style="font-size:12.6px;color:var(--ink2);margin:4px 0">印子清晰、完整、居中；印偏或印浅说明接触面或平行度有问题。</p></div>
     <div class="panel pad"><h4 style="font-size:13.4px">③ 无撕裂</h4><p style="font-size:12.6px;color:var(--ink2);margin:4px 0">焊点边缘无撕开、无起皮，特别是尾部。</p></div>
     <div class="panel pad"><h4 style="font-size:13.4px">④ 无破损 / 断尾</h4><p style="font-size:12.6px;color:var(--ink2);margin:4px 0">引脚镀层不能被打穿，线尾要完整（重尾撕裂的判定基准）。</p></div>
-    <div class="panel pad"><h4 style="font-size:13.4px">⑤ 拉断模式达标</h4><p style="font-size:12.6px;color:var(--ink2);margin:4px 0">拉断后 <b>&gt;40% 残金</b>（残留金属面积占比），说明断在线上而不是焊点上。（并列口径：规格表作 stitch remain &gt;30%，两值待核、以产品规格为准。）</p></div>
+    <div class="panel pad"><h4 style="font-size:13.4px">⑤ 拉断模式达标</h4><p style="font-size:12.6px;color:var(--ink2);margin:4px 0">拉断后 <b>&gt;40% 残金</b>（D p3），说明断在线上而不是焊点上。Stitch 残留两口径并列：C 规格表作 stitch remain &gt;30%（C p3，标准/车规同值）；D 第二点质量要求作拉断后 &gt;40% 残金（D p3）。两份原件均未定义残留率分母与量测方法，且残留要求属客户规格项（D p15），验收以产品/客户规格为准，勿把 30% 与 40% 当同一判据混用。</p></div>
     <div class="panel pad" style="border:1px solid var(--line2)">
       <h4 style="font-size:13.4px">经验补充</h4>
       <p style="font-size:12.6px;color:var(--ink2);margin:4px 0">实际判定还要看拉断位置的<b>分布</b>：都断在颈部说明第二点过强、线被拉细了，这不是好事，得回头降 base power。</p>
@@ -4282,15 +4298,16 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
     <table>
       <thead><tr><th style="width:190px">失效</th><th style="width:320px">主要成因</th><th>对策方向</th></tr></thead>
       <tbody>
-        <tr><td class="nm">Misplaced Stitch（错位）</td><td>落点偏、X/Y 向的偏移补偿不足、框架位移</td><td>核对 X/Y Offset、Device Offset；查压板与框架是否移动；必要时降低 Search Speed 2</td></tr>
-        <tr><td class="nm">Fish Tail（鱼尾不良）</td><td>Base Force 不足、Tail 参数不匹配、劈刀磨损</td><td>提 Base Force、改 Tail Power/Time、换刀（0151）</td></tr>
-        <tr><td class="nm">2nd Bond Non-Stick（NSOL）</td><td>功率/力不足、镀层氧化、落点悬空、scrub 无效</td><td>提 Base Power→Base Force→加 scrub；查引脚是否翘起、压板是否压平</td></tr>
-        <tr><td class="nm">Heel Crack（根部裂）</td><td>scrub 过大、loop 拉得太紧、颈部弯曲半径过小</td><td>降 Scrub Amplitude、降 Pull Ratio、增大 Neck Angle</td></tr>
+        <tr><td class="nm">Misplaced Stitch（错位）</td><td>VLL/pattern/lead alignment/zoom off center、夹持问题（D p6）</td><td>逐项核对 VLL、pattern、lead alignment、zoom 中心与夹持</td></tr>
+        <tr><td class="nm">Fish Tail（鱼尾不良）</td><td>power/force 太低、落点太靠引脚边缘、劈刀磨损/脏/选错、Base 参数不足（D p7）</td><td>加力/功率、重教落点、换刀、2nd scrub（SPC 取正）+X power</td></tr>
+        <tr><td class="nm">2nd Bond Non-Stick（NSOL）</td><td>落点、劈刀未触面、送线脏、力校准、夹具、材料、参数（D）</td><td>逐项查落点/触面/送线/力校准/夹具/材料，再调参数</td></tr>
+        <tr><td class="nm">Heel Crack（根部裂）</td><td>Base power 太高、引脚弹跳、劈刀选型不对（D p10）</td><td>降功率或改 scrub、查 LF 装夹、选更大 FA 劈刀</td></tr>
       </tbody>
     </table>
   </div>
 
-  <h3 id="s10-5" style="font-size:15.5px;margin:24px 0 8px">10.5 一个真实的前后对照（原文 p24）</h3>
+  <div class="note">D 案例补充：Zero power concept（D p11–p18：SOT363 micro crack、Contact hold/Pre-Base 变形/Base stick/Release 保残留、wire pull &gt;12g/60% remain、stitch pull &gt;9g/30% remain）；Zero landing LHC -12 解 stitch crack（p17–p18）；Ag tail short 与 drive-in 检查、force ramp 减 drive-in（p19–p22）；大 Tip 换刀例 SU-24058→SU-24063、18µm Ag stitch pull 均值 2.92g/Cpk 0.90（p26–p30）；0.7mil Au 小力+scrub 解低 stitch pull（p31–p34：spec &gt;2.8g、结果 min 3.46/max 5.78/avg 4.91g；Au 易变形，大力/大 scrub 使 stitch 大而美但拉力低，要做厚不要做大；细线 search speed ≤10mm/s）。</div>
+<h3 id="s10-5" style="font-size:15.5px;margin:24px 0 8px">10.5 一个真实的前后对照（原文 p24）</h3>
   <p style="font-size:13.2px;color:var(--ink2)">下面是资料里给的一组 before / after 参数——它说明"调不动"时的真实动作往往是<b>一串方向一致的微调</b>，不是一项猛改。</p>
   <div class="tw" style="max-height:none">
     <table>
@@ -4575,7 +4592,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   </div>
 
   <div class="tabpane active" id="a-efo">
-    <div class="note">成球段决定「球的直径、圆度、硬度」，是后面一切的前提。球径经验值 = 线径的 <b>1.2–1.5 倍</b>；球太小压不住焊盘，太大会顶到相邻 pad。（口径并列：另有 FAB = 线径 1.5～2.5 倍、≈2 倍两说，目标球径与 FAB 直径口径待核，勿混用。）</div>
+    <div class="note">成球段决定「球的直径、圆度、硬度」，是后面一切的前提。ASMPT FAB 直径 = 线径的 <b>1.5–2.5 倍</b>（小球/超细间距 1.5×、大球/非细间距 2.5×，Eagle60AP p97）；球太小压不住焊盘，太大会顶到相邻 pad。（1.2–1.5× 是劈刀孔径 H 倍率与新川目标 FAB 口径，勿混用。）</div>
     <div class="cards" data-v="ASMPT" data-g="EFO"><div class="pc key">
     <div class="pc-h">
       <div><div class="pc-name">烧球电流<span class="star" title="标记">★</span></div>
@@ -6165,7 +6182,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
       <dt>调整</dt><dd>数值越大，输出越偏"前重"，适合硬焊盘；越小越平缓。</dd>
       <dt>风险</dt><dd>与输出重复调整→两个变量一起变，无法归因。</dd>
     </dl>
-    <div class="pc-app"><b>应用</b>−5~10，标准 4。这是输出波形的起振形状，不是频率。数值越大起振越缓，薄焊盘往上调、厚 Al 往下调。</div>
+    <div class="pc-app"><b>应用</b>−5~10，标准 4。这是输出波形的起振形状，不是频率。数值越大起始功率倍率越高、输出越偏前重（+10→7.0×UsPwr，标准 4→1.75×，0→1.0×，−5→0.25×；约 3ms 内回到 UsPwr，CC15003-01 印刷页 3-2-19）；越小起振越缓。薄焊盘怕冲击往小调，硬焊盘要破氧化往大调。</div>
   </div><div class="pc key">
     <div class="pc-h">
       <div><div class="pc-name">搜索高度<span class="star" title="标记">★</span></div>
@@ -7282,13 +7299,13 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
           <tr><td class="nm">焊接时间</td><td>3.0 – 150.0 ms</td><td>0.1</td><td>7.0</td><td>5.0</td><td>7.0</td></tr>
           <tr><td class="nm">超音波模式</td><td>−5 – 10</td><td>1</td><td>4</td><td>4</td><td>4</td></tr>
           <tr><td class="nm">搜索负载</td><td>3.0 – 300.0 gf</td><td>0.1</td><td>20.0</td><td>50.0</td><td>20.0</td></tr>
-          <tr><td class="nm">超音波补正方向</td><td>No / XY / Quadrant</td><td>—</td><td>No</td><td>No</td><td>No</td></tr>
-          <tr><td class="nm">超音波 X 输出 / 1-3</td><td>50 – 200 %</td><td>1</td><td>100</td><td>100</td><td>100</td></tr>
-          <tr><td class="nm">超音波 Y 输出 / 2-4</td><td>50 – 200 %</td><td>1</td><td>100</td><td>100</td><td>100</td></tr>
-          <tr><td class="nm">焊接力补正方向</td><td>No / XY / Quadrant</td><td>—</td><td>No</td><td>No</td><td>No</td></tr>
+          <tr><td class="nm">超音波补正方向</td><td>No / XY / Quadrant</td><td>—</td><td>—</td><td>No</td><td>No</td></tr>
+          <tr><td class="nm">超音波 X 输出 / 1-3</td><td>50 – 200 %</td><td>1</td><td>—</td><td>100</td><td>100</td></tr>
+          <tr><td class="nm">超音波 Y 输出 / 2-4</td><td>50 – 200 %</td><td>1</td><td>—</td><td>100</td><td>100</td></tr>
+          <tr><td class="nm">焊接力补正方向</td><td>No / XY / Quadrant</td><td>—</td><td>—</td><td>No</td><td>No</td></tr>
           <tr><td class="nm">焊接力 X 输出 / 1-3</td><td>50 – 200 %</td><td>1</td><td>100</td><td>100</td><td>100</td></tr>
           <tr><td class="nm">焊接力 Y 输出 / 2-4</td><td>50 – 200 %</td><td>1</td><td>100</td><td>100</td><td>100</td></tr>
-          <tr><td class="nm">接地前超音波模式</td><td>Yes / No</td><td>—</td><td>No</td><td>No</td><td>—</td></tr>
+          <tr><td class="nm">接地前超音波模式</td><td>Yes / No</td><td>—</td><td>No</td><td>No</td><td>No</td></tr>
           <tr><td class="nm">接地前超音波输出</td><td>0, 10 – 999</td><td>1</td><td>0</td><td>0</td><td>—</td></tr>
           <tr><td class="nm">超音波变更模式</td><td>Yes / No</td><td>—</td><td>No</td><td>No</td><td>—</td></tr>
           <tr><td class="nm">超音波变更前输出</td><td>0, 10 – 999</td><td>1</td><td>0</td><td>0</td><td>—</td></tr>
@@ -7299,7 +7316,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
           <tr><td class="nm">变更前负载</td><td>3.0 – 300.0 gf</td><td>0.1</td><td>50.0</td><td>50.0</td><td>—</td></tr>
           <tr><td class="nm">负载变更前时间</td><td>0.0 – 250.0 ms</td><td>0.1</td><td>0.0</td><td>0.0</td><td>—</td></tr>
           <tr><td class="nm">负载变更时间</td><td>0.0 – 250.0 ms</td><td>0.1</td><td>12.0</td><td>12.0</td><td>—</td></tr>
-          <tr><td class="nm">焊接开始迟延时间</td><td>0.0 – 255.0 ms</td><td>0.1</td><td colspan="3">按品种设定</td></tr>
+          <tr><td class="nm">焊接开始迟延时间</td><td>0.0 – 255.0 ms</td><td>0.1</td><td>0.0</td><td>0.0</td><td>0.0</td></tr>
         </tbody>
       </table>
     </div>
@@ -8447,7 +8464,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
     <td>−5 – 10（步长 1）<div style="font-size:11.5px;color:var(--ink3)">默认 4</div></td>
     <td>微调超声输出的时间包络（能量在时间段内的分布形态）。</td>
   </tr><tr class="det" style="display:none"><td></td><td colspan="6" style="background:var(--line2);font-size:12.6px">
-    <b>调整方向：</b>数值越大，输出越偏"前重"，适合硬焊盘；越小越平缓。<br><b>风险：</b>与输出重复调整→两个变量一起变，无法归因。<br><b>实际应用：</b>−5~10，标准 4。这是输出波形的起振形状，不是频率。数值越大起振越缓，薄焊盘往上调、厚 Al 往下调。<br><span class="tag g">关键参数</span>
+    <b>调整方向：</b>数值越大，输出越偏"前重"，适合硬焊盘；越小越平缓。<br><b>风险：</b>与输出重复调整→两个变量一起变，无法归因。<br><b>实际应用：</b>−5~10，标准 4。这是输出波形的起振形状，不是频率。数值越大起始功率倍率越高、输出越偏前重（+10→7.0×UsPwr，标准 4→1.75×，0→1.0×，−5→0.25×；约 3ms 内回到 UsPwr，CC15003-01 印刷页 3-2-19）；越小起振越缓。薄焊盘怕冲击往小调，硬焊盘要破氧化往大调。<br><span class="tag g">关键参数</span>
   </td></tr><tr class="r" data-i="109">
     <td style="color:var(--ink3);cursor:pointer">▸</td>
     <td class="nm">搜索高度<div class="en">Search Height</div></td>
@@ -9414,7 +9431,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
         <tr><td>精度</td><td>±2.5µm @3σ；PR 精度 ±0.37µm</td><td>以 RPS 闭环补正保证刀心与球心一致（每根线自检）</td></tr>
         <tr><td>细间距</td><td>30µm @0.6mil；Lead pitch 80µm（Lead Locator）</td><td>依靠 RPS + 劈刀选型，细间距能力取决于配置</td></tr>
         <tr><td>弧高下限</td><td>&lt;40µm（Escargot / Bell）</td><td>ICP-Multi-Loop 多段折线，按点插控制点</td></tr>
-        <tr><td>速度</td><td>&lt;60ms / 2mm Q loop；UPH 较 Eagle60 高约 10 倍（待核）</td><td>资料未给统一 UPH，按机型与配置（单/双导轨）变化</td></tr>
+        <tr><td>速度</td><td>&lt;60ms / 2mm Q loop；电容不粘检测 10x faster、成球监控 8x faster（Eagle60AP p22，非 UPH）</td><td>资料未给统一 UPH，按机型与配置（单/双导轨）变化</td></tr>
         <tr><td>换品种</td><td>&lt;4 分钟（同型框架）/ &lt;5 分钟（换框架类型）</td><td>硬件换型九步 + 程序调用（第 23 章），耗时取决于压板/隔板是否需换</td></tr>
         <tr><td>扩展能力</td><td>Escargot / Flex / Bell 线弧、BSOB 植球（10.9）、可编程光学、球成形监控</td><td>Bump 植球（CUT-STD / REV / T）、接地焊接、ICP</td></tr>
       </tbody>
@@ -9545,12 +9562,13 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 
 
   <h3 id="s18-1" style="font-size:15.5px;margin:18px 0 8px">18.1 验收规格（ASMPT 原厂推荐 / 汽车级）</h3>
+  <p style="font-size:12.8px;color:var(--ink3)">出处：C Advanced process adjust guideline-1st bond p3（2018，铜线）；车规列为更严 Cpk。</p>
   <div class="tw" style="max-height:none">
     <table>
       <thead><tr><th>项目</th><th>标准应用规格</th><th>汽车级规格</th><th>说明</th></tr></thead>
       <tbody>
         <tr><td class="nm">球剪切 Ball Shear</td><td>&gt; 8 g/mil²，无剥离、无裂纹，Cpk &gt; 1.67</td><td>同左，Cpk &gt; 2.0</td><td>外球（outer ball）要求 &gt; 10 g/mil²</td></tr>
-        <tr><td class="nm">线拉力 Wire Pull / Stitch Pull</td><td>无 ball lift；stitch remain &gt; 30%（并列：10.1 作拉断后 &gt;40% 残金，口径待核）</td><td>同左，Cpk &gt; 2.0</td><td>绝对值取决于线径与线材</td></tr>
+        <tr><td class="nm">线拉力 Wire Pull / Stitch Pull</td><td>无 ball lift；stitch remain &gt; 30%（C p3；D p3 第二点质量要求作拉断后 &gt;40% 残金，两口径并列，见下注）</td><td>同左，Cpk &gt; 2.0</td><td>绝对值取决于线径与线材</td></tr>
         <tr><td class="nm">楔形 Stitch</td><td>无裂纹、无鱼尾；宽 2–4 WD，长 2–4 WD</td><td>同左</td><td>WD = 线径</td></tr>
         <tr><td class="nm">Al 残留</td><td>10% – 40%（占 Al 层厚度）</td><td>同左</td><td>过多=没焊透，过少=焊穿/裂纹</td></tr>
         <tr><td class="nm">IMC 覆盖率</td><td>&gt; 75%（均值），&gt; 70%（单点）</td><td>&gt; 80%（均值），&gt; 75%（单点）</td><td>Cu 线需做截面或腐蚀法</td></tr>
@@ -9596,10 +9614,10 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
       <p style="font-size:13.2px;color:var(--ink2);margin-top:0">球剪切的<b>数值</b>只说明强度，<b>失效模式</b>才说明工艺健康度。五种模式：</p>
       <ul class="tight" style="font-size:13.2px;color:var(--ink2)">
         <li><b>Ball Lifting（球抬起）</b>：数值低 + IMC 差 → 直接判 FAIL，不论数值多少；</li>
-        <li><b>Ball Shearing（球内剪切）</b>：IMC 存在 → 数值合格即 PASS（Cu 线常见 Al 剪切）；</li>
+        <li><b>Ball Shearing（球内剪切）</b>：IMC 存在 → 数值合格即 PASS（Cu 为 Al shear、Au 为 Ball shear，04 p5）；</li>
         <li><b>Peeling（剥离）</b>：界面分离，多与污染/功率不足/Release 过快有关；</li>
         <li><b>Cratering（弹坑）</b>：硅片被打裂，最严重，直接关联 Initial Force 与 Search Speed；</li>
-        <li><b>Other</b>：劈刀干涉、铝层被推挤等。</li>
+        <li><b>Other</b>：setup errors（剪切刀落点太高/太低、试片浮动），该读数应剔除（04 p7）。</li>
       </ul>
     </div>
     <div class="panel pad">
@@ -9607,6 +9625,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
       <div class="note warn" style="margin-bottom:0">判定闭环建议：<b>球剪切数值 + 失效模式 + 截面 + IMC 覆盖率 + Al 残留</b> 五项一起看，缺一项都可能漏判。</div>
     </div>
   </div>
+<div class="note">线拉失效五模式（04 p10–p11）：1/5 焊盘或引脚 lift-off FAIL、2/4 颈部/根部断 PASS（拉力合格时）、3 线身断 PASS、peeling/cratering FAIL；与 18.5 A–E 点（wirebond 口径）并列标注来源。Eagle60AP 线拉五等级（p119）：1 Ball Lift Poor、2 Neck/HAZ Good、3 Wire Very good、4 Weld Good、5 Stitch Lift Poor；钩位 1/3 线长（p117）。超低弧实测（Eagle60AP p146）：Bell 40–47/均值 44µm、Escargot 32–42/均值 37µm。</div>
 <h3 id="s18-4" style="margin-top:26px">18.4 焊好的六个前提（比参数更前面）</h3>
   <p>原厂把影响键合质量的因素归纳成六项，参数只占其中两项。排查时按这个顺序走，能省掉一半试错：</p>
   <div class="grid3">
@@ -9665,7 +9684,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
         <li>CA BGA Stagger 内圈 320–240µm、外圈 150–100µm；MCP CA Stack 1L/2L 85–35µm</li>
         <li>MCM 单 die 150–100µm；CA Liner 单 die 150–100µm；Combo 2L 150–100µm；Others 315–225µm（wirebond p83）</li>
       </ul>
-      <p style="font-size:12.8px;color:var(--ink3);margin-top:6px">量测：工具显微镜 200X（wirebond p83 明文）；另一说 20X 出处不在本资料、待核，勿与 p83 混用。抽样 8 根线 / 芯片。</p>
+      <p style="font-size:12.8px;color:var(--ink3);margin-top:6px">量测：工具显微镜 200X（wirebond p83 明文）；另一说 20X 出处不在 37 份资料内（保留标注），勿与 p83 混用。抽样 8 根线 / 芯片。</p>
     </div>
   </div>
 
@@ -9673,7 +9692,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   <div class="panel pad">
     <p style="font-size:13.4px">推球读到的是"力"，要比较不同球径的工艺水平，需换算成<b>剪切强度 BSS</b>：</p>
     <p style="font-size:13.4px;text-align:center;margin:10px 0">\[ BSS=\frac{BSR}{\pi \cdot BCD^{2}/4}\;(\text{g/mil}^{2}) \]</p>
-    <p style="font-size:13.4px">其中 BSR 为推球读数（g）、BCD 为球接触直径。门槛出处分三套、量纲不同勿混用：①规格表（应力）&gt;8、外球 &gt;10 g/mil²、Cpk&gt;1.67、车规 &gt;2.0，疑出缺失原件 C、待回源；②wirebond INTEX 厂内规（力值 g，p76/77/87，推球与拉力各 Cpk≥1.33，见 18.5）；③BSS 公式（p85）只给公式、未给门槛。&gt;6.0 g/mil² 一说本地原件无出处（疑 04/C），待核，勿作"行业常用"引用。g 力值与 g/mil² 应力须经 BCD 换算才可比较；同时要求 <b>IMC 覆盖率 &gt; 75%</b>（蚀刻后观察焊盘残留的金属间化合物面积占比）。</p>
+    <p style="font-size:13.4px">其中 BSR 为推球读数（g）、BCD 为球接触直径。门槛出处分三套、量纲不同勿混用：①C 规格表（应力，p3）内球 &gt;8、外球 &gt;10 g/mil²、Cpk&gt;1.67、车规 &gt;2.0；②wirebond INTEX 厂内规（力值 g，p76/77/87，Cpk≥1.33，见 18.5）；③Eagle60AP 金线培训稿（p121）剪切强度 &gt;6.0 g/mil²、IMC 覆盖 &gt;75%，与 C 的 &gt;8 分属不同文件/线材。BSS 公式见 04 p8 与 wirebond p85，均只给公式。g 力值与 g/mil² 应力须经 BCD 换算才可比较；同时要求 <b>IMC 覆盖率 &gt; 75%</b>（蚀刻后观察焊盘残留的金属间化合物面积占比）。</p>
     <p style="font-size:13.4px;margin-top:8px">IMC 厚度随时间按扩散规律增长：</p>
     <p style="font-size:13.4px;text-align:center;margin:10px 0">\[ X=K\sqrt{t},\qquad K=C\,e^{-E/RT} \]</p>
     <p style="font-size:13.4px">X 为 IMC 厚度、t 为时间、K 随温度指数上升。这解释了为什么"焊完当时合格、过炉或高温存储后失效"：界面在继续长，过厚即脆。控制手段不是加大功率，而是把温度与时间压到"刚好长够"的窗口。</p>
@@ -9714,7 +9733,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
     </ul>
     <p style="font-size:13px;color:var(--ink3);margin-top:6px">所有记录要能回答一个问题：<b>这次不合格，是参数漂了、耗材老了，还是来料变了？</b>三者对应完全不同的处置（调参 / 换件 / 找供应商）。</p>
   </div>
-<h3 id="s18-10" style="font-size:15.5px;margin:24px 0 8px">18.10 推球窗口表、ASTM 与 BITS 参数（wirebond p76/p79/p84/p111）</h3><div class="tw" style="max-height:none"><table><thead><tr><th>项目</th><th>判据</th><th>出处</th></tr></thead><tbody><tr><td class="nm">推球按窗口 W</td><td>W≥90µm→≥30g；80–90µm→≥25g；≤80µm→≥20g；Cpk≥1.33、无球脱无缺铝</td><td>wirebond p76</td></tr><tr><td class="nm">推球按 pad opening</td><td>≥105µm→&gt;40g … 40–49µm→&gt;8g（见 18.5）</td><td>p87</td></tr><tr><td class="nm">拉力按距离</td><td>≤150mil 且 φ1.2–1.3→≥7g；&gt;150mil→≥5g；φ1.0→≥4g；Cpk≥1.33</td><td>p77</td></tr><tr><td class="nm">ASTM</td><td>Shear &gt;20g、Pull 5–10g；1.2mil 线 Ball Height 20µm / Ball Size 80µm（压扁球径）</td><td>p79</td></tr><tr><td class="nm">推球工具位置</td><td>距垫面 3–5µm</td><td>p84</td></tr><tr><td class="nm">BITS 参数</td><td>参数表与灵敏度注记见原文；SHTL default 10% 与表内 75% 原文不一致，照录标注</td><td>p111</td></tr></tbody></table></div><div class="note ">以上为 INTEX 厂内规（力值 g），与 5.1/18.1 规格表（应力 g/mil²、Cpk&gt;1.67/2.0，疑出 C 待回源）量纲不同，须经 BCD 换算才可比较。</div>
+<h3 id="s18-10" style="font-size:15.5px;margin:24px 0 8px">18.10 推球窗口表、ASTM 与 BITS 参数（wirebond p76/p79/p84/p111）</h3><div class="tw" style="max-height:none"><table><thead><tr><th>项目</th><th>判据</th><th>出处</th></tr></thead><tbody><tr><td class="nm">推球按窗口 W</td><td>W≥90µm→≥30g；80–90µm→≥25g；≤80µm→≥20g；Cpk≥1.33、无球脱无缺铝</td><td>wirebond p76</td></tr><tr><td class="nm">推球按 pad opening</td><td>≥105µm→&gt;40g … 40–49µm→&gt;8g（见 18.5）</td><td>p87</td></tr><tr><td class="nm">拉力按距离</td><td>≤150mil 且 φ1.2–1.3→≥7g；&gt;150mil→≥5g；φ1.0→≥4g；Cpk≥1.33</td><td>p77</td></tr><tr><td class="nm">ASTM</td><td>Shear &gt;20g、Pull 5–10g；1.2mil 线 Ball Height 20µm / Ball Size 80µm（压扁球径）</td><td>p79</td></tr><tr><td class="nm">推球工具位置</td><td>距垫面 3–5µm</td><td>p84</td></tr><tr><td class="nm">BITS 参数</td><td>参数表与灵敏度注记见原文；SHTL default 10% 与表内 75% 原文不一致，照录标注</td><td>p111</td></tr></tbody></table></div><div class="note ">以上为 INTEX 厂内规（力值 g），与 5.1/18.1 规格表（C p3，应力 g/mil²、Cpk&gt;1.67/2.0）量纲不同，须经 BCD 换算才可比较。</div>
 </section>
 <!-- ============ 19 defectmap ============ -->
 <section id="defectmap">
@@ -10016,7 +10035,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
       <h3 id="h3-121" style="font-size:15px;margin-bottom:6px">新川 UTC-5000 要点</h3>
       <ul class="tight" style="font-size:13.2px;color:var(--ink2)">
         <li>EFU-50 打火电源，分 <b>细线 Fine / 粗线 Large</b> 两种量程（时间 0.05–2.00 / 0.10–7.00 ms，电流 10–50 / 50.1–200 mA）；</li>
-        <li>目标 FAB 直径 10–200 µm（标准 25 µm），推荐取线径的 1.2–1.5 倍，靠"补偿"微调；</li>
+        <li>目标 FAB 直径 10–200 µm（标准 25 µm），推荐取线径的 1.2–1.5 倍（新川口径，CC15003-01 印刷页 3-2-184；勿与 ASMPT FAB 1.5–2.5× 混排），靠"补偿"微调；</li>
         <li>RPS 光学定位系统：双通道（选 2），可设 chip / device / frame 三种校正频率；</li>
         <li>NSOP Recovery 0/1/2 次自动补焊 + 相机确认球是否存在；</li>
         <li>线环模式丰富：STD / BGA-LONG / BGA-SHORT / CSP-LOW / CSP-HIGH / MCP-LOW / ICP-MULTI 等。</li>
@@ -10035,7 +10054,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
           <tr><td class="nm">H</td><td>Hole 孔径</td><td>走线孔，决定线的自由度和颈部强度</td><td>H ≈ 线径 + 40% 左右（常用 1.2–1.5 × WD）；太小→线被刮伤、断颈；太大→球顶塌陷</td></tr>
           <tr><td class="nm">CA</td><td>Cone Angle 锥角</td><td>球根部过渡锥面</td><td>角度越大根部越"陡"，颈部强度高但球根部易压伤</td></tr>
           <tr><td class="nm">T</td><td>Tip 尖端直径</td><td>接触焊盘的端面外径</td><td>必须小于焊盘/间距，避免压到钝化层；T 偏大会压出"光环"</td></tr>
-          <tr><td class="nm">FA</td><td>Face Angle 端面角</td><td>端面与外锥的夹角，影响球根形状与 second bond 楔形</td><td>细间距常用小角度（约 4–8°），一般间距可用 11° 左右</td></tr>
+          <tr><td class="nm">FA</td><td>Face Angle 端面角</td><td>端面与外锥的夹角，影响球根形状与 second bond 楔形</td><td>细间距 11°（pitch &lt;90µm 可到 11–15°），常规非细间距 4–8°（02 劈刀 p13；Eagle60AP p88 按 pitch 分档）</td></tr>
           <tr><td class="nm">OR / IC</td><td>Inner Chamfer / 内锥</td><td>引导 FAB 自定心</td><td>IC 段越平滑，球越正；与打火后球径配合</td></tr>
           <tr><td class="nm">TL / TS</td><td>Tip Length / Tip 段</td><td>决定劈刀伸出换能杆的长度与刚性</td><td>过长会共振、阻抗漂移；换刀后必须重测阻抗与频率</td></tr>
         </tbody>
@@ -10046,18 +10065,19 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 
   <div class="grid2">
     <div class="panel pad">
-      <div class="note warn"><b>待核：</b>劈刀 FA 角度第 4 章（疑出缺失原件 02）与 21.1 两处方向相反（细间距 11°/常规 4–8° vs 细间距小角度 4–8°/一般 11°），必有一错，待 02 原件裁决，选刀时以劈刀厂商规格为准。</div>
+      <div class="note">FA 按 pad pitch 分档（Eagle60AP p88）：pitch &gt;100µm → FA 0/4°；~90–100µm → 4/8/11°；&lt;90µm → 11/15°。与 02 p13 方向一致：间距越小 FA 越大。</div>
 <h3 id="s21-2" style="font-size:15px;margin-bottom:8px">21.2 换劈刀五步（新川现场教程）</h3>
       <div class="tl" style="margin-top:4px">
         <div class="tl-item"><div class="tl-n">1</div><div class="tl-b"><h4>换刀（Change CAP）</h4><p>拆旧 cap、装新 cap，劈刀顶端略高于换能杆；用治具 J10805 卡住 cap 边缘，降下换能杆、镊子轻碰让 cap 落到治具台面，再锁紧；最后 cap 寿命清零。</p></div></div>
-        <div class="tl-item"><div class="tl-n">2</div><div class="tl-b"><h4>测高</h4><p>确认加热块高度使 Lead 焊接高度为 <b>900 ± 50 µm</b>；Edit → Bond Level Set → Automatic Set 自动测高。超出 850–950 时到 Machine Management → Machine Specific → Indexer Adjustment → Heater Block 【Adjust】做自动校准。</p></div></div>
+        <div class="tl-item"><div class="tl-n">2</div><div class="tl-b"><h4>测试阻抗与频率</h4><p>只选高频 <b>152 kHz</b>，Tuning Start 多点几次到数值稳定；阻抗 Reset 后 Calibration Start，合格范围 <b>0.5–1.0</b>，建议 <b>0.6–0.7</b>。</p></div></div>
         <div class="tl-item"><div class="tl-n">3</div><div class="tl-b"><h4>RPS 校正</h4><p>高倍镜头十字对中 → 低倍对中（提示时选 NO，不要选 YES）→ 高度降到 2000 左右逐格下降，让 CAP 停在标准位置，XY 双向确认灯光 → Start 自动校正 → Auto set → Finish。</p></div></div>
-        <div class="tl-item"><div class="tl-n">4</div><div class="tl-b"><h4>测试阻抗与频率</h4><p>只选高频 <b>152 kHz</b>，Tuning Start 多点几次到数值稳定；阻抗 Reset 后 Calibration Start，合格范围 <b>0.5–1.0</b>，建议 <b>0.6–0.7</b>。</p></div></div>
+        <div class="tl-item"><div class="tl-n">4</div><div class="tl-b"><h4>测高</h4><p>确认加热块高度使 Lead 焊接高度为 <b>900 ± 50 µm</b>；Edit → Bond Level Set → Automatic Set 自动测高。超出 850–950 时到 Machine Management → Machine Specific → Indexer Adjustment → Heater Block 【Adjust】做自动校准。</p></div></div>
         <div class="tl-item"><div class="tl-n">5</div><div class="tl-b"><h4>PF Offset</h4><p>打一根线确认点位是否偏移；偏了就在高倍下用方向键对点 → Fix Offset → 切低倍同法确认 → OK。</p></div></div>
       </div>
     </div>
     <div class="panel pad">
-      <h3 id="s21-3" style="font-size:15px;margin-bottom:8px">21.3 其他现场校正</h3>
+      <p>换劈刀后调整三项（Capillary Change Training p.4）：RPS base teaching、US calibration、Preliminary bond stage set。规格：US 频率 152±2.5kHz，US 阻抗 0.4～1.60（与换劈刀教程的现场推荐 0.5～1.0、优选 0.6～0.7 并列看：前者为原厂规格带，后者为现场优选带）。焊点确认走 PF Offset（Machine Management-Machine Specific-PF Offset，p.6）；治具清洁与保管见原件 pp.7～8。</p>
+<h3 id="s21-3" style="font-size:15px;margin-bottom:8px">21.3 其他现场校正</h3>
       <details><summary>成型气体流量表（SMC PFM710S-C6-A）</summary><div class="dbody">
         量程 0.2–10 L/min，耐压 0.75 MPa；接线 棕 +24V / 蓝 0V / 黑 Out1 / 白 Out2；气路左进右出。<br>
         按键：S 按一下进 Out1/Out2 设定；长按 3 秒进/出模式；长按 5 秒 Lock/Unlock；上下键调数位；上下同按 1 秒复位；S+下 5 秒设密码。<br>
@@ -10075,7 +10095,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
       </div></details>
       <details><summary>RPS 校正频率与 FAM</summary><div class="dbody">
         Edit → Running Condition（Product Data）里勾选"打线前自动校正 cap 位置"。频率四模式：chip（芯片）/ device（单元）/ frame（框架）+ 间隔数（0 = 不间隔）。建议选"按设定频率持续检测"而不是"不校正"。<br>
-        FAM：用 RPS 测 FAB 直径，可设上下偏差、超限动作（建议 Display Only 不停机）、测量单位与间隔；开启后打线变慢，确认 FAB 正常后应关闭。
+        FAM：用 RPS 测 FAB 直径。RPS 校正触发另有两种（RPS应用教程）：按设定线数校正（普通产品不推荐）；焊接开始时校正三选——不校正 / 每次开始校正 / 设定时间后校正。PF Offset 的虚拟框架形状与尺寸可设定，以改善对位，可设上下偏差、超限动作（建议 Display Only 不停机）、测量单位与间隔；开启后打线变慢，确认 FAB 正常后应关闭。
       </div></details>
       <details><summary>偏心球（高尔夫球）根因树</summary><div class="dbody">
         ① 下降时 FAB 收不进 CD 口：线路径不畅（换劈刀、清洗张力器与线夹）、线尾弯曲（产品浮动 / 2nd bond 压痕过深 / 降 tail cut 速度）；<br>
@@ -10223,7 +10243,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
     </table>
   </div>
   <div class="note"><b>看报警的顺序：</b>先看代码类别（015x 是耗材寿命、02xx 是识别与搬送、04xx 是高度、09xx 是焊接本体），再看原因列。015x 系列全是"寿命计数到了"，不是故障——换件+复位即可，别去调参数。</div>
-<div class="note "><b>口径：</b>22.7 报警三级（红 X/橙 !/蓝 i）来自作业员操作手册，与操作说明书及 29 章的警告/错误两分法口径不同，勿混读。Operator Training for SPIL 内容已融进本章、无单独出处标注，数值待回源。</div>
+<div class="note "><b>口径：</b>22.7 报警三级（红 X/橙 !/蓝 i）来自作业员操作手册，与操作说明书及 29 章的警告/错误两分法口径不同，勿混读。Operator Training for SPIL（23 页，2021-1）落位本章 22.1～22.7：金线安装 11 件器具（p.3）、SPARK 需 F1+F3（p.5）、六个操作员画面（p.8）、报警三级与常见码（pp.18～22）。</div>
 <h3 id="s22-8" style="margin-top:26px">22.8 日常作业：料盒、换针、对位、穿线、流量</h3>
   <p>这一节是新川操作手册第 4 章的浓缩版，全部是"每天都要做、做错就整批报废"的动作。顺序按现场一天的节奏排。</p>
 
@@ -10488,7 +10508,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   <div class="grid2">
     <div class="panel pad">
       <h4 style="font-size:13.8px">装加热块</h4>
-      <p style="font-size:12.8px;color:var(--ink2);margin:4px 0">掰开活动固定块 → 装到底座。宽框架（&gt;60mm 的情况）要先加宽底座</p>
+      <p style="font-size:12.8px;color:var(--ink2);margin:4px 0">掰开活动固定块 → 装到底座。宽框架（&gt;60mm 的情况）要先加宽底座。注：原件两页均作『窄框架/60um』，疑笔误；&lt;60mm 拆/收窄底座，&gt;60mm 加宽底座</p>
       <h4 style="font-size:13.8px;margin-top:8px">校加热块水平</h4>
       <p style="font-size:12.8px;color:var(--ink2);margin:4px 0">摄像机十字光标取加热块边缘，<b>CHESS 模式</b>下右键让 Y 方向移动，看边缘是否走平；不平调底座 4 颗固定螺丝。</p>
     </div>
@@ -10502,7 +10522,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   <h3 id="s23-4" style="font-size:15.5px;margin:24px 0 8px">23.4 阶段四：定中心与宽度（第 7–10 步）</h3>
   <div class="tl">
     <div class="tl-item"><div class="tl-n">7</div><div class="tl-b"><h4>设加热块中心点</h4><p>Machine management → Machine specific → Indexer Adjustment → <b>Feeder Center Offset X</b> 的 [Adjust]。十字线对准加热块<b>左上角第一对称点</b> → Next。</p></div></div>
-    <div class="tl-item"><div class="tl-n">8</div><div class="tl-b"><h4>第二点自动算中心</h4><p>机头自动移到由两点算出的中心，对准<b>右下角第二对称点</b> → Next → Finish。两点选反了中心会整体偏半个加热块。</p></div></div>
+    <div class="tl-item"><div class="tl-n">8</div><div class="tl-b"><h4>第二点自动算中心</h4><p>对准<b>右下角第二对称点</b> → Next，机头自动移至计算中心 → Finish。两点选反了中心会整体偏半个加热块。</p></div></div>
     <div class="tl-item"><div class="tl-n">9</div><div class="tl-b"><h4>放框架、调轨道宽度</h4><p>[DEVICE CLAMP] 开压板 → 放 Lead Frame → [Half clamp] 微张 → [FRAME] 进 Frame width set。</p></div></div>
     <div class="tl-item"><div class="tl-n">10</div><div class="tl-b"><h4>定宽</h4><p>用方向键调轨道宽度，手动在轨道内推框架确认间隙，[SET] 设定 → [OK] 保存。间隙过大框架会歪，过小会卡料。</p></div></div>
   </div>
@@ -11025,7 +11045,8 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 <!-- ============ 25 progmanual ============ -->
 <section id="progmanual">
   <div class="sec-h"><span class="no">25</span><h2>新川：使用说明书·画面、菜单与工具全解</h2><span class="chip chip-s">新川</span></div>
-  <p class="sec-sub">来源《UTC-5000NeoCu 使用说明书》<b>CC15003-01（794 页）</b>第 1、2、3 章＋坐标编辑（章号归属待回源，坐标编辑属第 3 章体系，见 23.13 的 3-1）／基础参数／顺序设定／检测参数／BIM／引线框／料盒＋第 5 章向导。前几章讲的是"要设什么值"，这一章讲<b>这些值藏在哪一屏、按哪个键进去、按什么顺序动</b>——它是把前面所有参数落到手指上的那一层。</p>
+  <p class="sec-sub">来源《UTC-5000NeoCu 使用说明书》<b>CC15003-01（794 页）</b>第 1、2、3 章＋坐标编辑（属第 3 章 3-1，3-1-1～3-1-24 共 24 个编号子节）／基础参数／顺序设定／检测参数／BIM／引线框／料盒＋第 5 章向导。前几章讲的是"要设什么值"，这一章讲<b>这些值藏在哪一屏、按哪个键进去、按什么顺序动</b>——它是把前面所有参数落到手指上的那一层。</p><div class="note warn"><b>版本警告：</b>第 25、26 章以 CC15003-01（794 页）结构与节号为准。CC15003-02（877 页）同为完整 NeoCu 使用说明书，但新增 Cu 相关线环内容（§3-2-3-5）与 NEO-STEP（§3-2-3-6），其后节号顺延（线环家族 §3-2-3-7～3-2-3-11、Bump §3-2-3-12、Spark §3-2-3-13、不粘 §3-2-3-14、设定值表 §3-2-3-15）。-02 机台查节号时勿直接套用本章编号，Cu/NEO-STEP 参数本指南未收录。</div>
+
 
   <div class="note tip"><b>先记住这套机器的"三层地图"：</b>① <b>运行画面（蓝底）</b>——只生产、只看结果，不改程序；② <b>编辑画面（橙底）</b>——改坐标、改参数、改检测；③ <b>机器管理</b>——改机器本身的基准（相机、Z、RPS、送料器、权限）。<b>底色就是权限提示</b>：蓝底动参数改不动，橙底才会真正写进品种文件。</div>
 
@@ -11123,7 +11144,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
     </div>
   </div>
 
-  <h3 id="s25-7" style="font-size:15.5px;margin:26px 0 8px">25.7 坐标编辑 19 个子项（一）：先把"认得出"做对</h3>
+  <h3 id="s25-7" style="font-size:15.5px;margin:26px 0 8px">25.7 坐标编辑 24 个编号子节（3-1-1～3-1-24），本节归纳其中 19 个功能项（一）：先把"认得出"做对</h3>
   <p style="font-size:13.4px;color:var(--ink2)">坐标编辑是编辑画面里体量最大的一屏。它的子项不是并列的 19 个功能，而是<b>四层</b>：认得出（模板/认识点）→ 找得准（校正点/管脚定位）→ 焊得对（焊点/引线）→ 特殊工艺（接地/交错/多芯片）。这一节讲第一、二层。</p>
   <div class="tw" style="max-height:none">
     <table class="tb">
@@ -11413,13 +11434,13 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 </section>
 <!-- ============ 26 skparams ============ -->
 <section id="skparams">
-  <div class="sec-h"><span class="no">26</span><h2>新川焊接参数全表（443 口径 / 实列 506 行）</h2><span class="chip chip-s">新川</span></div>
-  <p class="sec-sub">来源《UTC-5000NeoCu 使用说明书》<b>3-2-3 焊接参数一览表（p.149–375，226 页）</b>与 <b>3-2-3-13 各参数的设定值（p.336–375）</b>。这是这台机器上"能改的每一个数"的完整清单——<b>443 项</b>，按原厂的六个画面群分组，逐项给出设定范围、步长、标准设定，能对上原文的还附了原厂说明。第 13 章给的是"六组参数的逻辑（另附设定值总表）"，这一章给的是"完整清单"。</p>
+  <div class="sec-h"><span class="no">26</span><h2>新川焊接参数全表（443 行）</h2><span class="chip chip-s">新川</span></div>
+  <p class="sec-sub">来源《UTC-5000NeoCu 使用说明书》CC15003-01 <b>3-2-3 焊接参数一览表</b>与 <b>§3-2-3-13 各参数的设定值（印刷页 3-2-203～3-2-241，PDF 336～374）</b>。这是这台机器上"能改的每一个数"的完整清单——<b>443 项</b>，按原厂的六个画面群分组，逐项给出设定范围、步长、标准设定，能对上原文的还附了原厂说明。第 13 章给的是"六组参数的逻辑（另附设定值总表）"，这一章给的是"完整清单"。</p>
 
   <div class="note tip"><b>为什么这张表值得单独一章：</b>原厂把参数按"编辑对象 × 模式"组织——同一个名字（如"搜索高度"）在 1st Bond、2nd Bond、Bump Bond 下是三个独立的数；同一个画面在 STD／3STEP／M-STEP／D-STITCH 下又是不同的参数集。<b>只记名字不记"在哪一层"，调机时一定会改错层。</b>本表保留原厂的层级，就是为了让你在改之前先确认"我现在改的是哪一层"。</div>
 
   <h3 id="s26-1" style="font-size:15.5px;margin:24px 0 8px">26.1 这张表怎么读</h3>
-<div class="note warn"><b>计数口径：</b>六组声称 88+53+13+233+40+16=443，但正文实列 88+62+13+279+48+16=<b>506 行</b>（26.3 多 9、26.5 多 46、26.6 多 8，26.5 族表 5 行不计）。443 疑为原厂设定值表（3-2-3-13）条目数、506 为合并一览展开行数，来源口径待回源 CC15003 原件；按行数点表以 506 为准，勿把多出的 63 行当误录删除。数值转录与早期全解逐行比对无漂移，但对原厂一致性待原件核。</div>
+<div class="note"><b>计数口径：</b>第 26 章共列 443 行参数（六组：88+53+13+233+40+16）。443 是指南自数行数，不是原厂声称总数（CC15003-01/-02 原文均无「443」字样）。</div>
   <div class="grid2">
     <div class="panel pad">
       <p style="font-size:13.2px;color:var(--ink2)"><b>五个字段：</b></p>
@@ -11447,7 +11468,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 
 <p class="tcap">多列含义：①1st Bond ②2nd Bond ③Bump Bond。<b>〃</b>＝与左侧同值（已省略显示），<b>—</b>＝该项不适用（原厂"---"）。</p><div class="tw" style="max-height:none"><table class="tb tt"><thead><tr><th style="width:190px">参数名</th><th style="width:230px">设定范围</th><th style="width:74px">步长</th><th style="width:150px">标准设定</th><th>原厂说明（节选）</th></tr></thead><tbody><tr><td class="nm">搜索高度</td><td>0.0～1000.0 μm／〃</td><td class="c">0.1／〃</td><td class="c">150.0／100.0／150.0</td><td class="d">焊接的焊针下降时，开始搜索焊针端头接触高度（切换搜索速度）的高度。</td></tr><tr><td class="nm">搜索速度</td><td>1.0～80.0 mm/s／〃</td><td class="c">0.1／〃</td><td class="c">12.0／15.0／12.0</td><td class="d">设定搜索高度范围内（在前项设定）的焊针下降速度。数据变大时下降速度快。</td></tr><tr><td class="nm">搜索速度(轻负载)</td><td>1.0～8.0 mm/s／〃</td><td class="c">0.1／〃</td><td class="c">4.0／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波输出时间</td><td>0.0～150.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">5.0／〃</td><td class="d">设定焊接的压焊时间（超声波震荡时间）</td></tr><tr><td class="nm">超音波输出</td><td>0, 10～999／〃</td><td class="c">1／〃</td><td class="c">250／300／250</td><td class="d">设定超声波震荡器的震荡输出功率。</td></tr><tr><td class="nm">焊接力</td><td>3.0～300.0 gf／〃</td><td class="c">0.1／〃</td><td class="c">20.0／50.0／20.0</td><td class="d">设定焊接时的压焊负载。</td></tr><tr><td class="nm">焊接时间</td><td>3.0～150.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">7.0／5.0／7.0</td><td class="d">设定焊接时的负载时间。负载与超声波的各个焊接参数的相互关系如下图所示。接地DelayS-FrcFcChgFrcFcTimeFcPreTime</td></tr><tr><td class="nm">超音波模式</td><td>-5～10／〃</td><td class="c">1／〃</td><td class="c">4／〃</td><td class="d">设定超声波的震荡波形。增减超声波震荡波形的形成速度。在3 段的震荡设定中，仅1 段发震荡作时的“超音波模式”为有效。</td></tr><tr><td class="nm">搜索负载</td><td>3.0～300.0 gf／〃</td><td class="c">0.1／〃</td><td class="c">20.0／50.0／20.0</td><td class="d">—</td></tr><tr><td class="nm">超音波补正方向</td><td>—／No/XY/Quadrant／〃</td><td class="c">—／—／—</td><td class="c">—／No／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波X 输出／1-3</td><td>—／50～200 %／〃</td><td class="c">—／1／〃</td><td class="c">—／100／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波Y 输出／2-4</td><td>—／50～200 %／〃</td><td class="c">—／1／〃</td><td class="c">—／100／〃</td><td class="d">—</td></tr><tr><td class="nm">焊接力补正方向</td><td>—／No/XY/Quadrant／〃</td><td class="c">—／—／—</td><td class="c">—／No／〃</td><td class="d">—</td></tr><tr><td class="nm">焊接力X 输出／1-3</td><td>—／50～200 %／〃</td><td class="c">—／1／〃</td><td class="c">—／100／〃</td><td class="d">—</td></tr><tr><td class="nm">焊接力Y 输出／2-4</td><td>—／50～200 %／〃</td><td class="c">—／1／〃</td><td class="c">—／100／〃</td><td class="d">—</td></tr><tr><td class="nm">接地前超音波模式</td><td>Yes/No／〃</td><td class="c">—／—／—</td><td class="c">No／〃</td><td class="d">设定是否使用接地前的超声波震荡功能。提高焊接面与引线的焊接性。设定Yes 使用接地前超声波震荡功能No不使用接地前超声波震荡功能</td></tr><tr><td class="nm">接地前超音波输出</td><td>0, 10～999／〃</td><td class="c">1／〃</td><td class="c">0／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波变更模式</td><td>Yes/No／〃</td><td class="c">—／—／—</td><td class="c">No／〃</td><td class="d">设定从焊针接地到焊接超声波输出开始为止的超声波震荡模式。设定Yes 使用超声波切换功能No不使用超声波切换功能</td></tr><tr><td class="nm">超音波变更前输出</td><td>0, 10～999／〃</td><td class="c">1／〃</td><td class="c">0／〃</td><td class="d">设定超声波变更时的输出。“超音波变更模式”选择为“Yes”时可以设定。</td></tr><tr><td class="nm">超音波变更前时间</td><td>0.0～255.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">0.0／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波变更输出</td><td>0, 10～999／〃</td><td class="c">1／〃</td><td class="c">0／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波变更时间</td><td>0.0～255.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">0.0／〃</td><td class="d">—</td></tr><tr><td class="nm">负载变更模式</td><td>Yes/No／〃</td><td class="c">—／—／—</td><td class="c">No／〃</td><td class="d">设定从接地後到焊接负载被输出的负载变更模式。设定Yes 使用负载切换功能No不使用负载的切换功能</td></tr><tr><td class="nm">变更前负载</td><td>3.0～300.0 gf／〃</td><td class="c">0.1／〃</td><td class="c">50.0／〃</td><td class="d">—</td></tr><tr><td class="nm">负载变更前时间</td><td>0.0～250.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">0.0／〃</td><td class="d">从焊接延迟时间过後到变更前负载被输出为止的时间。其间，输出变更前负载。</td></tr><tr><td class="nm">负载变更时间</td><td>0.0～250.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">12.0／〃</td><td class="d">—</td></tr><tr><td class="nm">焊接开始迟延时间</td><td>0.0～255.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">0.0／〃</td><td class="d">—</td></tr><tr><td class="nm">摩擦频率</td><td>0～10／〃</td><td class="c">1／〃</td><td class="c">0／〃</td><td class="d">设定净化次数。超声波震荡之前，焊针在以净化方向设定的方向下进行往返动作，强化焊接面的压焊力。</td></tr><tr><td class="nm">摩擦幅度</td><td>0.1～40.0 um／〃</td><td class="c">0.1／〃</td><td class="c">5.0／〃</td><td class="d">设定净化动作的脉冲幅度。</td></tr><tr><td class="nm">摩擦方向</td><td>X 方向/Y 方向/圆／X 方向/Y 方向/ 引线+/引线-/引线-RA/ 引线-PS/引线-圆(+)/ 引线-圆(-)／X 方向/Y 方向/圆</td><td class="c">—／—／—</td><td class="c">Y 方向／〃／X 方向</td><td class="d">设定净化动作的方向。设定X 方向X 方向的净化动作。Y 方向Y 方向的净化动作。引线+引线方向+侧的净化动作。（仅2nd）</td></tr><tr><td class="nm">摩擦超音波</td><td>—／0～999／—</td><td class="c">—／1／—</td><td class="c">—／0／—</td><td class="d">—</td></tr><tr><td class="nm">摩擦负载</td><td>3.0～300.0gf／〃</td><td class="c">0.1／〃</td><td class="c">20.0gf／〃</td><td class="d">设定净化动作中的负载输出。</td></tr><tr><td class="nm">摩擦速度</td><td>20～100%／〃</td><td class="c">1／〃</td><td class="c">100%／〃</td><td class="d">—</td></tr><tr><td class="nm">摩擦軌跡</td><td>Circular/Oval-X/ Oval-Y／Circular/Oval-RA/ Oval-Wire／Circular/Oval-X/ Oval-Y</td><td class="c">—／—／—</td><td class="c">Circular／〃</td><td class="d">设定净化动作的轨迹。设定XY圆引线（仅2nd）引线-RA（仅2nd）引线-PS（仅2nd）</td></tr><tr><td class="nm">SPC 型号</td><td>No/SPC1／No/SPC1/SPC2/SPC3／No/SPC1</td><td class="c">—／—／—</td><td class="c">No／SPC1／No</td><td class="d">—</td></tr><tr><td class="nm">SPC 数据</td><td>0.1～20.0 um／〃</td><td class="c">0.1／〃</td><td class="c">1.0／5.0／1.0</td><td class="d">设定SPC 动作的震荡幅度。</td></tr><tr><td class="nm">SPC 频率</td><td>1～5 回／1 回／1～5 回</td><td class="c">1／〃</td><td class="c">1／〃</td><td class="d">设定SPC 的次数。</td></tr><tr><td class="nm">SPC 频率 (Wire-RA、Wire-DA)</td><td>—／1～3／—</td><td class="c">—／1／—</td><td class="c">—／1／—</td><td class="d">—</td></tr><tr><td class="nm">SPC 方向</td><td>X/Y／引线/引线-RA/引线-DA／X/Y</td><td class="c">—／—／—</td><td class="c">Y／引线／X</td><td class="d">设定SPC 功能的方向。设定X在X 方向进行SPC 动作。（仅1st）Y在Y 方向进行SPC 动作。（仅1st）引线在引线方向进行SPC 动作。（仅2nd）</td></tr><tr><td class="nm">SPC 后摩擦幅度</td><td>—／0.0～40.0 um／—</td><td class="c">—／0.1／—</td><td class="c">—／0.0／—</td><td class="d">—</td></tr><tr><td class="nm">SPC 速度 (引线-圆(+)、 引线-圆(-) )</td><td>20～100 %／〃</td><td class="c">1／〃</td><td class="c">100／〃</td><td class="d">—</td></tr><tr><td class="nm">SPC 轨迹 (引线-圆(+)、 引线-圆(-) )</td><td>Circular/Oval-RA/ Oval-Wire／〃</td><td class="c">—／—／—</td><td class="c">Circular／〃</td><td class="d">—</td></tr><tr><td class="nm">倾斜接地</td><td>—／-100～+100 um／—</td><td class="c">—／0.1／—</td><td class="c">—／0.0／—</td><td class="d">—</td></tr><tr><td class="nm">倾斜接地调整</td><td>—／0～10／—</td><td class="c">—／1／—</td><td class="c">—／0／—</td><td class="d">—</td></tr><tr><td class="nm">焊盘不粘检测</td><td>No/MANU/AUTO／—／—</td><td class="c">—／—／—</td><td class="c">No／—／—</td><td class="d">—</td></tr><tr><td class="nm">焊盘不粘检测时间</td><td>0.1～5.0 ms／—／—</td><td class="c">0.1／—／—</td><td class="c">1.0／—／—</td><td class="d">—</td></tr><tr><td class="nm">焊盘不粘检测时刻</td><td>0～2.0 ms／—／—</td><td class="c">0.1／—／—</td><td class="c">0.0／—／—</td><td class="d">—</td></tr><tr><td class="nm">焊盘不粘检测门槛值</td><td>0～100 %／—／—</td><td class="c">10／—／—</td><td class="c">80／—／—</td><td class="d">—</td></tr><tr><td class="nm">焊盘不粘检测灵敏度</td><td>-10～10／—／—</td><td class="c">1／—／—</td><td class="c">0／—／—</td><td class="d">—</td></tr><tr><td class="nm">无线尾检测</td><td>—／No/MANU／No/MANU</td><td class="c">—／—／—</td><td class="c">—／No／No</td><td class="d">—</td></tr><tr><td class="nm">无线尾检测门槛值</td><td>—／0～100%／0～100%</td><td class="c">—／1／1</td><td class="c">—／10／80</td><td class="d">—</td></tr><tr><td class="nm">管脚不粘检测</td><td>—／No/MANU/AUTO／—</td><td class="c">—／—／—</td><td class="c">—／No／—</td><td class="d">—</td></tr><tr><td class="nm">管脚不粘检测时间</td><td>—／0.1～5.0ms／—</td><td class="c">—／0.1／—</td><td class="c">—／1.0／—</td><td class="d">—</td></tr><tr><td class="nm">管脚不粘检测时刻</td><td>—／-1.00～+100.00 ms／—</td><td class="c">—／0.01／—</td><td class="c">—／0.00／—</td><td class="d">—</td></tr><tr><td class="nm">管脚不粘检测门槛值</td><td>—／0～100 %／—</td><td class="c">—／1／—</td><td class="c">—／20／—</td><td class="d">—</td></tr><tr><td class="nm">管脚不粘检测灵敏度</td><td>—／-10～10／—</td><td class="c">—／0／—</td><td class="c">—／1／—</td><td class="d">—</td></tr><tr><td class="nm">管脚定位模式</td><td>Yes/No／Yes/No／—</td><td class="c">—／—／—</td><td class="c">No／Yes／—</td><td class="d">—</td></tr><tr><td class="nm">焊接高度的跟踪</td><td>Yes/No／〃</td><td class="c">—／—／—</td><td class="c">No／〃</td><td class="d">—</td></tr><tr><td class="nm">跟踪搜索高度</td><td>40.0～1000.0 um／〃</td><td class="c">0.1／〃</td><td class="c">150.0／100.0／150.0</td><td class="d">使用“跟踪搜索高度”时所用的搜索高度。本项目仅在焊接高度跟踪设定的“Yes”时有效。P0P1P2P3P4P5</td></tr><tr><td class="nm">管脚分度</td><td>—／-300.0～+300.0 um／—</td><td class="c">—／0.1／—</td><td class="c">—／0.0／—</td><td class="d">—</td></tr><tr><td class="nm">后增益</td><td>LOW/MIDDLE/HIGH／〃</td><td class="c">—／—／—</td><td class="c">MIDDLE／〃</td><td class="d">—</td></tr><tr><td class="nm">焊接增益</td><td>1～10／〃</td><td class="c">1／〃</td><td class="c">2／4／〃</td><td class="d">进行后增益冲击负载波形中带“○”标记部分的负载控制（数值设定）。</td></tr><tr><td class="nm">空焊线检测</td><td>Yes/No／—／YES/NO</td><td class="c">—／—／—</td><td class="c">No／—／NO</td><td class="d">—</td></tr><tr><td class="nm">空焊线检测门槛值</td><td>1.0～20.0 um／—／1.0～20.0 um</td><td class="c">0.1／—／0.1</td><td class="c">1.0／—／1.0</td><td class="d">—</td></tr><tr><td class="nm">空焊线检测范围</td><td>0.0～2000.0 um／—／0.0～2000.0 um</td><td class="c">0.1／—／0.1</td><td class="c">380.0／—／380.0</td><td class="d">—</td></tr><tr><td class="nm">凸块有无检测</td><td>—／Yes/No／—</td><td class="c">—／—／—</td><td class="c">—／No／—</td><td class="d">—</td></tr><tr><td class="nm">凸块有无检测门槛值</td><td>—／1.0～20.0 um／—</td><td class="c">—／0.1／—</td><td class="c">—／1.0／—</td><td class="d">—</td></tr><tr><td class="nm">超音波控制</td><td>定电压/定电流／〃</td><td class="c">—／—／—</td><td class="c">定电压／〃</td><td class="d">选择超声波振荡的控制方式。设定定电压采用恒定电压控制。定电流采用恒定电流控制。标准设定定电压</td></tr><tr><td class="nm">接地检测模式</td><td>位置/负载(通常精度) /负载(高精度)／〃</td><td class="c">—／—／—</td><td class="c">位置／〃</td><td class="d">选择检测接地时所使用的传感器。设定位置位置传感器方式。负载传感器(通常精度)负载传感器方式。（门槛值：20gf～300gf）负载感应器(轻)负载传感器方式。（门槛值：3gf～25gf）</td></tr><tr><td class="nm">接地检测门槛值 位置</td><td>50～400 %／〃</td><td class="c">1／〃</td><td class="c">100／〃</td><td class="d">—</td></tr><tr><td class="nm">接地检测门槛值 负载(通常)</td><td>20.0～300.0 gf／〃</td><td class="c">0.1／〃</td><td class="c">25.0／〃</td><td class="d">—</td></tr><tr><td class="nm">接地检测门槛值 负载(轻)</td><td>3.0～25.0 gf／〃</td><td class="c">0.1／〃</td><td class="c">20.0／〃</td><td class="d">—</td></tr><tr><td class="nm">接地检测门槛值 负载(重)</td><td>50.0～1000.0 gf／〃</td><td class="c">0.1／〃</td><td class="c">50.0／〃</td><td class="d">—</td></tr><tr><td class="nm">悬突模式</td><td>Yes/No／〃</td><td class="c">—／—／—</td><td class="c">No／〃</td><td class="d">选择是否在晶片挠曲之际也能获得正确的着地高度，自动补正焊针的位置。如果选择Yes，则进行位置补正。在自动补正焊针位置后，通过反向、撞击切割动作，吸收每个焊接点上变化的挠曲量，确保线环高度以及撞击形状的稳定性。在焊接悬空晶片的焊接点时，推荐采用悬空模式。设定NoYes</td></tr><tr><td class="nm">上升补偿</td><td>0.0～100.0 um／〃</td><td class="c">0.1／〃</td><td class="c">0.0／〃</td><td class="d">—</td></tr><tr><td class="nm">上升移动时间</td><td>3.0～100.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">10.0／〃</td><td class="d">设定晶片移动至水平位置之际的动作时间。当悬空模式设定为No 时无效，不能设定。设定3.0～100.0 ms标准设定10.0 ms悬空模式为“Yes”时的动作如下所示。</td></tr><tr><td class="nm">超音波输出时间1</td><td>0.0～50.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">5.0／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波输出1</td><td>0, 10～999／〃</td><td class="c">1／〃</td><td class="c">100／180／100</td><td class="d">—</td></tr><tr><td class="nm">焊接力1</td><td>3.0～300.0 gf／〃</td><td class="c">0.1／〃</td><td class="c">20.0／50.0／20.0</td><td class="d">—</td></tr><tr><td class="nm">焊接时间1</td><td>0.0～50.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">1.0／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波输出时间2</td><td>0.0～50.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">0.0／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波输出2</td><td>0, 10～999／〃</td><td class="c">1／〃</td><td class="c">0／〃</td><td class="d">—</td></tr><tr><td class="nm">焊接力2</td><td>3.0～300.0 gf／〃</td><td class="c">0.1／〃</td><td class="c">20.0／50.0／20.0</td><td class="d">—</td></tr><tr><td class="nm">焊接时间2</td><td>0.0～50.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">1.0／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波输出时间3</td><td>0.0～50.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">0.0／〃</td><td class="d">—</td></tr><tr><td class="nm">超音波输出3</td><td>0, 10～999／〃</td><td class="c">1／〃</td><td class="c">0／〃</td><td class="d">—</td></tr><tr><td class="nm">焊接力3</td><td>3.0～300.0 gf／〃</td><td class="c">0.1／〃</td><td class="c">20.0／50.0／20.0</td><td class="d">—</td></tr><tr><td class="nm">焊接时间3</td><td>0.0～50.0 ms／〃</td><td class="c">0.1／〃</td><td class="c">1.0／〃</td><td class="d">—</td></tr></tbody></table></div>
 
-  <h3 id="s26-3" style="font-size:15.5px;margin:26px 0 8px">26.3 M-STEP（多阶焊接）与冲击／负载阶（声称 53 项 / 实列 62 行）</h3>
+  <h3 id="s26-3" style="font-size:15.5px;margin:26px 0 8px">26.3 M-STEP（多阶焊接）与冲击／负载阶（53 项）</h3>
   <p style="font-size:13.4px;color:var(--ink2)">M-STEP 是"一次焊接里分若干阶"的写法：<b>阶号 1～5（冲击阶可到 0～15）</b>，每阶可独立给 Z 高度、Z 控制方式（Force 力控／Position 位置控）、下沉（控制球被压碎的量）、超音波倾斜（按焊接时间比例缓慢改变功率）。<b>它解决"一个参数打不好一颗球"的场景</b>：先轻压找平、再重压成形、最后轻压定型——厚铝垫、大电流焊盘、Bump 常用。<b>四列依次为 ①1st Bond(IS) ②1st Bond(BS) ③2nd Bond(IS) ④2nd Bond(BS)</b>（IS＝冲击阶 Impact Stage，BS＝负载阶 Bond Stage）。</p>
   <div class="note"><b>两个反直觉的点：</b>① <b>Z 高度可负</b>（−300～+300 µm），负值代表"比基准面更低"，用于压入焊盘；② <b>下沉＝Yes 时会强制停止超过设定值的下沉</b>——这是防止"球被压成饼"的保险，不是加速成形的开关。</div>
 
@@ -11461,7 +11482,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 
 <p class="tcap">多列含义：D-STITCH 单列。<b>〃</b>＝与左侧同值（已省略显示），<b>—</b>＝该项不适用（原厂"---"）。</p><div class="tw" style="max-height:none"><table class="tb tt"><thead><tr><th style="width:190px">参数名</th><th style="width:230px">设定范围</th><th style="width:74px">步长</th><th style="width:150px">标准设定</th><th>原厂说明（节选）</th></tr></thead><tbody><tr><td class="nm">针脚高度</td><td>25.0～200.0 um</td><td class="c">0.1</td><td class="c">60.0</td><td class="d">根据距离第2 焊点的相对高度，设定从第2 焊点移动至针脚焊点时的焊针高度。</td></tr><tr><td class="nm">针脚距离</td><td>-50.0～+50.0 um</td><td class="c">0.1</td><td class="c">20.0</td><td class="d">设定第2 焊点至针脚焊点的距离。对于引线的第2 焊点，当在靠近第1 焊点的位置进行针脚焊时，请输入正值。相反，请输入负值。</td></tr><tr><td class="nm">针脚搜索速度</td><td>1.0～80.0 mm/sec</td><td class="c">0.1</td><td class="c">15.0</td><td class="d">设定针脚焊的搜索速度。</td></tr><tr><td class="nm">针脚搜索负载</td><td>3.0～300.0 gf</td><td class="c">0.1</td><td class="c">40.0</td><td class="d">设定针脚焊的搜索负载。</td></tr><tr><td class="nm">针脚超音波</td><td>0～999</td><td class="c">1</td><td class="c">100</td><td class="d">设定针脚焊的超音波输出。</td></tr><tr><td class="nm">针脚焊接力</td><td>3.0～300.0 gf</td><td class="c">0.1</td><td class="c">40.0</td><td class="d">设定针脚焊的焊接负载。</td></tr><tr><td class="nm">针脚焊接时间</td><td>3.0～50.0 ms</td><td class="c">0.1</td><td class="c">5.0</td><td class="d">设定针脚焊的焊接时间。超音波震荡与负载输出仅仅在此处设定的时间内输出。ステッチ高さステッチ距離ステッチ距離 &lt;+&gt;ステッチ距離 &lt;-&gt;制针脚高度</td></tr><tr><td class="nm">针脚超音波模式</td><td>-5～5</td><td class="c">1</td><td class="c">0</td><td class="d">设定针脚焊的超音波输出模式。</td></tr><tr><td class="nm">针脚SPC 型号</td><td>No/SPC1/SPC2</td><td class="c">—</td><td class="c">No</td><td class="d">设定针脚焊中的SPC 动作模式。设定NO不使用SPC 型号功能。SPC1 使用SPC1 型号功能。SPC2 使用SPC2 型号功能。Z位置荷重</td></tr><tr><td class="nm">针脚SPC 方向</td><td>Wire-/Wire-RA/Wire-T Wire-Circle(+)/ Wire-Circle(-)</td><td class="c">—</td><td class="c">Wire-RA</td><td class="d">设定针脚焊中的SPC 动作的方向。设定引线-在与WIRE 呈水平的方向上进行SPC 动作。引线-RA在与WIRE 呈直角的方向上进行SPC 动作。引线-T在与WIRE 呈水平的方向进行SPC 动作后，再与WIRE 呈直角</td></tr><tr><td class="nm">针脚SPC 数据</td><td>1.0～20.0 um</td><td class="c">0.1</td><td class="c">5.0</td><td class="d">设定针脚焊中的SPC 动作的移动距离。针脚SPC 速度设定针脚焊中的SPC 动作的速度。针脚SPC 方向只有在引线-圆(+)、引线-圆(-)时可以设定。针脚SPC 轨迹设定针脚焊中的SPC 动作的轨迹。针脚SPC 方向只有在引线-圆(+)、引线-圆(-)时可以设定。①</td></tr><tr><td class="nm">SPC 速度 (引线-圆(+)、 引线-圆(-) )</td><td>20～100 %</td><td class="c">1</td><td class="c">100</td><td class="d">—</td></tr><tr><td class="nm">SPC 轨迹 (引线-圆(+)、 引线-圆(-) )</td><td>Circular/Oval-RA/ Oval-Wire</td><td class="c">—</td><td class="c">Circular</td><td class="d">—</td></tr></tbody></table></div>
 
-  <h3 id="s26-5" style="font-size:15.5px;margin:26px 0 8px">26.5 线环参数 1～5（五种线弧族，声称 233 项 / 实列 279 行）</h3>
+  <h3 id="s26-5" style="font-size:15.5px;margin:26px 0 8px">26.5 线环参数 1～5（五种线弧族，233 项）</h3>
   <p style="font-size:13.4px;color:var(--ink2)">新川把线弧分成五个"族"，每族一张表，同族内再按模式分列：</p>
   <div class="tw" style="max-height:none"><table class="tb">
     <thead><tr><th style="width:150px">族</th><th style="width:300px">覆盖的模式</th><th>用在哪</th></tr></thead>
@@ -11485,18 +11506,18 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 <h4 style="margin:18px 0 6px;font-size:14px">线环参数 5：ICP-MULTI</h4>
 <p class="tcap">多列含义：ICP-MULTI 单列。<b>〃</b>＝与左侧同值（已省略显示），<b>—</b>＝该项不适用（原厂"---"）。</p><div class="tw" style="max-height:none"><table class="tb tt"><thead><tr><th style="width:190px">参数名</th><th style="width:230px">设定范围</th><th style="width:74px">步长</th><th style="width:150px">标准设定</th><th>原厂说明（节选）</th></tr></thead><tbody><tr><td class="nm">颈部高度</td><td>30～1000 um</td><td class="c">0.1</td><td class="c">30.0</td><td class="d">设定在压焊球与线环高度之间形成的波形高度。设定值大於线环高度时，就无法形成波形。</td></tr><tr><td class="nm">颈部角度</td><td>-60.0～60.0 deg</td><td class="c">0.5</td><td class="c">0.0</td><td class="d">—</td></tr><tr><td class="nm">线弧高度</td><td>20.0～1000.0 um</td><td class="c">0.1</td><td class="c">150.0</td><td class="d">设定线环的高度。设定50～1000 um标准设定150 umNeck Angle = 0Neck Angle &gt; 0Neck Angle &lt; 0</td></tr><tr><td class="nm">反向角度</td><td>-80.0～80.0 deg</td><td class="c">0.5</td><td class="c">45.0</td><td class="d">—</td></tr><tr><td class="nm">反向动作</td><td>Arc Linear Curve Slop</td><td class="c">—</td><td class="c">Arc</td><td class="d">选择反向动作的轨迹。设定ArcLinearCurveSlope标准设定Arc</td></tr><tr><td class="nm">反向吊钩方向</td><td>-90.0～90.0 deg</td><td class="c">0.5</td><td class="c">0.0</td><td class="d">设定线环的吊钩位置与垂直线的角度。设定-90～90 deg标准设定0 deg</td></tr><tr><td class="nm">上升速度</td><td>1～100 %</td><td class="c">1</td><td class="c">100</td><td class="d">设定PAD 上升时的脚针的动作速度。设定1～100 %标准设定100 %</td></tr><tr><td class="nm">上升超音波</td><td>0～300</td><td class="c">1</td><td class="c">0</td><td class="d">设定PAD 上升时的US 震荡。设定0～300标准设定</td></tr><tr><td class="nm">反向号</td><td>1～15</td><td class="c">1</td><td class="c">1</td><td class="d">设定上边的反向次数。设定0～15标准设定</td></tr><tr><td class="nm">上边长度的设定</td><td>从焊盘的比例/ 从焊盘的长度/ 从管脚的长度</td><td class="c">—</td><td class="c">从焊盘的比例</td><td class="d">设定输入线环上边变化点位置的基准。设定距离PAD 的比例距离PAD 的长度距离LEAD 的长度标准设定距离PAD 的比例上边长度</td></tr><tr><td class="nm">上边长度 （“上边长度的设定”为 距离“PAD/LEAD 的长度” 时）</td><td>30.0～7000.0 um</td><td class="c">0.1</td><td class="c">600.0</td><td class="d">—</td></tr><tr><td class="nm">上边长度 （“上边长度的设定”为 “针对PAD 的比例”时）</td><td>1～99 %</td><td class="c">1</td><td class="c">30</td><td class="d">—</td></tr><tr><td class="nm">上边反向角度</td><td>-80.0～80.0 deg</td><td class="c">0.5</td><td class="c">45.0</td><td class="d">设定线环的变化点的角度。设定-80.0～80.0 deg标准设定45.0 deg</td></tr><tr><td class="nm">上边快速反向</td><td>-80.0～80.0 deg</td><td class="c">0.5</td><td class="c">0.0</td><td class="d">—</td></tr><tr><td class="nm">上边吊钩方向</td><td>-90.0～90.0 deg</td><td class="c">0.5</td><td class="c">0.0</td><td class="d">—</td></tr><tr><td class="nm">顶部上升模式</td><td>Mode1 Mode2</td><td class="c">—</td><td class="c">Mode1</td><td class="d">—</td></tr><tr><td class="nm">顶部位置补正</td><td>-1000.0～1000.0 um</td><td class="c">0.1</td><td class="c">0.0</td><td class="d">在“加满模式”选择了“模式1”、“模式3”时，补正最终线环顶部高度的参数。2nd PointStretch LengthSearch Level第2 焊接点伸长长度</td></tr><tr><td class="nm">送丝量</td><td>-1000.0～1000.0 um</td><td class="c">0.1</td><td class="c">0.0</td><td class="d">—</td></tr><tr><td class="nm">送出补正设定</td><td>Balance Long Wire Short Wire</td><td class="c">—</td><td class="c">Balance</td><td class="d">根据所设定的“送出补正”比例计算出修正量，叠加到线环放出长度上。设定值</td></tr><tr><td class="nm">引线标准长度</td><td>0.0～8000.0 um</td><td class="c">0.1</td><td class="c">0.0</td><td class="d">设定送出补正的标准长度。以该长度为准，对于相对较长或较短的引线，分别进行补正。设定0.0～8000.0 um标准设定0.0 um</td></tr><tr><td class="nm">送出补正</td><td>-50～50 %</td><td class="c">1</td><td class="c">0</td><td class="d">—</td></tr><tr><td class="nm">反向角度补正</td><td>-50～50 %</td><td class="c">1</td><td class="c">0</td><td class="d">设定反向角度的补正值。按照相对于反向角度的百分比进行设定。设定-50～50 %标准设定0 %设定的组合</td></tr><tr><td class="nm">X 倾角</td><td>-500.0～500.0 um</td><td class="c">0.1</td><td class="c">0.0</td><td class="d">—</td></tr><tr><td class="nm">Y 倾角</td><td>-500.0～500.0 um</td><td class="c">0.1</td><td class="c">0.0</td><td class="d">这是一种调节前后方向和左右方向线环高度的不均匀性，使线环高度保持一致的功能。</td></tr><tr><td class="nm">反向超音波模式</td><td>STD CONT</td><td class="c">—</td><td class="c">STD</td><td class="d">可是设定反向动作中的超声波振荡输出时序。设定STD只是在反向上升动作中进行超声波振荡。CONT 从第1 反向动作的结束点至线环之顶，将持续进行超声波振荡。</td></tr><tr><td class="nm">反向超音波</td><td>0～300</td><td class="c">1</td><td class="c">0</td><td class="d">在反向动作中，为了降低焊针与引线的摩擦而设定超声波振荡。因引线与焊针摩擦而造成划伤，或因焊针与引线的摩擦而导致线环的偏差时，建议尝试修改超声波振荡的强度。如果希望降低引线表面的划伤，设定为LOW 或者OFF；如果希望降低线环的偏差，则设定为HIGH。通常情况下没有必要修改该参数。设定OFF / …</td></tr><tr><td class="nm">圆弧补正</td><td>-20～40</td><td class="c">1</td><td class="c">0</td><td class="d">—</td></tr><tr><td class="nm">圆弧结束点的补正</td><td>-200～500</td><td class="c">1</td><td class="c">0</td><td class="d">输入值大於0 时，向管脚的下降动作沿著标准圆弧的外侧通过。相反，输入值小於0时，沿著标准圆弧的内侧通过。另外，输入值为0 时，补正功能不启动。</td></tr><tr><td class="nm">伸张长度</td><td>-500.0～500.0 um</td><td class="c">0.1</td><td class="c">0.0</td><td class="d">在第2 焊接点接地之前，设定从第1 焊接点向第2 焊接点拉紧引线的参数。有提高线环直接前行性能的效果。</td></tr><tr><td class="nm">线夹开关</td><td>0～100 %</td><td class="c">1</td><td class="c">100</td><td class="d">指定从线环顶部到管脚面的圆弧动作中打开线夹的时间。</td></tr><tr><td class="nm">搜索时线夹开关</td><td>0～100 %</td><td class="c">1</td><td class="c">0</td><td class="d">这是设定搜索动作中线夹开闭动作的参数。该参数仅当将线夹开闭设定为100%时有效。</td></tr></tbody></table></div>
 
-  <h3 id="s26-6" style="font-size:15.5px;margin:26px 0 8px">26.6 凸块参数（Bump，声称 40 项 / 实列 48 行）</h3>
+  <h3 id="s26-6" style="font-size:15.5px;margin:26px 0 8px">26.6 凸块参数（Bump，40 项）</h3>
   <p style="font-size:13.4px;color:var(--ink2)">Bump 与 Wire 是两套逻辑：Wire 是"球—线—针脚"，Bump 是"球—柱—切尾"。所以凸块参数表按<b>六个动作模式</b>分列：<b>STD（标准植球）／REV（反向）／T（切尾）／PREV（预反向）／REV-F／T-F</b>。<b>CutAction 的 REV／T／PREV 三组直接决定"柱形是否直、顶部是否平、线尾是否断得干净"</b>——这是 Bump 工艺最容易出问题的三处。</p>
 
 <p class="tcap">多列含义：①STD ②REV ③T ④PREV ⑤REV-F ⑥T-F。<b>〃</b>＝与左侧同值（已省略显示），<b>—</b>＝该项不适用（原厂"---"）。</p><div class="tw" style="max-height:none"><table class="tb tt"><thead><tr><th style="width:190px">参数名</th><th style="width:230px">设定范围</th><th style="width:74px">步长</th><th style="width:150px">标准设定</th><th>原厂说明（节选）</th></tr></thead><tbody><tr><td class="nm">反向模式</td><td><b>②</b> 慢/快</td><td class="c">—</td><td class="c"><b>②</b> 快</td><td class="d">—</td></tr><tr><td class="nm">反向高度</td><td><b>②</b> 0.0～ 300.0 um</td><td class="c"><b>②</b> 0.1</td><td class="c"><b>②</b> 30.0<br><b>④</b> 100.0<br><b>⑤</b> 60.0</td><td class="d">—</td></tr><tr><td class="nm">反向长度</td><td><b>②</b> 0.0～ 500.0 um</td><td class="c"><b>②</b> 0.1</td><td class="c"><b>②</b> 30.0<br><b>④</b> 50.0<br><b>⑤</b> 30.0</td><td class="d">设定在向反向方向进行反向动作时的长度。</td></tr><tr><td class="nm">后方反向长度</td><td><b>③</b> 0.0～ 1000.0 um<br><b>⑥</b> 0.0～ 500.0 um</td><td class="c"><b>③</b> 1.0</td><td class="c"><b>③</b> 60.0<br><b>⑥</b> 60.0</td><td class="d">设定在CutAction（凸块切割）的“模式”为“T”、“T-F”时，向反向方向进行反向的长度及从反向动作的位置向与反向方向相反的方向进行反向动作时的长度。</td></tr><tr><td class="nm">反向方向</td><td><b>②</b> +X/+Y/-X/-Y/ Wire+/Wire- +X+Y/-X+Y/- X-Y/+X-Y</td><td class="c">—</td><td class="c"><b>②</b> Wire-<br><b>③</b> Wire+<br><b>④</b> +X</td><td class="d">—</td></tr><tr><td class="nm">前方下沉</td><td><b>②</b> 0.0～ 300.0 um</td><td class="c"><b>②</b> 0.1</td><td class="c"><b>②</b> 20.0</td><td class="d">设定在CutAction（凸块切割）的“模式”为“REV”、“T”时，上升到反向的高度後，仅在向反向方向移动反向长度部份位置处的下沈动作长度。</td></tr><tr><td class="nm">后方下沉</td><td><b>③</b> 0.0～ 300.0 um</td><td class="c"><b>③</b> 0.1</td><td class="c"><b>③</b> 20.0</td><td class="d">设定在CutAction（凸块切割）的“模式”为“T”时，上升到反向的高度，仅在向反向方向移动反向长度部份之後，向与反向方向相反的方向仅移动後方反向长度部份位置处的下沈动作长度。</td></tr><tr><td class="nm">反向超音波输出</td><td><b>④</b> 0, 10～999</td><td class="c"><b>④</b> 1</td><td class="c"><b>④</b> 150</td><td class="d">—</td></tr><tr><td class="nm">反向后超音波输出</td><td><b>④</b> 0, 10～999</td><td class="c"><b>④</b> 1</td><td class="c"><b>④</b> 0</td><td class="d">设定在CutAction（凸块切割）的“模式”为“PREV”时，反向XY 动作结束後，切割线尾的Z 开始上升前输出的超声波值。</td></tr><tr><td class="nm">反向后超音波时间</td><td><b>④</b> 0～50 ms</td><td class="c"><b>④</b> 1</td><td class="c"><b>④</b> 0</td><td class="d">设定在CutAction（凸块切割）的“模式”为“PREV”时，反向XY 动作结束後，切割线尾的Z 开始上升前输出的超声波震荡时间。但仅在设定超声波震荡时间加以输出时，Z不上升。例．バンプワイヤ(P-L)1st2ndBワイヤ方向＋</td></tr><tr><td class="nm">反向前1 长度</td><td><b>④</b> 0～500 um</td><td class="c"><b>④</b> 1</td><td class="c"><b>④</b> 50</td><td class="d">设定在CutAction（凸块切割）的“模式”为“PREV”时，第1 次预反向的长度。</td></tr><tr><td class="nm">反向前1 方向</td><td><b>④</b> 与“反向方向”同样</td><td class="c">—</td><td class="c"><b>④</b> +Y</td><td class="d">设定在CutAction（凸块切割）的“模式”为“PREV”时，第1 次预反向方向。设定+X, +Y, -X, -Y, Wire+, Wire-, +X+Y, -X+Y, -X-Y, +X-Y</td></tr><tr><td class="nm">反向前1 超音波输出</td><td><b>④</b> 0, 10～999</td><td class="c"><b>④</b> 1</td><td class="c"><b>④</b> 100</td><td class="d">设定在CutAction（凸块切割）的“模式”为“PREV”时，第1 次预反向XY 动作时的超声波输出。</td></tr><tr><td class="nm">反向前2 长度</td><td><b>④</b> 0～500 um</td><td class="c"><b>④</b> 1</td><td class="c"><b>④</b> 0</td><td class="d">设定在CutAction（凸块切割）的“模式”为“PREV”时，第2 次预反向的长度。</td></tr><tr><td class="nm">反向前2 方向</td><td><b>④</b> 与“反向方向”同样</td><td class="c">—</td><td class="c"><b>④</b> -Y</td><td class="d">设定在CutAction（凸块切割）的“模式”为“PREV”时，第2 次预反向的方向。设定+X, +Y, -X, -Y, Wire+, Wire-, +X+Y, -X+Y, -X-Y, +X-Y</td></tr><tr><td class="nm">反向前2 超音波输出</td><td><b>④</b> 0, 10～999</td><td class="c"><b>④</b> 1</td><td class="c"><b>④</b> 0</td><td class="d">设定在CutAction（凸块切割）的“模式”为“PREV”时，第2 次预反向XY 动作时的超声波输出。</td></tr><tr><td class="nm">后部整形高度</td><td><b>②</b> 0.0～ 500.0 um</td><td class="c"><b>②</b> 0.1</td><td class="c"><b>②</b> 0.0</td><td class="d">—</td></tr><tr><td class="nm">后部整形长度</td><td><b>②</b> 0.0～ 500.0 um</td><td class="c"><b>②</b> 0.1</td><td class="c"><b>②</b> 0.0</td><td class="d">—</td></tr><tr><td class="nm">上升补偿</td><td><b>⑤</b> 0.0～ 100.0 um</td><td class="c"><b>⑤</b> 0.1</td><td class="c"><b>⑤</b> 0.0</td><td class="d">—</td></tr><tr><td class="nm">上升移动时间</td><td><b>⑤</b> 3.0～ 100.0 ms</td><td class="c"><b>⑤</b> 0.1</td><td class="c"><b>⑤</b> 10.0</td><td class="d">设定晶片移动至水平位置之际的动作时间。当悬空模式设定为No 时无效，不能设定。设定3.0～100.0 ms标准设定10.0 ms悬空模式为“Yes”时的动作如下所示。</td></tr><tr><td class="nm">后方沉降速度</td><td><b>⑥</b> 1.0～ 80.0 mm/s</td><td class="c"><b>⑥</b> 0.1</td><td class="c"><b>⑥</b> 5.0</td><td class="d">设定后方下沉动作的速度。</td></tr><tr><td class="nm">后方沉降负载</td><td><b>⑥</b> 0.1～ 100.0 gf</td><td class="c"><b>⑥</b> 0.1</td><td class="c"><b>⑥</b> 5.0</td><td class="d">—</td></tr><tr><td class="nm">后方沉降超声波输出</td><td><b>⑥</b> 0~999</td><td class="c"><b>⑥</b> 1</td><td class="c"><b>⑥</b> 0</td><td class="d">设定后方下沉动作中的超音波的输出大小。详细的下沉动作</td></tr><tr><td class="nm">下沉超音波</td><td><b>②</b> Yes/No</td><td class="c">—</td><td class="c"><b>②</b> No</td><td class="d">设定下沈动作中的超声波震荡。此功能与焊接动作中的超声波接地前震荡有相同的效果。设定Yes 使用下沈超声波。No不使用下沈超声波。</td></tr><tr><td class="nm">下沉负载</td><td><b>⑤</b> 0.1～ 100.0 gf</td><td class="c"><b>⑤</b> 0.1</td><td class="c"><b>⑤</b> 5.0</td><td class="d">设定下沉动作的负载。</td></tr><tr><td class="nm">下沉超音波输出</td><td><b>②</b> 0, 10～999</td><td class="c"><b>②</b> 1</td><td class="c"><b>②</b> 0</td><td class="d">设定下沈动作中的超声波输出值。</td></tr><tr><td class="nm">下沉动作变更</td><td><b>②</b> Yes/No</td><td class="c">—</td><td class="c"><b>②</b> No</td><td class="d">设定使用下沈动作的变更功能。不使用时，将在干预负载下进行下沈的动作。仅在使用该功能时，下述详细设定项目才有效。设定Yes 使用下沈动作的变更。No不使用下沈动作的变更。</td></tr><tr><td class="nm">下沉负载变更</td><td><b>②</b> 3.0～ 1000.0 gf</td><td class="c"><b>②</b> 0.1</td><td class="c"><b>②</b> 1000.0</td><td class="d">—</td></tr><tr><td class="nm">后方上升补偿</td><td><b>⑥</b> 0.0～ 100.0 um</td><td class="c"><b>⑥</b> 0.1</td><td class="c"><b>⑥</b> 0.0</td><td class="d">设定后方下沉后，晶片移动至水平位置时的上升补偿量。</td></tr><tr><td class="nm">后方上升移动时间</td><td><b>⑥</b> 3.0～ 100.0 ms</td><td class="c"><b>⑥</b> 0.1</td><td class="c"><b>⑥</b> 10.0</td><td class="d">设定后方下沉后，晶片移动至水平位置时的动作时间。</td></tr><tr><td class="nm">下沉速度</td><td><b>②</b> 1～100 %<br><b>⑤</b> 1.0~80.0 mm/s</td><td class="c"><b>②</b> 1<br><b>⑤</b> 0.1</td><td class="c"><b>②</b> 50<br><b>⑤</b> 5.0</td><td class="d">—</td></tr><tr><td class="nm">下沉超音波时间</td><td><b>②</b> 0.0～255.0 ms</td><td class="c"><b>②</b> 0.1</td><td class="c"><b>②</b> 0.0</td><td class="d">设定从下沈动作结束後到取出线尾的Z 开始上升为止的时间。</td></tr><tr><td class="nm">停止时超音波模式</td><td><b>②</b> -5～10</td><td class="c"><b>②</b> 1</td><td class="c"><b>②</b> 0</td><td class="d">设定下沈动作结束後的超声波输出的震荡模式。</td></tr><tr><td class="nm">停止时超音波输出</td><td><b>②</b> 0, 10～999</td><td class="c"><b>②</b> 1</td><td class="c"><b>②</b> 0</td><td class="d">设定下沈动作结束後的超声波输出值。当“下沈超音波时间”为0ms 时，即使设定“停止时超音波模式”，超声波也不震荡。</td></tr><tr><td class="nm">停止时负载输出</td><td><b>②</b> 3.0～1000.0 gf</td><td class="c"><b>②</b> 0.1</td><td class="c"><b>②</b> 1000.0</td><td class="d">设定下沉动作结束后的负载值。当“下沈超音波时间”为0ms 时，即使设定“停止时负载输出”，也不会有负载。</td></tr><tr><td class="nm">沉降后SPC</td><td><b>⑤</b> 0.0～50.0 um</td><td class="c"><b>⑤</b> 0.1</td><td class="c"><b>⑤</b> 0.0</td><td class="d">设定后方下沉后，向下沉后的SPC 方向移动的长度。</td></tr><tr><td class="nm">沉降后SPC 方向</td><td><b>⑤</b> Wire+/Wire-</td><td class="c">—</td><td class="c"><b>⑤</b> Wire+</td><td class="d">设定后方下沉后进行SPC 动作的方向。方向的意思与反向方向相同。</td></tr><tr><td class="nm">沉降后负载</td><td><b>⑤</b> 0.1～100.0 gf</td><td class="c"><b>⑤</b> 0.1</td><td class="c"><b>⑤</b> 5.0</td><td class="d">设定后方下沉后的负载。</td></tr><tr><td class="nm">沉降后超声波时间</td><td><b>⑤</b> 0.0～255.0 ms</td><td class="c"><b>⑤</b> 0.1</td><td class="c"><b>⑤</b> 0.0</td><td class="d">设定后方下沉后，输出超音波的时间。</td></tr><tr><td class="nm">沉降后超声波输出</td><td><b>⑤</b> 0～999</td><td class="c"><b>⑤</b> 1</td><td class="c"><b>⑤</b> 0</td><td class="d">设定后方下沉后的超音波的输出大小。3-2-3-11 放电参数<wire>画面<bumpwire>画面</bumpwire></wire></td></tr></tbody></table></div>
 
-  <div class="note "><b>Bump-skw 图册公式（入正文对照）：</b>Reverse Height 20–30µm、Reverse Length = (CD+WD)/2 − α（α=3–5µm）、Front Buried = Reverse Height − 5µm、Back reverse length = CD。与上表标准值（反向高度 30µm、反向长度 30µm）对照使用；图册无文本层，公式出处待回源核图，勿直接覆盖程序标准值。</div>
+  <div class="note"><b>Bump-skw 公式（Bump-skw.pdf p.4、p.6）：</b>Reverse Height 20–30µm、Reverse Length = (CD+WD)/2 − α（α=3–5µm）、Front Buried = Reverse Height − 5µm、Back reverse length = CD。REV 型 Scale Lead = Reverse Length − β，其中 wire− 时 β=3～5µm、wire+ 时 β=5～15µm，按实际状况修正；T 型 Rear Buried = Front Buried。与上表标准值对照使用，勿直接覆盖程序标准值。</div>
 <h3 id="s26-7" style="font-size:15.5px;margin:26px 0 8px">26.7 放电参数（Spark，16 项）</h3>
   <p style="font-size:13.4px;color:var(--ink2)">放电参数决定"球怎么烧出来、线尾怎么切"。<b>后部长度 200～1800 µm（标准 500）</b>与<b>放电间隙 0～3000 µm（标准 900）</b>是两个最直观的量：前者是线尾长度，后者是电极到线端的距离。<b>球径不稳，先看这两项再看电流。</b>两列依次为 ①Wire（Spark-STD）②BumpWire（BumpSpark-STD）。</p>
 
 <p class="tcap">多列含义：①Wire-Spark-STD ②BumpWire-BumpSpark-STD。<b>〃</b>＝与左侧同值（已省略显示），<b>—</b>＝该项不适用（原厂"---"）。</p><div class="tw" style="max-height:none"><table class="tb tt"><thead><tr><th style="width:190px">参数名</th><th style="width:230px">设定范围</th><th style="width:74px">步长</th><th style="width:150px">标准设定</th><th>原厂说明（节选）</th></tr></thead><tbody><tr><td class="nm">后部长度</td><td>200～1800 um／〃</td><td class="c">1／〃</td><td class="c">500／〃</td><td class="d">设定线尾的长度。</td></tr><tr><td class="nm">后部切割模式</td><td>SLOW/MIDDLE/FAST／〃</td><td class="c">—／—</td><td class="c">SLOW／〃</td><td class="d">选择切割线尾的时间。设定SLOW焊针停止後切割线尾MIDDLE在焊针上升（速度稳定）中切割线尾FAST在焊针上升（加速）中切割线尾</td></tr><tr><td class="nm">后部切割速度</td><td>1～100 %／〃</td><td class="c">1／〃</td><td class="c">100／〃</td><td class="d">设定在“后部切割模式”为“SLOW”和“MIDDLE”时的线尾切割速度。设定相对标准速度的比例。</td></tr><tr><td class="nm">超音波输出</td><td>0, 10～999／〃</td><td class="c">1／〃</td><td class="c">0／〃</td><td class="d">设定超声波震荡器的震荡输出功率。</td></tr><tr><td class="nm">XY 移动距离</td><td>-500.0～+500.0 um／〃</td><td class="c">0.1／〃</td><td class="c">0.0／〃</td><td class="d">当“后部切割模式”为“SLOW”和“MIDDLE”时，在线夹关闭动作前设定XY 方向移动的距离。</td></tr><tr><td class="nm">放电间隙</td><td>0～3000 um／〃</td><td class="c">1／〃</td><td class="c">900／〃</td><td class="d">设定电气打火杆放电时的间隙量（打火杆电极面与引线端的距离）。放电按动在放电设定旁边的按键，启动&lt;放电组设定&gt;对话框。设定有关电气打火杆放电的参数。根据引线材质、引线直径、目标FAB 直径等设定内容，将自动设定推荐的放电时间、放电电流。EFU-50：功能切换EFU-50 的设定。根据该项设定，时间…</td></tr><tr><td class="nm">放电时间</td><td>下参考／〃</td><td class="c">—</td><td class="c">—</td><td class="d">—</td></tr><tr><td class="nm">放电电流</td><td>下参考／〃</td><td class="c">—</td><td class="c">—</td><td class="d">—</td></tr><tr><td class="nm">目标FAB 直径</td><td>10.0～200.0um／〃</td><td class="c">电流(mA)／—／—／时间(ms)／—／—</td><td class="c">最小／最大／初始值／最小／最大／初始值</td><td class="d">设定目标FAB 直径。根据该项设定，时间、电流之值将自动发生变化。另外，在此设定的值将作为计测FAB 时的判定标准。详细情况请参照4-2-18 &lt;编辑－运用条件设定（品种）&gt;的&lt;各种测量&gt;界面的项目。设定10.0～200.0 um标准设定25.0 um补偿</td></tr><tr><td class="nm">EFU-23</td><td>10.0／70.0／45.0／0.1／3.0／0.4</td><td class="c">—</td><td class="c">—</td><td class="d">—</td></tr><tr><td class="nm">EFU-35</td><td>22.0／80.0／45.0／0.05／1.00／0.40</td><td class="c">—</td><td class="c">—</td><td class="d">—</td></tr><tr><td class="nm">EFU-42</td><td>10.0／70.0／45.0／0.1／10.0／0.4</td><td class="c">—</td><td class="c">—</td><td class="d">—</td></tr><tr><td class="nm">EFU-43</td><td>10.0／80.0／45.0／0.05／2.00／0.40</td><td class="c">—</td><td class="c">—</td><td class="d">—</td></tr><tr><td class="nm">EFU-45</td><td>10.0／80.0／45.0／0.05／2.00／0.40</td><td class="c">—</td><td class="c">—</td><td class="d">—</td></tr><tr><td class="nm">EFU-50 细线[Fine]</td><td>10.0／50.0／45.0／0.05／2.00／0.40</td><td class="c">—</td><td class="c">—</td><td class="d">—</td></tr><tr><td class="nm">EFU-50 粗线[Large]</td><td>50.1／200.0／100.0／0.10／7.00／2.00</td><td class="c">—</td><td class="c">—</td><td class="d">—</td></tr></tbody></table></div>
 
-  <div class="note warn"><b>待核小项：</b>焊盘不粘门槛步长 26.2 作 10、26.3 同名项与管脚门槛作 1，至少一处抄错；13 章设定值总表展开「〃/—」与 26.2 有冲突（超音波补正方向等 1st 在 26.2 为「—」、13 章填 No/100；接地前超音波模式 Bump 相反；焊接开始迟延 26.2 作 0.0、13 章作按品种设定），以 26.2 原厂表为准、总表摘录勿反向改义；13 章超音波模式方向两说相反（越大越偏前重 vs 越大起振越缓），26.2 只说增减波形形成速度、未定方向，待回源；摩擦负载标准「20.0gf」多带单位、26.5 说明残留日文图注串，待原件清理。26.6 下沉负载变更/停止时负载标准 1000.0gf 顶格上限，疑原厂「不限制」哨兵值，照抄有压伤风险，待回源加注。</div>
+  <div class="note"><b>定版注：</b>焊盘不粘门槛步长 STD 表作 10（CC15003-01 印刷页 3-2-206）、M-STEP 表作 1（印刷页 3-2-210），是模式差异、两处均照抄无误；管脚不粘灵敏度步长 0/标准 1 为原表数值，疑原厂笔误，设定时以机台实际步进为准。超音波模式方向已定论（越大起始倍率越高，印刷页 3-2-19 StartPwr 表，见 13 章）。13 章设定值总表已按 26.2 原厂表修正展开（补正方向/X/Y 输出 1st 为 —、接地前 Bump 同左、焊接开始迟延标准 0.0）。摩擦负载标准原表即作 20.0gf，指南转录无误。1000.0gf 是 CC15003-01 §3-2-3-13 的原厂标准值（量程上限），非抄录错误；但默认下两项均不生效（下沉动作变更=No；下沉超音波时间=0ms）。启用任一功能时必须改设实际工艺负载，1000gf 不可作为工作负载照抄。26.5 说明残留日文图注串保留待清理。</div>
 <h3 id="s26-8" style="font-size:15.5px;margin:26px 0 8px">26.8 拿到这张表之后，按什么顺序用</h3>
   <div class="tw" style="max-height:none"><table class="tb">
     <thead><tr><th style="width:62px">步</th><th style="width:180px">做什么</th><th>用本表哪些部分</th></tr></thead>
@@ -11514,25 +11535,26 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 <!-- ============ 27 mechadj ============ -->
 <section id="mechadj">
   <div class="sec-h"><span class="no">27</span><h2>新川：机械综合调整（14 项 / 23 节）</h2><span class="chip chip-s">新川</span></div>
-  <p class="sec-sub">来自《総合調整マニュアル UTC-5000》（页数 308/319 两说，待回源原件）。这一层比参数更深：改的是<b>机器的物理基准</b>——原点、水平、压力、流量、焦距、电极位置。凡是"参数怎么调都调不回来"的问题，最后都落到这里。本章把 14 个项目展开为 <b>23 节</b>（27.1 一览表实列 13 项、缺 1-12 行；编号映射三处不一致——导言旧说 1-12=XY 台、27.23 作 1-11 XY 台→1-12 Z Level→1-13 相机 offset、27.1 中 1-11 作机头水平，待回源原件统一；判定值正文已有：XY 台 27.20 平行度 ±20µm、Z Level 27.21 水平差 −75.0～+75.0µm）：从整机规格到每一颗螺钉的扭矩、每一处塞尺的判定值，含全部治具编号与调整顺序依赖。</p>
+  <p class="sec-sub">来自《総合調整マニュアル UTC-5000 NJ00057-00》（308 页，2014.3）。这一层比参数更深：改的是<b>机器的物理基准</b>——原点、水平、压力、流量、焦距、电极位置。凡是"参数怎么调都调不回来"的问题，最后都落到这里。本章把 14 个项目展开为 <b>23 节</b>（27.1 一览表实列 14 项：1-11 XY 台校准、1-12 Z Level 校准、1-13 相机 offset 校准；XY 校准判定看 µm/mm 梯度规格（27.20），Z Level 水平差 −75.0～+75.0µm（27.21））：从整机规格到每一颗螺钉的扭矩、每一处塞尺的判定值，含全部治具编号与调整顺序依赖。</p>
 
   <div class="note tip"><b>顺序铁律：</b>先机械基准（XY 原点 → 水平 → 荷重/真空）→ 再相机与 RPS（识别基准）→ 再部品位置（torch/线夹/张力器）→ 最后回软件做 offset 校准。反过来做，前面校的会被后面推翻。</div>
 
-  <h3 id="s27-1" style="font-size:15.5px;margin:20px 0 10px">27.1 十三项调整一览（1-1～1-14，缺 1-12）</h3>
+  <h3 id="s27-1" style="font-size:15.5px;margin:20px 0 10px">27.1 十四项调整一览（1-1～1-14）</h3>
   <div class="tw" style="max-height:none">
     <table>
       <thead><tr><th style="width:130px">项目</th><th style="width:200px">调什么</th><th>判定标准 / 关键值</th><th style="width:200px">调不好的症状</th></tr></thead>
       <tbody>
         <tr><td class="nm">1-1 総合調整</td><td>整机调整的前置：荷重治具、示波器</td><td>调整前先装 <b>荷重调整治具</b>，接示波器看波形</td><td>后续所有调整失去基准</td></tr>
         <tr><td class="nm">1-2/1-3 XY 轴</td><td>李萨如波形（Lissajous）、原点波形、AC 伺服原点</td><td>CH1/CH2 同时看；原点调整后滚珠丝杠侧位置 <b>25±0.1mm</b></td><td>定位漂移、重复精度差、识别偏</td></tr>
-        <tr><td class="nm">1-4 荷重</td><td>压力传感器与放大器零点</td><td>用治具加载，示波器读值，做放大器 "0" 调整</td><td>实际压力与设定值不符 → 压伤或压不实</td></tr>
+        <tr><td class="nm">1-4 Z 轴校正</td><td>压力传感器与放大器零点</td><td>用治具加载，示波器读值，做放大器 "0" 调整</td><td>实际压力与设定值不符 → 压伤或压不实</td></tr>
         <tr><td class="nm">1-5 传感器与气流量</td><td>线检测传感器、框架吸附压力传感器、流量计/流量开关</td><td>主气路 <b>0.5MPa</b>；LCU 单元流量、CONSTANT TENSION 流量、速度控制器流量分别调</td><td>断线不报警、吸不住框架、张力不稳</td></tr>
-        <tr><td class="nm">1-6 搬送皮带</td><td>Loader / Unloader Y 轴同步皮带</td><td>张紧后做位置调整；皮带松→定位重复性消失，每次都要重调</td><td>料盒错位、抓料偏</td></tr>
+        <tr><td class="nm">1-6 上/下料・送料器平行对齐</td><td>Loader、Unloader、Feeder 平行合わせ</td><td>平行对齐后做位置调整；不对齐→定位重复性消失</td><td>料盒错位、抓料偏</td></tr>
         <tr><td class="nm">1-7 Feeder</td><td>11 步：前后导轨 → Loader 料盒 Y/Z → 推杆 → Unloader 料盒 Y/Z → 送料爪</td><td>按 1/11…11/11 顺序，每步有专用对话框引导</td><td>推料不到位、双片、卡料</td></tr>
         <tr><td class="nm">1-8 相机镜筒与照明</td><td>侧照明均匀性、高/低倍焦距、CCD 安装角度与位置</td><td>屏幕上亮度均匀；高低倍都清晰；画面不歪（歪则调 CCD 角度）</td><td>识别偏、边缘判断错、AF 失败</td></tr>
         <tr><td class="nm">1-9 RPS</td><td>RPS 单元位置、照明、焦点、劈刀先端微调、RPS offset</td><td>参考针与劈刀都能被稳定识别</td><td>RPS 校正反复失败（0273/0274/0275）</td></tr>
         <tr><td class="nm">1-10 部品安装</td><td>Torch 电极位置/前后/高度/45°、线夹面、线张力器安装角度</td><td>电极与劈刀成 <b>45°</b>；线夹面平行且居中；张力器角度用于消除金线弯曲癖</td><td>球偏、成球不稳、夹线不紧</td></tr>
-        <tr><td class="nm">1-11 机头水平</td><td>Bonding head 安装水平度</td><td>用治具测水平，配合荷重治具</td><td>一侧压得深一侧压不到</td></tr>
+        <tr><td class="nm">1-11 XY 台校准（XYテーブルキャリブレーション）</td><td>XY 台校准</td><td>判定：X 向内侧 ≤1.0、外侧 ≤1.5µm/1mm；Y 向内侧 ≤0.5、外侧 ≤1.0µm/1mm（外侧区约焊接区外缘 6mm）</td><td>定位漂移、边缘焊点偏</td></tr>
+        <tr><td class="nm">1-12 Z Level 校准（Zレベルキャリブレーション）</td><td>测焊接头安装水平</td><td>拆换机头/XY 台/通用送料器后必做；Z 校正之后做、加热器 OFF；测点内缩边缘 3mm；水平差容许 −75.0～+75.0µm</td><td>一侧压得深一侧压不到</td></tr>
         <tr><td class="nm">1-13 相机 offset 校准</td><td>高/低倍相机之间的坐标偏差</td><td>用专用治具走一遍校准向导</td><td>高低倍切换后落点偏移</td></tr>
         <tr><td class="nm">1-14 线夹面清扫</td><td>Wire clamper 夹持面清洁</td><td><b>只能清，不能研磨</b>；装回时线夹要夹在劈刀中心、直线夹持不松弛</td><td>夹不紧 → 线尾长短不一（直接毁掉成球）</td></tr>
       </tbody>
@@ -11562,7 +11584,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   </div>
 
   <h3 id="s27-4" style="font-size:15.5px;margin:24px 0 8px">27.4 Z Sensor 污染：高度漂移的隐形元凶</h3>
-  <p style="font-size:13.2px;color:var(--ink2)">这份《UTC-2000 Z SENIOR 污染状况确认方法》讲的其实是<b>Z 轴光栅尺（linear scale）被污染</b>：脏了以后原点信号与李萨如波形跑出规格，焊接高度基准就漂了。它的临床表现非常容易误判——报 <b>0460/0461 bond level error</b>，或者"高度明明设对了却越打越浅"。</p>
+  <p style="font-size:13.2px;color:var(--ink2)">这份《UTC-2000 Z SENSOR 污染状况确认方法》（文件名 SENIOR 疑为 SENSOR 笔误）讲的其实是<b>Z 轴光栅尺（linear scale）被污染</b>：脏了以后原点信号与李萨如波形跑出规格，焊接高度基准就漂了。它的临床表现非常容易误判——报 <b>0460/0461 bond level error</b>，或者"高度明明设对了却越打越浅"。</p>
   <div class="panel pad">
     <h4 style="font-size:13.6px">怎么确认（示波器法）</h4>
     <div class="tw" style="max-height:none;border:0">
@@ -11589,17 +11611,18 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
     <div class="panel pad">
       <h4 style="font-size:13.4px">组立要点（换件时）</h4>
       <ul class="tight" style="font-size:12.7px;color:var(--ink2)">
-        <li>光栅尺锁在 #5 BONDHOLDER，靠紧 3 处固定 PIN，力矩 <b>14 N·cm</b>。</li>
-        <li>读头与 #1 UNIT 之间插 <b>t0.4 厚薄规</b>，配合同捆 GAUGE 双向压紧，力矩 <b>31 N·cm</b>。</li>
+        <li>光栅尺锁在 #5 BONDHOLDER，靠紧 3 处固定 PIN，力矩 <b>15 N·cm（1.53 kgf·cm）</b>（原件 p.8）。</li>
+        <li>读头与 #1 UNIT 之间插 <b>t0.4 厚薄规</b>，配合同捆 GAUGE 双向压紧，力矩 <b>32 N·cm（3.27 kgf·cm）</b>（原件 p.9）。</li>
         <li>原点高度判定：块规 <b>41.5mm</b> 与 <b>42.5mm</b> 各压 15 秒以上看 BAR 粗细，原点应落在 42±0.5mm；偏低就把厚薄规每次减 0.05mm 重装，偏高就加 0.05mm。</li>
         <li>装完上下扳动 BONDHOLDER，确认光栅尺无摩擦。</li>
       </ul>
     </div>
   </div>
-  <div class="note warn" style="margin-top:10px"><b>两条禁忌：</b>①手不可触碰光栅尺玻璃面；②读头与光栅尺是<b>配套一组</b>，不可与其他组混搭。</div>
+  <p>UTC-2000 Z SENSOR 补充（原件 2007/10/14）：治具 J10086 (PWT18) 传感器检查治具、J10038 换能器高度治具；信号大小目标 0.8～1.2，组装约 1V；H 尺寸量块 35mm 与 43mm；PIPE 安装以 1.0mm 厚薄规贴传感器头定面；光学尺型号 LIF982W（Heidenhain）；板号原件多作 JBP-447，pp.15、18 作 JBP-477，疑笔误。本节为 UTC-2000 程序，与 27.8 的 UTC-5000 JBP-525 程序勿混用。</p>
+<div class="note warn" style="margin-top:10px"><b>两条禁忌：</b>①手不可触碰光栅尺玻璃面；②读头与光栅尺是<b>配套一组</b>，不可与其他组混搭。</div>
 
-  <h3 id="s27-5" style="font-size:15.5px;margin:24px 0 8px">27.5 框架计数与双片检测 Sensor（切线/搬送）</h3>
-  <p style="font-size:13.2px;color:var(--ink2)">《Cutter sensor adjustment method》标题写"切线"，实际调的是<b>框架计数与双片检测</b>：前后两个计数 Sensor 的信号配合，决定一次送料是否刚好走过 <b>1 个 frame pitch</b>。</p>
+  <h3 id="s27-5" style="font-size:15.5px;margin:24px 0 8px">27.5 框架计数 Sensor（双片检测 Sensor 未使用）</h3>
+  <p style="font-size:13.2px;color:var(--ink2)">《Cutter sensor adjustment method》标题写"切线"，实际调的是<b>框架计数</b>（Lead Frame 双片检测传感器原件明示无使用）：前后两个计数 Sensor 的信号配合，决定一次送料是否刚好走过 <b>1 个 frame pitch</b>。</p>
   <div class="grid2">
     <div class="panel pad">
       <h4 style="font-size:13.4px">参数设定</h4>
@@ -11645,7 +11668,15 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   </div>
   <div class="note" style="margin-top:10px">Out2 未接线时 F2 设置无意义，显示颜色以 F1 为准。改完设定一定要 <b>Lock</b>，否则会被误触；这也是"气体流量莫名变了"的常见原因。</div>
 
-<div class="note "><b>SMC F 模式缺项：</b>正文已录 F0/F1/F2/F3/F4/F5/F6（显示）/F8/F9/F10/F12/F99；F7/F11/F13/F98 原件（Foming Gas 教程）不在本地，数值待回源，现场勿凭记忆改这四项。</div>
+<div class="tw"><table><thead><tr><th>模式</th><th>设定内容</th><th>要点</th></tr></thead><tbody>
+<tr><td>F5</td><td>响应时间</td><td>2s / 1s / 0.5s / 50ms 四档</td></tr>
+<tr><td>F7</td><td>零清除模式</td><td>累积流量清零需外部输入（如 GND ≥30ms）；PFM710S 无此功能，选项显示 ---</td></tr>
+<tr><td>F11</td><td>模拟信号滤波</td><td>OFF 响应 0.1s、ON 1.5s；需模拟输出选件，未装不可调；本型号无此功能</td></tr>
+<tr><td>F13</td><td>密码模式</td><td>OFF/ON；密码模式下长按 S+Down &gt;5s 设密码</td></tr>
+<tr><td>F98</td><td>全设定使能</td><td>OFF 正常模式、ON 全参数模式，设定后自动回 OFF</td></tr>
+<tr><td>F99</td><td>恢复初始化</td><td>切 ON 后长按 S+Down &gt;5s 恢复出厂设定</td></tr>
+</tbody></table></div>
+<p>注：F1（Out1）另含迟滞与显示颜色设定；F0 为单位设定（原件仅模式表列名，无细节页）。模式表 F0 单位、F1 Out1、F2 Out2、F3 气体种类、F4 温度条件、F5 响应时间、F6 显示、F7 零清除、F8 分辨率、F9 自动预设（仅 Out1）、F10 累积流量、F11 模拟信号滤波、F12 省电、F13 密码、F98 全设定使能、F99 恢复初始化。原件 F13/F98/F99 流程图误写「进入 F12」，疑复制笔误。（出处：SMC 流量表调校方法幻灯片 5、8、12、14、18、20～22）</p>
 <h3 id="s27-7" style="font-size:15.5px;margin:26px 0 10px">27.7 整机规格：所有调整的"靶心"数值</h3>
   <p style="font-size:13.4px;color:var(--ink2)">1-1-2 机械仕様是整本手册的基准页。<b>后面 13 项调整全部是为了把机器拉回这张表的数值</b>，所以先记住它，再谈调整。</p>
   <div class="tw" style="max-height:none">
@@ -11658,7 +11689,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
         <tr><td class="nm">最大线长</td><td><b>8 mm</b></td><td>超过就换机型或改弧型；长跨距的塌线问题从这儿开始</td></tr>
         <tr><td class="nm">键合范围（A1）</td><td>X <b>±28 mm</b>／Y <b>±43.5 mm</b></td><td>排版、多芯片展开、矩阵计算的边界；超范围报警多源于此</td></tr>
         <tr><td class="nm">线径</td><td>金线 <b>Φ15～50 μm</b>，2 英寸双法兰卷轴</td><td>换线径必须重调：线检测传感器灵敏度、AIR TENSION 流量、劈刀、EFO 电流</td></tr>
-        <tr><td class="nm">最大线数</td><td><b>29 000 根</b></td><td>程序容量与内存管理的上限</td></tr>
+        <tr><td class="nm">最大线数</td><td><b>30,000 根</b>（総合調整印刷页 10）</td><td>程序容量与内存管理的上限</td></tr>
         <tr><td class="nm">识别方式</td><td>多值化相关方式，<b>0.095 s／4 点</b>（QFP-240 标准件）</td><td>识别慢于这个值，先查照明与模板，而不是改参数</td></tr>
         <tr><td class="nm">识别范围</td><td>引线侧 X ±1.08／Y ±0.74 mm；<br>芯片侧 X ±0.31／Y ±0.21 mm</td><td>模板搜索窗超范围＝"找不到标记"，本质是 teach 偏了而不是相机坏</td></tr>
         <tr><td class="nm">适用框架</td><td>宽 <b>20～95 mm</b>、长 <b>95～300 mm</b>、厚 <b>0.07～0.3 mm</b></td><td>厚度直接决定加热块高度设定，进而决定焦距（见 27.15）</td></tr>
@@ -11880,7 +11911,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
         <tr><td class="nm">对焦</td><td>高倍调焦螺钉调到十字清晰，<b>60 cN·m</b> 锁紧</td><td>焦不准会让十字判读偏，直接污染补偿表</td></tr>
         <tr><td class="nm">平行度</td><td>移动方向限制设 X，台面走 <b>30～40 mm</b> 看十字是否走斜</td><td><b>倾斜必须在 ±20 µm（40 µm 带）以内</b>；超了重装 J10210</td></tr>
         <tr><td class="nm">取样</td><td>自动逐格检测（中途会在第 2443 点暂停一次，最终按 5830 点结束，界面显示 9213 次为总格数）</td><td>检测失败点多＝照明/焦/治具脏，先解决再重跑</td></tr>
-        <tr><td class="nm">判定</td><td>结果以 <b>±20 µm</b> 为主判据；外周约 <b>6 mm</b> 范围算"带外"，带内才是规格区</td><td>带外偏差不计入合格判定，但会影响边缘焊点</td></tr>
+        <tr><td class="nm">判定</td><td>±20µm（40µm 带）是 pattern plate 平行/倾斜范围，不是 XY 校准判定；XY 校准合格看梯度：X 内 ≤1.0、外 ≤1.5µm/1mm，Y 内 ≤0.5、外 ≤1.0µm/1mm（総合調整印刷页 262～263）。结果以梯度规格为主判据；外周约 <b>6 mm</b> 范围算"带外"，带内才是规格区</td><td>带外偏差不计入合格判定，但会影响边缘焊点</td></tr>
       </tbody>
     </table>
   </div>
@@ -11937,32 +11968,34 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   <p class="sec-sub">原厂把保养分成 8 档周期、6 类作业（CL 清扫 / AD 调整 / OL 注油 / EX 替换 / LC 紧固 / IP 检查），覆盖 17 个部位。周期与部位清单如下，勾选状态保存在本机。</p>
 
   <div class="grid3" style="margin-bottom:14px">
-    <div class="stat"><b>16 HR</b><span>每日 — 送丝导向销、气室、打火杆前端</span></div>
-    <div class="stat"><b>96 HR</b><span>每周 — 张力器、线夹夹紧面、电极位置</span></div>
-    <div class="stat"><b>400 HR</b><span>每月 — RPS 外罩/起始销、Z 负载检查</span></div>
-    <div class="stat"><b>4800 HR</b><span>每年 — XY 台注油、皮带检查</span></div>
+    <div class="stat"><b>16 HR</b><span>每日 — 焊丝导向销、气动张紧板、线轴末端接地</span></div>
+    <div class="stat"><b>96 HR</b><span>每周 — 引线夹夹紧面、焊针安装部、气室、RPS 外罩/起始销、加热器挡板</span></div>
+    <div class="stat"><b>400 HR</b><span>每月 — 引线张力器、焊针装卸夹具、气室位置、电极前端、电极位置</span></div>
+    <div class="stat"><b>1200 HR</b><span>3 个月 — Z 负载检查/校正、暂存盒导向与螺丝注油、推料机、通用送料器光电与注油、空气流量</span></div>
+    <div class="stat"><b>2400 HR</b><span>6 个月 — 摄像机安装、XY 台注油、暂存盒光电/皮带/夹紧橡胶、通用送料器内部清扫</span></div>
+    <div class="stat"><b>4800 HR</b><span>1 年 — 控制部/受电部/配线部；14400 HR 3 年 — 线轴马达更换；UPS 电池 20℃ 时 4～5 年</span></div>
   </div>
 
   <div class="panel pad" style="margin-bottom:14px">
-    <div class="note warn"><b>执行警示（待回源）：</b>28.1 归纳表与 28.3 逐行转录表周期大面积不一致（如引线张力器清扫 16/96 HR vs 1200 HR、气室/电极前端 16 vs 96 HR、XY 台注油 4800 vs 1200 HR、UPS 3 年 vs 20℃ 4–5 年），定期作业说明书原件不在本地、无法裁决；回源前<b>以 28.3 逐行表为准、28.1 勿作执行依据</b>。28.3 中 4800/14400 两列无 ●、多个 16/96 HR 项在 9600 列又有 ●，疑列位错位或列义不同，回源须对原表表头逐列核。</div>
+    <div class="note"><b>周期出处：</b>本章周期已回源《定期作业说明书》（CC15001-01）第 2 章各节标题频率（每日 16HR／每周 96HR／每月 400HR／3 个月 1200HR／6 个月 2400HR／1 年 4800HR／3 年 14400HR）。早期版本 28.1 与 28.3 两表周期大面积错位，已按原件重排，勿再引用旧表。原厂第 1 章检查表的页码列多处与第 2 章实际分页差 1 页，本表按第 2 章实际页码标注。</div>
 <h3 id="s28-1" style="font-size:15px;margin-bottom:8px">28.1 周期 × 部位（原厂定期检查表）</h3>
     <div class="tw" style="max-height:none">
       <table>
         <thead><tr><th>部位</th><th>作业内容</th><th>类别</th><th>周期</th><th>备注</th></tr></thead>
         <tbody>
-          <tr><td class="nm">送丝装置</td><td>焊丝导向销清扫 / 气动张紧板清扫 / 线轴末端接地清扫 / 引线张力器清扫（超声清洗）</td><td>CL</td><td>16 HR / 96 HR</td><td>张力器脏 → 线路径不畅 → 偏心球</td></tr>
-          <tr><td class="nm">送丝装置</td><td>线轴马达更换</td><td>EX</td><td>按寿命</td><td>—</td></tr>
-          <tr><td class="nm">引线夹</td><td>夹紧面清扫</td><td>CL</td><td>16 HR / 96 HR</td><td>夹不紧 → 线尾长度漂移</td></tr>
-          <tr><td class="nm">变换器</td><td>焊针安装部清扫 / 焊针装卸夹具清扫与保管</td><td>CL</td><td>96 HR</td><td>脏 → 阻抗升高、超声不足</td></tr>
-          <tr><td class="nm">气室</td><td>气室清扫 / 气室位置检查</td><td>CL / IP</td><td>16 HR / 400 HR</td><td>位置不良需按手册调整</td></tr>
-          <tr><td class="nm">打火杆电极</td><td>电极前端清扫 / 电极位置检查</td><td>CL / IP</td><td>16 HR / 400 HR</td><td>位置偏 → 球歪/不成球</td></tr>
-          <tr><td class="nm">摄像机镜筒</td><td>摄像机安装紧固</td><td>LC</td><td>400 HR</td><td>松动 → PR 偏移</td></tr>
-          <tr><td class="nm">Z 驱动部</td><td>焊接负载检查（5.0–300.0 gf，确认点 20.0 gf）</td><td>IP</td><td>400 HR</td><td>含 Z 负载补正、动作比、原点补正、负载传感器矫正</td></tr>
-          <tr><td class="nm">RPS 装置</td><td>外罩玻璃清扫 / 起始销清扫</td><td>CL</td><td>96 HR / 400 HR</td><td>脏 → 识别失败、停线</td></tr>
-          <tr><td class="nm">XY 台</td><td>斜置轧辊导向注油（油脂 E）/ NRS 导向注油（油脂 D）/ 光电传感器清扫</td><td>OL / CL</td><td>4800 HR / 96 HR</td><td>缺油 → 定位漂移</td></tr>
-          <tr><td class="nm">上料 / 下料暂存盒</td><td>线性导向注油（A）、丝杆注油（F/G）、同步皮带检查、夹紧面橡胶检查、推料机清洁</td><td>OL / IP / CL</td><td>2400–4800 HR</td><td>皮带松弛 → 卡料</td></tr>
-          <tr><td class="nm">通用送料器</td><td>按手册条目点检</td><td>IP / CL</td><td>按周期表</td><td>—</td></tr>
-          <tr><td class="nm">配管 / 控制 / 受电 / 配线 / UPS</td><td>气路泄漏、风扇滤网、端子紧固、电池更换等</td><td>CL / LC / EX</td><td>1200–14400 HR</td><td>UPS 电池按 3 年档</td></tr>
+          <tr><td class="nm">送丝装置</td><td>焊丝导向销清扫 / 气动张紧板清扫 / 线轴末端接地清扫 / 引线张力器清扫（超声清洗）</td><td>CL</td><td>16 HR（导向销/张紧板/接地）/ 400 HR（张力器）</td><td>张力器脏 → 线路径不畅 → 偏心球</td></tr>
+          <tr><td class="nm">送丝装置</td><td>线轴马达更换</td><td>EX</td><td>14400 HR（3 年）</td><td>—</td></tr>
+          <tr><td class="nm">引线夹</td><td>夹紧面清扫</td><td>CL</td><td>96 HR</td><td>夹不紧 → 线尾长度漂移</td></tr>
+          <tr><td class="nm">变换器</td><td>焊针安装部清扫 / 焊针装卸夹具清扫与保管</td><td>CL</td><td>96 HR / 400 HR</td><td>脏 → 阻抗升高、超声不足</td></tr>
+          <tr><td class="nm">气室</td><td>气室清扫 / 气室位置检查</td><td>CL / IP</td><td>96 HR / 400 HR</td><td>位置不良需按手册调整</td></tr>
+          <tr><td class="nm">打火杆电极</td><td>电极前端清扫 / 电极位置检查</td><td>CL / IP</td><td>400 HR / 400 HR</td><td>位置偏 → 球歪/不成球</td></tr>
+          <tr><td class="nm">摄像机镜筒</td><td>摄像机安装紧固</td><td>LC</td><td>2400 HR（6 个月）</td><td>松动 → PR 偏移</td></tr>
+          <tr><td class="nm">Z 驱动部</td><td>焊接负载检查（5.0–300.0 gf，确认点 20.0 gf）</td><td>IP</td><td>1200 HR（3 个月）</td><td>含 Z 负载补正、动作比、原点补正、负载传感器矫正</td></tr>
+          <tr><td class="nm">RPS 装置</td><td>外罩玻璃清扫 / 起始销清扫</td><td>CL</td><td>96 HR</td><td>脏 → 识别失败、停线</td></tr>
+          <tr><td class="nm">XY 台</td><td>斜置轧辊导向注油（油脂 E）/ NRS 导向注油（油脂 D）</td><td>OL</td><td>2400 HR（6 个月）</td><td>缺油 → 定位漂移</td></tr>
+          <tr><td class="nm">上料 / 下料暂存盒</td><td>光电传感器清扫、线性导向及驱动螺丝注油、同步皮带检查、夹紧面橡胶检查、推料机清洁</td><td>OL / IP / CL</td><td>2400 HR（光电/皮带/橡胶）/ 1200 HR（导向螺丝注油/推料机）</td><td>皮带松弛 → 卡料</td></tr>
+          <tr><td class="nm">通用送料器</td><td>加热器挡板清扫、本机内部清扫、光电传感器清扫、线性导向/凸轮/驱动螺丝注油</td><td>IP / CL / OL</td><td>96 HR / 2400 HR / 1200 HR / 1200 HR</td><td>—</td></tr>
+          <tr><td class="nm">配管 / 控制 / 受电 / 配线 / UPS</td><td>气路泄漏、风扇滤网、端子紧固、电池更换等</td><td>CL / LC / EX</td><td>1200 HR（空气流量）/ 4800 HR（控制/受电/配线）</td><td>UPS 电池 20℃ 时 4～5 年，型号 BYB50S (OMRON)</td></tr>
         </tbody>
       </table>
     </div>
@@ -11974,48 +12007,48 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
     <div id="checklist" class="grid2" style="gap:0 24px"><label class="chk" data-i="0"><input type="checkbox"><span>机台气压在规格内，气路无泄漏、无积水</span></label><label class="chk" data-i="1"><input type="checkbox"><span>保护气（N₂H₂）余量足够，流量在上下限内</span></label><label class="chk" data-i="2"><input type="checkbox"><span>打火杆电极前端清洁，无积碳、无偏移</span></label><label class="chk" data-i="3"><input type="checkbox"><span>线夹夹紧面无污物，线尾长度与昨日一致</span></label><label class="chk" data-i="4"><input type="checkbox"><span>张力器/导线销清洁，无毛屑</span></label><label class="chk" data-i="5"><input type="checkbox"><span>劈刀寿命未超限，阻抗与频率在范围内</span></label><label class="chk" data-i="6"><input type="checkbox"><span>RPS 外罩玻璃清洁，起始销无污染</span></label><label class="chk" data-i="7"><input type="checkbox"><span>加热块温度与实测一致，Lead 焊接高度 900±50µm</span></label><label class="chk" data-i="8"><input type="checkbox"><span>首件检查：球径/球厚/线弧/推力合格</span></label><label class="chk" data-i="9"><input type="checkbox"><span>报警记录已确认，无未处理异常</span></label></div>
   </div>
 <h3 id="s28-3" style="margin-top:26px">28.3 定期检查表（原厂 1-1 完整版）</h3>
-  <p>这是《定期作业说明书》第 1 章的整张表：<b>8 档周期 × 17 个部位 × 6 种动作</b>。（与 28.1 周期口径有出入处待回源核，本表 ● 列位按原文保留、未擅自调整。）动作代号：<b>CL</b> 清扫、<b>AD</b> 调整、<b>OL</b> 注油、<b>EX</b> 替换、<b>LC</b> 紧固、<b>IP</b> 检查。周期换算：16HR≈每日、96HR≈每周、400HR≈每月、1200HR≈3 个月、2400HR≈6 个月、4800HR≈1 年、9600HR≈2 年、14400HR≈3 年。</p>
+  <p>这是《定期作业说明书》第 1 章的整张表：<b>8 档周期 × 17 个部位 × 6 种动作</b>。（● 列位已按定期作业说明书第 2 章各节标题频率重排；页列按第 2 章实际印刷页，原厂第 1 章表页码多处差 1 页。）动作代号：<b>CL</b> 清扫、<b>AD</b> 调整、<b>OL</b> 注油、<b>EX</b> 替换、<b>LC</b> 紧固、<b>IP</b> 检查。周期换算：16HR≈每日、96HR≈每周、400HR≈每月、1200HR≈3 个月、2400HR≈6 个月、4800HR≈1 年、9600HR≈2 年、14400HR≈3 年。</p>
   <div class="panel pad" style="overflow-x:auto">
     <table class="tb tbl-c">
       <thead><tr><th style="width:14%">部位</th><th style="width:26%">检查项目</th><th>动作</th><th>16<br>日</th><th>96<br>周</th><th>400<br>月</th><th>1200<br>3月</th><th>2400<br>6月</th><th>4800<br>1年</th><th>9600<br>2年</th><th>14400<br>3年</th><th>酒精</th><th>真空</th><th>页</th><th style="width:12%">备注</th></tr></thead>
       <tbody>
-        <tr><td rowspan="5">送丝装置</td><td>焊丝导向销的清扫</td><td>CL</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td>2-1</td><td></td></tr>
+        <tr><td rowspan="5">送丝装置</td><td>焊丝导向销的清扫</td><td>CL</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-1</td><td></td></tr>
         <tr><td>气动张紧板的清扫</td><td>CL</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-2</td><td></td></tr>
         <tr><td>引线线轴的末端接地的清扫</td><td>CL</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-3</td><td></td></tr>
-        <tr><td>引线张力器的清扫</td><td>CL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-4</td><td>超声波清洗</td></tr>
-        <tr><td>线轴马达的更换</td><td>EX</td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td>2-7</td><td>更换</td></tr>
-        <tr><td>引线夹</td><td>夹紧面的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td>2-9</td><td></td></tr>
+        <tr><td>引线张力器的清扫</td><td>CL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-4</td><td>超声波清洗</td></tr>
+        <tr><td>线轴马达的更换</td><td>EX</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td>2-7</td><td>更换</td></tr>
+        <tr><td>引线夹</td><td>夹紧面的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-9</td><td></td></tr>
         <tr><td rowspan="2">变换器</td><td>焊针安装部的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-10</td><td></td></tr>
         <tr><td>焊针装卸夹具的清扫</td><td>CL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-11</td><td></td></tr>
-        <tr><td rowspan="2">气室</td><td>气室的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td>2-14</td><td></td></tr>
+        <tr><td rowspan="2">气室</td><td>气室的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-14</td><td></td></tr>
         <tr><td>气室的位置检查</td><td>IP</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-17</td><td></td></tr>
-        <tr><td rowspan="2">打火杆电极</td><td>电极前端部的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td>2-24</td><td></td></tr>
+        <tr><td rowspan="2">打火杆电极</td><td>电极前端部的清扫</td><td>CL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-24</td><td></td></tr>
         <tr><td>电极部份的位置检查</td><td>IP</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-25</td><td></td></tr>
-        <tr><td>摄像机镜筒</td><td>摄像机的安装</td><td>LC</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-29</td><td></td></tr>
+        <tr><td>摄像机镜筒</td><td>摄像机的安装</td><td>LC</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-29</td><td></td></tr>
         <tr><td>Z 驱动部</td><td>焊接负载的检查</td><td>IP</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-30</td><td></td></tr>
-        <tr><td rowspan="2">RPS 装置</td><td>外罩玻璃的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td>2-38</td><td></td></tr>
-        <tr><td>起始销的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td>2-39</td><td></td></tr>
-        <tr><td rowspan="2">XY 台</td><td>斜置轧辊导向装置的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-40</td><td>润滑脂 E</td></tr>
-        <tr><td>NRS 导向装置的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-43</td><td>润滑脂 D</td></tr>
-        <tr><td rowspan="9">上料部<br>暂存盒</td><td>光电传感器的清扫</td><td>CL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td>2-45</td><td></td></tr>
-        <tr><td>料盒上下驱动用线性导向装置的注油</td><td>OL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-49</td><td>润滑脂 A</td></tr>
-        <tr><td>料盒上下驱动用螺丝的注油</td><td>OL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-49</td><td>润滑脂 F</td></tr>
-        <tr><td>料盒上下驱动用同步皮带的检查</td><td>IP</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-50</td><td></td></tr>
-        <tr><td>料盒前后驱动用线性导向的注油</td><td>OL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-47</td><td>润滑脂 A</td></tr>
-        <tr><td>料盒前后驱动用螺丝的注油</td><td>OL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-47</td><td>油 G</td></tr>
-        <tr><td>料盒前后驱动用同步皮带的检查</td><td>IP</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-50</td><td></td></tr>
-        <tr><td>料盒夹紧面橡胶的检查</td><td>IP</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-51</td><td></td></tr>
+        <tr><td rowspan="2">RPS 装置</td><td>外罩玻璃的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-38</td><td></td></tr>
+        <tr><td>起始销的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-39</td><td></td></tr>
+        <tr><td rowspan="2">XY 台</td><td>斜置轧辊导向装置的注油</td><td>OL</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-41</td><td>润滑脂 E</td></tr>
+        <tr><td>NRS 导向装置的注油</td><td>OL</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-44</td><td>润滑脂 D</td></tr>
+        <tr><td rowspan="9">上料部<br>暂存盒</td><td>光电传感器的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td>●</td><td></td><td>2-46</td><td></td></tr>
+        <tr><td>料盒上下驱动用线性导向装置的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-49</td><td>润滑脂 A</td></tr>
+        <tr><td>料盒上下驱动用螺丝的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-49</td><td>润滑脂 F</td></tr>
+        <tr><td>料盒上下驱动用同步皮带的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-50</td><td></td></tr>
+        <tr><td>料盒前后驱动用线性导向的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-47</td><td>润滑脂 A</td></tr>
+        <tr><td>料盒前后驱动用螺丝的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-47</td><td>油 G</td></tr>
+        <tr><td>料盒前后驱动用同步皮带的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-50</td><td></td></tr>
+        <tr><td>料盒夹紧面橡胶的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-51</td><td></td></tr>
         <tr><td>引线框推料机的清洁</td><td>CL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-52</td><td></td></tr>
-        <tr><td rowspan="8">下料部<br>暂存盒</td><td>光电传感器的清扫</td><td>CL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td>2-53</td><td></td></tr>
-        <tr><td>料盒上下驱动用线性导向装置的注油</td><td>OL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-55</td><td>润滑脂 A</td></tr>
-        <tr><td>料盒上下驱动用螺丝的注油</td><td>OL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-55</td><td>润滑脂 F</td></tr>
-        <tr><td>料盒上下驱动用同步皮带的检查</td><td>IP</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-58</td><td></td></tr>
-        <tr><td>料盒前后驱动用线性导向的注油</td><td>OL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-55</td><td>润滑脂 A</td></tr>
-        <tr><td>料盒前后驱动用螺丝的注油</td><td>OL</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-55</td><td>油 G</td></tr>
-        <tr><td>料盒前后驱动用同步皮带的检查</td><td>IP</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-58</td><td></td></tr>
-        <tr><td>料盒夹紧面橡胶的检查</td><td>IP</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-59</td><td></td></tr>
+        <tr><td rowspan="8">下料部<br>暂存盒</td><td>光电传感器的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td>●</td><td></td><td>2-53</td><td></td></tr>
+        <tr><td>料盒上下驱动用线性导向装置的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-55</td><td>润滑脂 A</td></tr>
+        <tr><td>料盒上下驱动用螺丝的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-55</td><td>润滑脂 F</td></tr>
+        <tr><td>料盒上下驱动用同步皮带的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-58</td><td></td></tr>
+        <tr><td>料盒前后驱动用线性导向的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-55</td><td>润滑脂 A</td></tr>
+        <tr><td>料盒前后驱动用螺丝的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-55</td><td>油 G</td></tr>
+        <tr><td>料盒前后驱动用同步皮带的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-58</td><td></td></tr>
+        <tr><td>料盒夹紧面橡胶的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-59</td><td></td></tr>
         <tr><td rowspan="13">通用<br>送料器</td><td>加热器挡板的清扫</td><td>CL</td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-60</td><td></td></tr>
-        <tr><td>本机内部的清扫</td><td>CL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td>2-61</td><td></td></tr>
+        <tr><td>本机内部的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td>●</td><td></td><td>2-61</td><td></td></tr>
         <tr><td>光电传感器的清扫</td><td>CL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>2-61</td><td></td></tr>
         <tr><td>进给棘爪驱动螺丝的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-68</td><td>润滑脂 B</td></tr>
         <tr><td>进给棘爪驱动导向的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-68</td><td>润滑脂 A</td></tr>
@@ -12028,16 +12061,16 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
         <tr><td>移动导轨螺丝的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-72</td><td>油 H</td></tr>
         <tr><td>移动导轨导向的注油</td><td>OL</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-72</td><td>润滑脂 A</td></tr>
         <tr><td>配管部</td><td>空气流量的检查</td><td>IP</td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2-73</td><td></td></tr>
-        <tr><td rowspan="4">控制部</td><td>鼓风机马达的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td></td><td>●</td><td>2-74</td><td></td></tr>
-        <tr><td>底盘内部的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td></td><td>●</td><td>2-74</td><td></td></tr>
-        <tr><td>印刷电路板的插入检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-74</td><td></td></tr>
-        <tr><td>电线连接器的结合检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-74</td><td></td></tr>
-        <tr><td rowspan="2">受电部</td><td>鼓风机马达的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td></td><td>●</td><td>2-75</td><td></td></tr>
-        <tr><td>底盘内部的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td>●</td><td></td><td></td><td>●</td><td>2-75</td><td></td></tr>
-        <tr><td rowspan="3">配线部</td><td>打火杆电线的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-76</td><td></td></tr>
-        <tr><td>不粘检测电线的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-76</td><td></td></tr>
-        <tr><td>负载传感器电线的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td>2-76</td><td></td></tr>
-        <tr><td>UPS</td><td>UPS 蓄电池的更换</td><td>EX</td><td colspan="8" style="text-align:center">环境温度 20℃ 时 4 ～ 5 年</td><td></td><td></td><td>2-77</td><td></td></tr>
+        <tr><td rowspan="4">控制部</td><td>鼓风机马达的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td>●</td><td>2-74</td><td></td></tr>
+        <tr><td>底盘内部的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td>●</td><td>2-74</td><td></td></tr>
+        <tr><td>印刷电路板的插入检查</td><td>IP</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>2-74</td><td></td></tr>
+        <tr><td>电线连接器的结合检查</td><td>IP</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>2-74</td><td></td></tr>
+        <tr><td rowspan="2">受电部</td><td>鼓风机马达的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td>●</td><td>2-75</td><td></td></tr>
+        <tr><td>底盘内部的清扫</td><td>CL</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td>●</td><td>2-75</td><td></td></tr>
+        <tr><td rowspan="3">配线部</td><td>打火杆电线的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>2-76</td><td></td></tr>
+        <tr><td>不粘检测电线的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>2-76</td><td></td></tr>
+        <tr><td>负载传感器电线的检查</td><td>IP</td><td></td><td></td><td></td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td>2-76</td><td></td></tr>
+        <tr><td>UPS</td><td>UPS 蓄电池的更换</td><td>EX</td><td colspan="8" style="text-align:center">环境温度 20℃ 时 4 ～ 5 年</td><td></td><td></td><td>2-78</td><td></td></tr>
       </tbody>
     </table>
   </div>
@@ -12054,7 +12087,8 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
         <tr><td><b>D</b></td><td>NF2</td><td>NSK</td><td>NRS 导向装置</td></tr>
         <tr><td><b>E</b></td><td>AF2 grease</td><td>NIPPON THOMPSON</td><td>XY 台斜置轧辊导向</td></tr>
         <tr><td><b>F</b></td><td>DS-ES Electric Switch Lubricant</td><td>LUBRIPLATE</td><td>料盒驱动螺丝（电气开关类润滑）</td></tr>
-        <tr><td><b>G / H</b></td><td>Mitsubishi Diamond Lub RO-32<br>（H 另加 HDCI 50%）</td><td>Mitsubishi</td><td>油类：料盒前后驱动螺丝、移动导轨螺丝</td></tr>
+        <tr><td><b>G</b></td><td>Mitsubishi Diamond Lub RO-32</td><td>NIPPON OIL CORPORATION</td><td>油类：料盒前后驱动螺丝</td></tr>
+        <tr><td><b>H</b></td><td>同 G 油 + HDCI 50%</td><td>WYNN'S</td><td>移动导轨螺丝</td></tr>
       </tbody>
     </table>
   </div>
@@ -12081,6 +12115,19 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
       <p style="font-size:12.9px;color:var(--ink2);margin-top:6px">安全底线：维护前<b>断加热器与照明电源，等温度降到 50℃ 以下</b>；打火杆为高压部件，任何情况下不得触碰；机内 UPS 即使在拔掉电源后仍带 AC100V。</p>
     </div>
   </div>
+<h3 id="s28-6">28.6 备件单元表（PL5000B001B）</h3>
+<p>备货等级：A 消耗品（1 台量）／B 维护件（10 台量）／C 保险件（10 台量）。（出处：定期作业说明书第 3 章，印刷 PL-1）</p>
+<div class="tw"><table><thead><tr><th>单元</th><th>型号</th><th>单元</th><th>型号</th></tr></thead><tbody>
+<tr><td>焊接头 Bonding head</td><td>BH-219B</td><td>电火花 Electric flame-off</td><td>EFU-53</td></tr>
+<tr><td>控制电源 Control power supply</td><td>EPU-299A</td><td>照明 Illumination</td><td>IL-247/256/257/266-02</td></tr>
+<tr><td>受电部 Power receiver</td><td>JU-141A</td><td>信号塔 Signal tower</td><td>LB-104</td></tr>
+<tr><td>送线 Wire feed</td><td>LCU-74</td><td>流量控制 Flow control</td><td>FCU-03、GC-11</td></tr>
+<tr><td>镜筒 Lens tube</td><td>MS-342</td><td>上料暂存盒 Loader stocker</td><td>SU-166</td></tr>
+<tr><td>下料暂存盒 Unloader stocker</td><td>SU-160</td><td>开关面板 Switch panel</td><td>SWU-213</td></tr>
+<tr><td>通用送料器 Universal indexer</td><td>UF-121</td><td>阀控制 Valve control</td><td>VC-150</td></tr>
+<tr><td>XY 台 XY table</td><td>XY-222</td><td>装配零件 Assembly parts</td><td>ZZE-12</td></tr>
+</tbody></table></div>
+<p>UPS 更换电池：BYB50S (OMRON)（定期作业说明书印刷 2-79；备件表另列 UPS BY50S）。</p>
 </section>
 <!-- ============ 29 alarms ============ -->
 <section id="alarms">
@@ -12353,15 +12400,15 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
       <thead><tr><th style="width:300px">资料</th><th style="width:90px">章节</th><th>内容落点</th></tr></thead>
       <tbody>
         <tr><td colspan="3" style="background:var(--bg2);font-weight:600">ASMPT（14 份）</td></tr>
-        <tr><td>01a-Bonding Seq.Chinese</td><td class="en">02</td><td>焊接五段动作时序</td></tr>
+        <tr><td>01a-Bonding Seq.Chinese</td><td class="en">02（14 行程）</td><td>14 行程时序（Stage 1–14）+ 汇总图</td></tr>
         <tr><td>01b-Bonding Concept sharing 3 – Thin Al pad</td><td class="en">05</td><td>薄 Al 三条铁律、金属化优选、pad crack</td></tr>
-        <tr><td>02-capillary introduction</td><td class="en">04</td><td>劈刀几何（孔径、chamfer、tip、face angle）与选型</td></tr>
+        <tr><td>02-capillary introduction</td><td class="en">04/21</td><td>劈刀几何（孔径、chamfer、tip、face angle）与选型</td></tr>
         <tr><td>04-Bonding quality</td><td class="en">18</td><td>球剪切/线拉失效分类与判定</td></tr>
         <tr><td>A Aero Bond Parameter introduction</td><td class="en">12</td><td>ASMPT 参数逐项（EFO 菜单、FAB block、线夹等）</td></tr>
-        <tr><td>ASM Eagle60AP Gold Wire Bonding Introduction</td><td class="en">03/21</td><td>机型规格与硬件背景（本地无原件，数值待回源）</td></tr>
-        <tr><td>B wb introduction and bonding sequence</td><td class="en">02</td><td>键合原理与工序顺序</td></tr>
-        <tr><td>C Advanced process adjust guideline-1st bond</td><td class="en">05</td><td>质量规格、FAB 分类、多段打火、IMC 分布、刻蚀、案例</td></tr>
-        <tr><td>D Advance process adjust guideline-2nd bond</td><td class="en">10</td><td>第二点质量要求、参数方向、四失效、重尾撕裂、蛇形线</td></tr>
+        <tr><td>ASM Eagle60AP Gold Wire Bonding Introduction</td><td class="en">03/04/06/18/19</td><td>机型规格、劈刀、超低弧、质量/失效、失效成因</td></tr>
+        <tr><td>B wb introduction and bonding sequence</td><td class="en">02/03/04</td><td>工序、四要素/三类键合、线材物性</td></tr>
+        <tr><td>C Advanced process adjust guideline-1st bond</td><td class="en">05/18/19</td><td>质量规格、FAB 分类、多段打火、IMC 分布、刻蚀、案例</td></tr>
+        <tr><td>D Advance process adjust guideline-2nd bond</td><td class="en">10/18</td><td>第二点质量要求、参数方向、四失效、重尾撕裂、蛇形线</td></tr>
         <tr><td>E Reliability Test Standards</td><td class="en">20</td><td>MSL、TC/TST/HTS/THB/PCT/HAST、回流曲线、失效机理</td></tr>
         <tr><td>Eagle 60 wire loop shape</td><td class="en">06</td><td>21 种线弧模式、原文分组、适用线长、预设/SD（6.8）</td></tr>
         <tr><td>F Aero BRO</td><td class="en">23.7</td><td>AeroBRO 数据库覆盖、Concept 1–5、检索与存库</td></tr>
@@ -12370,25 +12417,25 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
         <tr><td colspan="3" style="background:var(--bg2);font-weight:600">新川（21 份）</td></tr>
         <tr><td>02_Operation_Manual_CC15000-01</td><td class="en">22</td><td>UTC-5000 操作说明书（CC15000-01，216 页）</td></tr>
         <tr><td>12_Operation Manual_CC15000-02(1)</td><td class="en">22</td><td>NeoCu 版操作说明书（CC15000-02，218 页，与 -01 平行）</td></tr>
-        <tr><td>05_Program_Manual_CC15003-01</td><td class="en">13/25/26</td><td>794 页使用说明书：坐标编辑、焊接参数、基础参数、顺序、检测、计量、引线框、料盒 → <b>第 25、26 章</b></td></tr>
-        <tr><td>15_Program Manual_CC15003-02(1)</td><td class="en">13/25/26</td><td>877 页，章节结构同上（另一册/版本）→ 第 25、26 章校对用</td></tr>
+        <tr><td>05_Program_Manual_CC15003-01</td><td class="en">13/25/26</td><td>完整 UTC-5000NeoCu 使用说明书（794 页）：坐标编辑、焊接参数、基础参数、顺序、检测、计量、引线框、料盒 → <b>第 25、26 章</b></td></tr>
+        <tr><td>15_Program Manual_CC15003-02(1)</td><td class="en">13/25/26</td><td>完整 NeoCu 使用说明书（877 页），含 Cu/NEO-STEP 且节号顺延 → 第 25、26 章以 -01 编号为准，见版本警告</td></tr>
         <tr><td>UTC-5000.pdf（215 页操作说明书）</td><td class="en">22</td><td>机台概述、控制盘、上料/送料/下料、供线部、焊头周边、XY 台、指示灯、急停</td></tr>
-        <tr><td>UTC-5000 Operator Training for SPIL</td><td class="en">13/22</td><td>操作培训教材（参数与操作对照）</td></tr>
+        <tr><td>UTC-5000 Operator Training for SPIL</td><td class="en">22</td><td>操作培训教材（22.1～22.7）</td></tr>
         <tr><td>作業員操作手冊.pptx</td><td class="en">22</td><td>机台构成、仪表面板、快捷键、界面六页、穿线、切线、报警三级</td></tr>
         <tr><td>有程序改机教程.pptx</td><td class="en">23</td><td>26 步改机、水平校正、中心设定、料盒、Update Plate</td></tr>
         <tr><td>换劈刀教程(1).pptx</td><td class="en">04/21.2/23</td><td>换刀五步：换刀→US 阻抗/频率→RPS→测高→PF Offset</td></tr>
-        <tr><td>UTC-5000 Capillary Change Training(1)</td><td class="en">04/22/23</td><td>换刀训练细节、J10805 治具、阻抗 0.6–0.7Ω、测高 900±50µm</td></tr>
-        <tr><td>RPS应用教程.pptx</td><td class="en">21.3/22/25</td><td>RPS 校正原理与操作、0273/0274/0275 报警对应</td></tr>
-        <tr><td>総合調整マニュアル UTC-5000（308/319 页两说待回源）</td><td class="en">27</td><td>14 项机械调整：XY 原点、李萨如、荷重、传感与流量、皮带、Feeder 11 步、相机、RPS、torch、机头水平、相机 offset、线夹清扫</td></tr>
-        <tr><td>定期作业说明书</td><td class="en">28/27</td><td>三大章：定期检查表、各部分检查、备用部件目录（BH-219B 等；该型号正文未展开，待回源原件）</td></tr>
-        <tr><td>1_偏心球（高尔夫球）对策</td><td class="en">19.1/19.3</td><td>三类根因、七条对策、GAP 换算（19.1）；torch 600–1500µm 正常值在 19.3/19.4 速查表</td></tr>
+        <tr><td>UTC-5000 Capillary Change Training(1)</td><td class="en">21.2/23.11</td><td>换后调整三项、US 频率 152±2.5kHz、阻抗规格 0.4～1.60、PF Offset</td></tr>
+        <tr><td>RPS应用教程.pptx</td><td class="en">21.2/21.3</td><td>RPS 校正原理与操作、0273/0274/0275 报警对应</td></tr>
+        <tr><td>総合調整マニュアル UTC-5000（308 页）</td><td class="en">27</td><td>14 项机械调整：1-11 XY 台校准、1-12 Z Level、1-13 相机 offset 等</td></tr>
+        <tr><td>定期作业说明书</td><td class="en">28/27</td><td>三大章：定期检查表、各部分检查、备用部件目录（BH-219B 等，见 28.6 备件单元表）</td></tr>
+        <tr><td>1_偏心球（高尔夫球）对策</td><td class="en">19.1</td><td>三类根因、七条对策、GAP 换算；torch 600–1500µm 正常、0–400µm 异常（19.1）</td></tr>
         <tr><td>NSOP recovery</td><td class="en">19.2</td><td>Recovery 0/1/2、BI 设定与灯光要求</td></tr>
         <tr><td>ICP MAX</td><td class="en">07</td><td>Standard/Max 双模式、Neck reverse、Ultralow、Loop top、六步迁移</td></tr>
         <tr><td>one block框架不等距程序编辑(1).ppt</td><td class="en">23.8</td><td>不等距单元 7 步编程、矩阵生成、index PR</td></tr>
-        <tr><td>Cutter sensor adjustment method.PPT</td><td class="en">27.5</td><td>前后计数 Sensor、Fine/Dly、门槛值 3000–4000 / 50–100、pitch 停止位</td></tr>
-        <tr><td>Foming Gas（SMC）流量表调校方法</td><td class="en">27.6</td><td>PFM710S-C6-A 按键与 F0–F99 设定、气体类型、锁定</td></tr>
-        <tr><td>UTC-2000 Z SENIOR 污染狀況確認方法</td><td class="en">27.4</td><td>Z 光栅尺污染判定（示波器/李萨如/原点信号）、清洁、组立力矩、块规 41.5/42.5</td></tr>
-        <tr><td>Bump-skw.pdf</td><td class="en">26.6</td><td>图册公式已入 26.6 对照（Reverse Height/Length、Front Buried、Back reverse length）；原件为纯图册无文本层，公式出处待回源核图</td></tr>
+        <tr><td>Cutter sensor adjustment method.PPT</td><td class="en">27.5</td><td>前后计数 Sensor（双片检测 Sensor 未使用）、Fine/Dly、门槛值 3000–4000 / 50–100、pitch 停止位</td></tr>
+        <tr><td>Foming Gas（SMC）流量表调校方法</td><td class="en">27.6</td><td>PFM710S-C6-A 按键与 F0～F13、F98、F99 模式表、气体类型、锁定</td></tr>
+        <tr><td>UTC-2000 Z SENSOR 污染狀況確認方法（文件名 SENIOR 疑笔误）</td><td class="en">27.4</td><td>Z 光栅尺污染判定（示波器/李萨如/原点信号）、清洁、组立力矩、块规 41.5/42.5</td></tr>
+        <tr><td>Bump-skw.pdf</td><td class="en">26.6</td><td>公式已入 26.6（Reverse Height/Length、Front/Rear Buried、Scale Lead、Back reverse length；出处 Bump-skw.pdf p.4、p.6）</td></tr>
 
         <tr><td colspan="3" style="background:var(--bg2);font-weight:600">阿达（2 份）</td></tr>
         <tr><td>ALP线弧常用功能介绍_2026.9.22.pdf</td><td class="en">8</td><td>阿达 ALP 线弧体系（第三家设备，定义独立）</td></tr>
@@ -12396,7 +12443,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
     </table>
   </div>
 
-  <h3 id="s30-3b" style="font-size:15.5px;margin:24px 0 8px">30.3（续）本地无原件、待回源清单</h3><div class="note warn"><b>ASMPT 8 份：</b>01a、01b、02（劈刀/FA 角度）、04（BSS 门槛）、Eagle60AP、B、C（FAB 倍率/Search/stitch 30%/规格表）、D（stitch 40%）。<b>新川 18 份：</b>CC15003-01/-02（443 数值/步长/菜单/坐标子项）、総合調整（页数/1-11~1-13 编号/判定值）、定期作业（28.3 列位）、Capillary Change、SPIL、作业员手册、换劈刀、有程序改机、one block、RPS、Cutter、SMC（F7/F11/F13/F98）、ICP MAX（Reverse US/Span/Loop height）、Bump-skw（公式核图）、NSOP recovery、偏心球、UTC-2000 doc。MuseLink 不可用期间上述数值保留并列标注与待核警示，不擅改；恢复后按此清单补审。</div>
+  <h3 id="s30-3b" style="font-size:15.5px;margin:24px 0 8px">30.3（续）原件对照状态与保留标注</h3><div class="note">本指南 37 份资料原件本地齐备：ASMPT 13 份与新川 21 份存于资料源文件夹，ASM 详解、阿达 ALP、广东阿达 WB 培训材料另行存档。2026-12-31 已按原件逐份复核上轮「本地无原件、待回源」清单（ASMPT 8 份、新川 18 份），相关数值与出处已按各章定论更新，不再有因缺原件而待核的条目。以下标注保留，原因是原文内部不一致或原文未给，与原件缺失无关：wirebond p45 劈刀寿命 BGA 档「600K+50K≠750K」算术不一致；弧高量测 20X 一说出处不在 37 份资料内（200X 为 wirebond p83 明文）；阿达培训 p12 研磨终止偏移原文亦作「研磨动作之前」，疑应为之后；ALP 截图-only 控件量程与尾弧节角度为模拟推定、原文未给（见 8.8）；Stitch 残留 30%/40% 两原件均未定义分母与量测方法；CC15003-01 说明文与设定值表多处不一致（Reverse US、Loop height、Reverse counter、Wire feed length 等，见 7.5）；定期作业第 1 章表页码与第 2 章实际分页差 1 页；26.5 说明残留日文图注串。</div>
 <h3 id="s30-4" style="font-size:15.5px;margin:24px 0 8px">30.4 如果只能记住五句话</h3>
   <div class="panel pad">
     <ol class="tight" style="font-size:13.4px;color:var(--ink2);margin:0">
@@ -12411,7 +12458,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 <!-- ============ 31 docs ============ -->
 <section id="docs">
   <div class="sec-h"><span class="no">31</span><h2>附录：37 份资料逐份索引</h2><span class="chip chip-g">附录</span></div>
-  <p class="sec-sub">共 37 份。标 <span class="tag a">ASMPT</span> 为英文原厂培训，<span class="tag s">新川</span> 为中文/日文手册与现场教程，<span class="tag">阿达</span> 为阿达半导体培训材料。本地无原件、数值待回源的资料在 30.3 与各章待核注中标明。</p>
+  <p class="sec-sub">共 37 份。标 <span class="tag a">ASMPT</span> 为英文原厂培训，<span class="tag s">新川</span> 为中文/日文手册与现场教程，<span class="tag">阿达</span> 为阿达半导体培训材料。37 份原件本地齐备；原文内部不一致与原文未给的保留标注见 30.3（续）。其中 wirebond 与 ASM 详解为二手整理件，性质见 30.3。</p>
   <div class="panel pad" id="docList"><div class="filerow">
   <div><b style="font-size:13.5px">A Aero Bond Parameter introduction.pdf</b>
   <span class="tag a" style="margin-left:8px">ASMPT</span>
@@ -12494,13 +12541,13 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   <div><b style="font-size:13.5px">05_Program_Manual_CC15003-01.pdf</b>
   <span class="tag s" style="margin-left:8px">新川</span>
   <span style="font-size:11.5px;color:var(--ink3);margin-left:8px">PDF · 794 页 · 核心</span>
-  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">《使用说明书》第 1 册（794 页）：第 25 章（画面/菜单/工具/机器管理）与第 26 章（443 项参数全表）的主来源；含 3-2 焊接参数、3-2-3-13 各参数设定值总表、坐标编辑子项（附录作 24、25.7 作 19，两数冲突待回源 CC15003 原件）、检测参数与 BIM、引线框与料盒、菜单四章、向导一览。</div></div>
+  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">完整 UTC-5000NeoCu 使用说明书（794 页）：第 25 章（画面/菜单/工具/机器管理）与第 26 章（443 行参数全表）的主来源；含 3-2 焊接参数、3-2-3-13 各参数设定值总表、坐标编辑 24 个编号子节（3-1-1～3-1-24，25.7 归纳其中 19 个功能项）、检测参数与 BIM、引线框与料盒、菜单四章、向导一览。</div></div>
   <div class="fp">新川</div>
 </div><div class="filerow">
   <div><b style="font-size:13.5px">15_Program Manual_CC15003-02(1).pdf</b>
   <span class="tag s" style="margin-left:8px">新川</span>
   <span style="font-size:11.5px;color:var(--ink3);margin-left:8px">PDF · 877 页</span>
-  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">《使用说明书》另一册（877 页）：章节结构与本册一致（1 操作画面 / 2 运行画面 / 3 编辑画面 / 4 菜单 / 5 向导），页码编排不同；本页第 25、26 章按其结构逐节校对。</div></div>
+  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">完整 NeoCu 使用说明书（877 页）：新增 Cu 线环（§3-2-3-5）与 NEO-STEP（§3-2-3-6），其后节号顺延；本页第 25、26 章以 CC15003-01 编号为准，见版本警告。</div></div>
   <div class="fp">新川</div>
 </div><div class="filerow">
   <div><b style="font-size:13.5px">02_Operation_Manual_CC15000-01.pdf</b>
@@ -12523,8 +12570,8 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 </div><div class="filerow">
   <div><b style="font-size:13.5px">総合調整マニュアル UTC-5000 NJ00057-00 .pdf</b>
   <span class="tag s" style="margin-left:8px">新川</span>
-  <span style="font-size:11.5px;color:var(--ink3);margin-left:8px">PDF · 319 页</span>
-  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">综合调整手册：各轴、传感器、打火杆、气室、Z 驱动、RPS 等机械部位的调整方法与判定基准，是"参数之外"的硬件基准。</div></div>
+  <span style="font-size:11.5px;color:var(--ink3);margin-left:8px">PDF · 308 页</span>
+  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">综合调整手册（308 页）：各轴、传感器、打火杆、气室、Z 驱动、RPS 等机械部位的调整方法与判定基准，含 1-11 XY 台校准、1-12 Z Level，是"参数之外"的硬件基准。</div></div>
   <div class="fp">新川</div>
 </div><div class="filerow">
   <div><b style="font-size:13.5px">定期作业说明书.pdf</b>
@@ -12536,7 +12583,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   <div><b style="font-size:13.5px">UTC-5000 Capillary Change Training(1).pdf</b>
   <span class="tag s" style="margin-left:8px">新川</span>
   <span style="font-size:11.5px;color:var(--ink3);margin-left:8px">PDF · 2021</span>
-  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">换劈刀培训：焊针交换与安装方法、交换后的调整、焊点确认与调整三步流程。</div></div>
+  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">换劈刀培训：换后调整三项（RPS base teaching、US calibration、Preliminary bond stage set）、US 频率 152±2.5kHz、阻抗规格 0.4～1.60、PF Offset 焊点确认。</div></div>
   <div class="fp">新川</div>
 </div><div class="filerow">
   <div><b style="font-size:13.5px">UTC-5000 Operator Training for SPIL(1).pdf</b>
@@ -12554,7 +12601,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   <div><b style="font-size:13.5px">换劈刀教程(1).pptx</b>
   <span class="tag s" style="margin-left:8px">新川</span>
   <span style="font-size:11.5px;color:var(--ink3);margin-left:8px">PPTX</span>
-  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">现场换刀五步：换 CAP（治具 J10805）→ 测高（Lead 900±50µm，超差走 Indexer Adjustment）→ RPS 校正 → US 阻抗与频率（152kHz，阻抗 0.5–1.0，建议 0.6–0.7）→ PF Offset。</div></div>
+  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">现场换刀五步：换 CAP（治具 J10805）→ US 阻抗与频率（152kHz，阻抗 0.5–1.0，建议 0.6–0.7）→ RPS 校正 → 测高（Lead 900±50µm，超差走 Indexer Adjustment）→ PF Offset。</div></div>
   <div class="fp">新川</div>
 </div><div class="filerow">
   <div><b style="font-size:13.5px">有程序改机教程.pptx</b>
@@ -12584,7 +12631,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   <div><b style="font-size:13.5px">Foming Gas（SMC）流量表调校方法.pptx</b>
   <span class="tag s" style="margin-left:8px">新川</span>
   <span style="font-size:11.5px;color:var(--ink3);margin-left:8px">PPTX</span>
-  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">SMC PFM710S-C6-A 流量开关：量程 0.2–10 L/min、0.75MPa，接线与气路方向，S 键操作逻辑，F 模式设定（正文已录 F0–F5/F8–F10/F12/F99 及 F6 显示项；F6/F7/F11/F13/F98 原件未在本地、数值待回源，勿称全部）。</div></div>
+  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">SMC PFM710S-C6-A 流量开关：量程 0.2–10 L/min、0.75MPa，接线与气路方向，S 键操作逻辑，F 模式设定（模式表 F0～F13、F98、F99 已补全，见 27.6；F0 仅模式表列名、无细节页）。</div></div>
   <div class="fp">新川</div>
 </div><div class="filerow">
   <div><b style="font-size:13.5px">ICP MAX.pdf</b>
@@ -12596,7 +12643,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   <div><b style="font-size:13.5px">Bump-skw.pdf</b>
   <span class="tag s" style="margin-left:8px">新川</span>
   <span style="font-size:11.5px;color:var(--ink3);margin-left:8px">PDF · 图册</span>
-  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">凸块（Bump）反向参数图册：Reverse Height 20–30µm、Reverse Length (CD+WD)/2−α（α=3–5µm）、Front Buried = Reverse Height−5µm、Back reverse length = CD 等。</div></div>
+  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">凸块（Bump）反向参数：Reverse Height 20–30µm、Reverse Length (CD+WD)/2−α（α=3–5µm）、Front/Rear Buried、Scale Lead、Back reverse length = CD（公式出处 p.4、p.6）。</div></div>
   <div class="fp">新川</div>
 </div><div class="filerow">
   <div><b style="font-size:13.5px">NSOP recovery.pdf</b>
@@ -12614,7 +12661,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
   <div><b style="font-size:13.5px">UTC-2000 Z SENIOR 污染狀況確認方法及對應(1).doc</b>
   <span class="tag s" style="margin-left:8px">新川</span>
   <span style="font-size:11.5px;color:var(--ink3);margin-left:8px">DOC</span>
-  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">UTC-2000 Z SENIOR 污染状况的确认方法与对应处置（Word 文档）。</div></div>
+  <div style="color:var(--ink2);font-size:12.8px;margin-top:3px">UTC-2000 Z SENSOR 污染状况的确认方法与对应处置（Word 文档；文件名 SENIOR 疑为 SENSOR 笔误）。</div></div>
   <div class="fp">新川</div>
 </div><div class="filerow">
   <div><b style="font-size:13.5px">ASM_引线键合工艺参数详解.pdf</b>
@@ -12640,7 +12687,7 @@ html[data-theme="dark"] .wb-guide-link{color:var(--accent)}</style>
 </div>
 
 <footer>
-  本页由文件夹内 37 份原始资料（ASMPT Aero/Eagle60AP 培训与参数详解、新川 UTC-5000 手册与现场教程、阿达 ALP 线弧介绍与 WB 培训材料）整理而成，参数取值均来自原文；标注为"经验值"的为工艺通用范围，非原厂明文规定。设备实际设定请以对应机型手册与厂内 SOP 为准。
+  本页由 37 份原始资料（ASMPT Aero/Eagle60AP 培训与参数详解、新川 UTC-5000 手册与现场教程、阿达 ALP 线弧介绍与 WB 培训材料）整理而成，原件本地齐备并已逐份对照（见 30.3（续））；参数取值均来自原文；标注为"经验值"的为工艺通用范围，非原厂明文规定。设备实际设定请以对应机型手册与厂内 SOP 为准。
 </footer>
 
 
@@ -12785,7 +12832,7 @@ const P = [
 {v:'SK',g:'WELD',k:1,n:'超音波输出时间',en:'US Time',u:'ms',r:'0.0 – 150.0（0.1）',d:'5.0',why:'超声作用时长，与焊接时间分开设定，可"先超声后保压"。',adj:'一般 ≤ 焊接时间。',risk:'长于焊接时间时超声作用被截断，超出部分实际无效。'},
 {v:'SK',g:'WELD',k:1,n:'焊接力',en:'Bond Force',u:'gf',r:'3.0 – 300.0（0.1）',d:'1st 20 / 2nd 50',why:'压焊时施加的力，决定球厚与 Al 残留。',adj:'第二点普遍比第一点大（楔焊靠力）。',risk:'过大→Al 挤空、焊盘裂纹；过小→不粘、球厚。'},
 {v:'SK',g:'WELD',k:1,n:'焊接时间',en:'Bond Time',u:'ms',r:'3.0 – 150.0（0.1）',d:'1st 7 / 2nd 5',why:'力与超声的总作用时间。',adj:'加时间比加功率温和。',risk:'过短→IMC 不足；过长→脆化、节拍损失。'},
-{v:'SK',g:'WELD',k:1,n:'超音波模式',en:'US Mode',u:'—',r:'−5 – 10（步长 1）',d:'4',why:'微调超声输出的时间包络（能量在时间段内的分布形态）。',adj:'数值越大，输出越偏"前重"，适合硬焊盘；越小越平缓。',risk:'与输出重复调整→两个变量一起变，无法归因。'},
+{v:'SK',g:'WELD',k:1,n:'超音波模式',en:'US Mode',u:'—',r:'−5 – 10（步长 1）',d:'4',why:'微调超声输出的时间包络（能量在时间段内的分布形态）。',adj:'数值越大起始功率倍率越高、越偏前重（+10→7.0×UsPwr，标准 4→1.75×，−5→0.25×；CC15003-01 印刷页 3-2-19）；越小起振越缓。',risk:'与输出重复调整→两个变量一起变，无法归因。'},
 {v:'SK',g:'WELD',k:1,n:'搜索高度',en:'Search Height',u:'µm',r:'0.0 – 1000.0（0.1）',d:'1st 150 / 2nd 100',why:'快速下降转匀速搜索的分界高度。',adj:'太低→冲击；太高→节拍。',risk:'—'},
 {v:'SK',g:'WELD',k:1,n:'搜索速度',en:'Search Speed',u:'mm/s',r:'1.0 – 80.0（0.1）',d:'1st 12 / 2nd 15',why:'下探速度，越快冲击越大、球越扁。',adj:'弹坑/薄焊盘降低。',risk:'过快→弹坑、球扁、第二点压伤 Lead。'},
 {v:'SK',g:'WELD',n:'搜索速度（轻负载）',en:'Search Speed (Light Load)',u:'mm/s',r:'1.0 – 8.0（0.1）',d:'4.0',why:'低负载模式下的下探速度，用于极脆弱焊盘。',adj:'—',risk:'—'},
@@ -12997,7 +13044,7 @@ const APP={
 "SK|超音波输出时间":"0–150ms，标准 5.0。它与输出是乘法关系：时间加倍≈能量加倍。先定输出再定时间，两个一起动就说不清是谁起作用。",
 "SK|焊接力":"3–300gf，标准 1st 20 / 2nd 50。它定球厚与 stitch 厚度，与搜索负载分工：搜索负载管接触，焊接力管成形。",
 "SK|焊接时间":"3–150ms，标准 1st 7 / 2nd 5。注意它包含超声段和纯压力段，改超声输出时间后要核对总时间是否还够。",
-"SK|超音波模式":"−5~10，标准 4。这是输出波形的起振形状，不是频率。数值越大起振越缓，薄焊盘往上调、厚 Al 往下调。",
+"SK|超音波模式":"−5~10，标准 4。这是输出波形的起振形状，不是频率。数值越大起始功率倍率越高、输出越偏前重（+10→7.0×UsPwr，标准 4→1.75×，0→1.0×，−5→0.25×；约 3ms 内回到 UsPwr，CC15003-01 印刷页 3-2-19）；越小起振越缓。薄焊盘怕冲击往小调，硬焊盘要破氧化往大调。",
 "SK|搜索高度":"0–1000µm，标准 1st 150 / 2nd 100。新川按绝对高度给，比 ASMPT 的搜索高度数值大；低弧高产品要同步压低它。",
 "SK|搜索速度":"1–80mm/s，标准 12/15。冲击的主控项，弹坑先降到 8–10；提产再往上走，但要同步看搜索负载。",
 "SK|搜索速度（轻负载）":"1–8mm/s，标准 4.0。轻负载接触阶段的慢速，相当于 ASMPT 的慢速探测段，薄焊盘靠它减少冲击。",
@@ -13107,27 +13154,27 @@ const DOCS = [
 {f:'E Reliability Test Standards.pdf',v:'ASMPT',t:'PDF · Level 3',s:'可靠性试验标准与文件编号：MSL 分级吸湿（85℃/85% 168h 等）、烘烤 125℃/24h、IR Reflow 3 次 220–260℃、SAT 与外观/开短路检查的前处理流程。'},
 {f:'F Aero BRO.pdf',v:'ASMPT',t:'PDF · 2017',s:'AeroBRO 参数数据库使用指南：输入线材/线径、劈刀 HD-CD-TD、封装类型（BGA/QFN/SOT/QFP）、第一/第二点挑战类型，检索推荐参数；含 ASM 库与自定义库的保存、升级。'},
 {f:'wirebond_制程超详细资料.pdf',v:'ASMPT',t:'PDF · 中文',s:'INTEX 内训+K&amp;S 培训页汇编（论坛转载）：基本常识、焊线过程、劈刀、常见不良、BITS；判定数值（Cpk≥1.33 等）是厂内规，勿当 ASMPT 原厂规格。落位 02/04/18/19 章。'},
-{f:'新川\\05_Program_Manual_CC15003-01.pdf',v:'SK',t:'PDF · 794 页 · 核心',s:'《使用说明书》第 1 册（794 页）：第 25 章（画面/菜单/工具/机器管理）与第 26 章（443 项参数全表）的主来源；含 3-2 焊接参数、3-2-3-13 各参数设定值总表、坐标编辑子项（附录作 24、25.7 作 19，两数冲突待回源 CC15003 原件）、检测参数与 BIM、引线框与料盒、菜单四章、向导一览。'},
-{f:'新川\\15_Program Manual_CC15003-02(1).pdf',v:'SK',t:'PDF · 877 页',s:'《使用说明书》另一册（877 页）：章节结构与本册一致（1 操作画面 / 2 运行画面 / 3 编辑画面 / 4 菜单 / 5 向导），页码编排不同；本页第 25、26 章按其结构逐节校对。'},
+{f:'新川\\05_Program_Manual_CC15003-01.pdf',v:'SK',t:'PDF · 794 页 · 核心',s:'完整 UTC-5000NeoCu 使用说明书（794 页）：第 25 章（画面/菜单/工具/机器管理）与第 26 章（443 行参数全表）的主来源；含 3-2 焊接参数、3-2-3-13 各参数设定值总表、坐标编辑 24 个编号子节（3-1-1～3-1-24，25.7 归纳其中 19 个功能项）、检测参数与 BIM、引线框与料盒、菜单四章、向导一览。'},
+{f:'新川\\15_Program Manual_CC15003-02(1).pdf',v:'SK',t:'PDF · 877 页',s:'完整 NeoCu 使用说明书（877 页）：新增 Cu 线环（§3-2-3-5）与 NEO-STEP（§3-2-3-6），其后节号顺延；本页第 25、26 章以 CC15003-01 编号为准，见版本警告。'},
 {f:'新川\\02_Operation_Manual_CC15000-01.pdf',v:'SK',t:'PDF · 794 页',s:'UTC-5000 操作说明书第 1 分册：机台构成、开机与运行、基本操作界面、报警处理。'},
 {f:'新川\\12_Operation Manual_CC15000-02(1).pdf',v:'SK',t:'PDF · 794 页',s:'UTC-5000 操作说明书第 2 分册：高级操作、维护菜单、参数设定与故障排除。'},
 {f:'新川\\UTC-5000.pdf',v:'SK',t:'PDF · CC14000-00',s:'UTC-5000 综合操作说明书，覆盖整机操作流程与画面说明。'},
-{f:'新川\\総合調整マニュアル UTC-5000 NJ00057-00 .pdf',v:'SK',t:'PDF · 319 页',s:'综合调整手册：各轴、传感器、打火杆、气室、Z 驱动、RPS 等机械部位的调整方法与判定基准，是"参数之外"的硬件基准。'},
+{f:'新川\\総合調整マニュアル UTC-5000 NJ00057-00 .pdf',v:'SK',t:'PDF · 308 页',s:'综合调整手册（308 页）：各轴、传感器、打火杆、气室、Z 驱动、RPS 等机械部位的调整方法与判定基准，含 1-11 XY 台校准、1-12 Z Level，是"参数之外"的硬件基准。'},
 {f:'新川\\定期作业说明书.pdf',v:'SK',t:'PDF · 110 页',s:'定期作业（保养）说明书：16HR/96HR/400HR/1200HR/2400HR/4800HR/9600HR/14400HR 八档周期，CL/AD/OL/EX/LC/IP 六类作业，17 个部位逐项方法与备用件目录。'},
-{f:'新川\\UTC-5000 Capillary Change Training(1).pdf',v:'SK',t:'PDF · 2021',s:'换劈刀培训：焊针交换与安装方法、交换后的调整、焊点确认与调整三步流程。'},
+{f:'新川\\UTC-5000 Capillary Change Training(1).pdf',v:'SK',t:'PDF · 2021',s:'换劈刀培训：换后调整三项（RPS base teaching、US calibration、Preliminary bond stage set）、US 频率 152±2.5kHz、阻抗规格 0.4～1.60、PF Offset 焊点确认。'},
 {f:'新川\\UTC-5000 Operator Training for SPIL(1).pdf',v:'SK',t:'PDF · 2021',s:'作业员培训教材（SPIL 版）：机台介绍、金线安装、鼠标操作、程序调用与日常操作。'},
 {f:'新川\\作业员操作手册.pptx',v:'SK',t:'PPTX',s:'设备基础操作：信号灯、显示器、显微镜、金线安装部、Loader/Unloader、操作键盘、急停与电源、光驱各部功能说明。'},
-{f:'新川\\换劈刀教程(1).pptx',v:'SK',t:'PPTX',s:'现场换刀五步：换 CAP（治具 J10805）→ 测高（Lead 900±50µm，超差走 Indexer Adjustment）→ RPS 校正 → US 阻抗与频率（152kHz，阻抗 0.5–1.0，建议 0.6–0.7）→ PF Offset。'},
+{f:'新川\\换劈刀教程(1).pptx',v:'SK',t:'PPTX',s:'现场换刀五步：换 CAP（治具 J10805）→ US 阻抗与频率（152kHz，阻抗 0.5–1.0，建议 0.6–0.7）→ RPS 校正 → 测高（Lead 900±50µm，超差走 Indexer Adjustment）→ PF Offset。'},
 {f:'新川\\有程序改机教程.pptx',v:'SK',t:'PPTX',s:'改机流程：拆压板与加热块（窄框架 <60 需拆底座）→ 打开新品种程序 → 装回并调加热块/压板水平（各 4/8 颗螺丝）→ 设定加热块中心点。'},
 {f:'新川\\one block框架不等距程序编辑(1).ppt',v:'SK',t:'PPT',s:'同一框架内不等距单元的编程：设步进参数、切多颗芯片模式、新建步进程序、扫描单元背景、矩阵定位、为每个单元指定程序并单独设 index PR。'},
 {f:'新川\\RPS应用教程.pptx',v:'SK',t:'PPTX',s:'RPS 光学定位：开关（双通道选 2）、高低倍校正、校正频率（chip/device/frame + 间隔数）、PF Offset、FAM 测 FAB 功能与超限动作。'},
 {f:'新川\\Cutter sensor adjustment method(1).PPT',v:'SK',t:'PPT',s:'框架计数传感器：位置与功能、Mode 设 Turb→Fine、Dly→OFF、门槛值设定（后侧 3000–4000，前侧 50–100）与机械位置调整，两灯同亮为一个 frame pitch。'},
-{f:'新川\\Foming Gas（SMC）流量表调校方法.pptx',v:'SK',t:'PPTX',s:'SMC PFM710S-C6-A 流量开关：量程 0.2–10 L/min、0.75MPa，接线与气路方向，S 键操作逻辑，F 模式设定（正文已录 F0–F5/F8–F10/F12/F99 及 F6 显示项；F6/F7/F11/F13/F98 原件未在本地、数值待回源，勿称全部）。'},
+{f:'新川\\Foming Gas（SMC）流量表调校方法.pptx',v:'SK',t:'PPTX',s:'SMC PFM710S-C6-A 流量开关：量程 0.2–10 L/min、0.75MPa，接线与气路方向，S 键操作逻辑，F 模式设定（模式表 F0～F13、F98、F99 已补全，见 27.6；F0 仅模式表列名、无细节页）。'},
 {f:'新川\\ICP MAX.pdf',v:'SK',t:'PDF · MJ5000W216-01',s:'ICP-Multi-Loop（Max mode）说明书：改良放线量以提升 reverse 与 looping 轨迹稳定性；Standard / Max 两种模式参数不通用，旧程序需基于 Standard 参数修改。'},
-{f:'新川\\Bump-skw.pdf',v:'SK',t:'PDF · 图册',s:'凸块（Bump）反向参数图册：Reverse Height 20–30µm、Reverse Length (CD+WD)/2−α（α=3–5µm）、Front Buried = Reverse Height−5µm、Back reverse length = CD 等。'},
+{f:'新川\\Bump-skw.pdf',v:'SK',t:'PDF · 图册',s:'凸块（Bump）反向参数：Reverse Height 20–30µm、Reverse Length (CD+WD)/2−α（α=3–5µm）、Front/Rear Buried、Scale Lead、Back reverse length = CD（公式出处 p.4、p.6）。'},
 {f:'新川\\NSOP recovery.pdf',v:'SK',t:'PDF',s:'NSOP Recovery 功能：0/1/2 次补焊策略的完整判定流程；Recovery BI 设定要点（base ball size、ball appearance=Normal、灯光让球黑 PAD 白，避免误识别 Double Bond）。'},
 {f:'新川\\1_偏心球（高尔夫球）对策.pdf',v:'SK',t:'PDF',s:'偏心球根因与对策：FAB 收不进 CD 口（线路径不畅/线尾弯曲）、打火烧球不良（线材、打火杆位置、GAP 100–200）、1st US 过大、XY 台与焊头动作异常。'},
-{f:'新川\\UTC-2000 Z SENIOR 污染狀況確認方法及對應(1).doc',v:'SK',t:'DOC',s:'UTC-2000 Z SENIOR 污染状况的确认方法与对应处置（Word 文档）。'},
+{f:'新川\\UTC-2000 Z SENIOR 污染狀況確認方法及對應(1).doc',v:'SK',t:'DOC',s:'UTC-2000 Z SENSOR 污染状况的确认方法与对应处置（Word 文档；文件名 SENIOR 疑为 SENSOR 笔误）。'},
 {f:'ASMPT\\ASM_引线键合工艺参数详解.pdf',v:'ASMPT',t:'PDF · 70 页',s:'ASM 培训幻灯片整理 67 张：EFO/Search/Contact/Base/Release/Tail 逐参数、Advance Bonding Control（F/Smooth/Scrub-Control、BQM、Power Level）、Advance/EasiCu 线弧子模式与 18 参数、BSOB 植球；落 5.9、6.5–6.6、10.8–10.9、12.13 节。'},
 {f:'阿达\\ALP线弧常用功能介绍_2026.9.22.pdf',v:'ADA',t:'PDF · 20 页',s:'阿达 ALP-LOOP 线弧功能：使用前确认（V79-26-09-05+、ALPEnable=TRUE、IPP）、QA/SQ/PENTA 三模型、基础/弧节/拉弧/高级四组参数与固定项；见第 8 章。'},
 {f:'阿达\\广东阿达半导体WB培训材料.pdf',v:'ADA',t:'PDF · 18 页',s:'WB 机台简介、焊接时序及参数说明（EFO 打火/向下搜索/接触/焊接/焊后 Release/研磨 Scrub/线尾）、常见品质问题处理（起铝、颈断、高尔夫球）；见 9.1 / 19.8 / 14.1，烧球电流原文笔误已订正。'}
@@ -13919,7 +13966,7 @@ secs.forEach(s=>io.observe(s));
         '关键帧：高压放电熔化，火花强度∝电流、持续∝时间；能量=电流×时间决定熔得全不全',
         '关键帧：表面张力收球；球径由线尾体积决定，不由能量决定',
         '关键帧：FAB 定型，橙段 HAZ 保留可见；FAB Size 模式下改电流不改球径（详解第8页）'];
-      var cls='ok', judge='判读：FAB/线径 '+ratio.toFixed(2)+' 倍在 1.5～2.5 窗口内，HAZ≈'+c.haz+'µm <150µm 低弧判据';
+      var cls='ok', judge='判读：FAB/线径 '+ratio.toFixed(2)+' 倍在 1.5～2.5 窗口内（Eagle60AP p97），HAZ≈'+c.haz+'µm <150µm 低弧判据';
       if(c.mode==='point'){ cls='warn'; judge='警告：能量不足＋线尾长 → 尖球风险（熔化完整度 '+Math.round(c.complete*100)+'%），先加时间/电流或减线尾'; }
       else if(c.mode==='golf'){ cls='warn'; judge='警告：电流过大、时间过短 → 高尔夫球（偏心）风险，降电流、加时间'; }
       else if(ratio>2.5){ cls='bad'; judge='警告：FAB/线径 '+ratio.toFixed(2)+' 倍超出 1.5～2.5 倍窗口，减 Total Tail Length'; }
